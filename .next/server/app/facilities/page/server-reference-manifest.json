@@ -1,0 +1,36 @@
+{
+  "node": {
+    "80684575d3e527d53cf567463b4c333330d1328711": {
+      "workers": {
+        "app/facilities/page": {
+          "moduleId": 28587,
+          "async": false,
+          "durability": "7d4301de4bf4f2e52ebb9d93e95d96bd"
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "lib/facilities-public.ts",
+      "durability": {
+        "7d4301de4bf4f2e52ebb9d93e95d96bd": {
+          "codeHash": "b1d605df098efa5a1f393fc43cdbaf14",
+          "runtimeEnvVarsRead": [
+            "FACILITIES_SHEET_ID",
+            "NEXT_OTEL_FETCH_DISABLED",
+            "NEXT_OTEL_PERFORMANCE_PREFIX",
+            "NEXT_OTEL_VERBOSE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_MAX_SIZE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_TTL",
+            "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY"
+          ],
+          "runtimeEnvVarsExistence": [
+            "NEXT_PRIVATE_DEBUG_CACHE",
+            "NEXT_PRIVATE_DEBUG_RUNTIME_DATA",
+            "NEXT_PRIVATE_DEBUG_VALIDATION",
+            "__NEXT_DEV_SERVER"
+          ]
+        }
+      }
+    }
+  },
+  "edge": {}
+}

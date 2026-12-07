@@ -1,0 +1,282 @@
+{
+  "app": {
+    "[project]/app/_not-found/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/about/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/affiliation/[slug]/edit/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/affiliation/new/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/affiliation/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/aicte/[slug]/edit/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/aicte/new/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/aicte/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/departments/[code]/[section]/[id]/edit/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/departments/[code]/[section]/new/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/departments/[code]/[section]/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/departments/[code]/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/departments/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/facilities/[id]/edit/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/facilities/[id]/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/facilities/new/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/facilities/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/mandatory-disclosure/[slug]/edit/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/mandatory-disclosure/[slug]/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/mandatory-disclosure/new/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/mandatory-disclosure/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/news-events/[slug]/edit/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/news-events/[slug]/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/news-events/new/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/news-events/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/notifications/[slug]/edit/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/notifications/[slug]/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/notifications/new/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/notifications/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/placement-cell/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/principal/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/tenders/[slug]/edit/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/tenders/[slug]/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/tenders/new/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/tenders/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/users/edit/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/users/new/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/users/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/vision-mission/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/login/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admissions/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/contact/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/departments/[slug]/faculty/[member]/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/departments/[slug]/faculty/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/departments/[slug]/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/facilities/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/news/[slug]/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/news/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/placements/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/tbi/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/tenders/[slug]/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/tenders/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

@@ -1,0 +1,35 @@
+{
+  "node": {
+    "c0d98998141c142b4408e269385cd494932fd3d508": {
+      "workers": {
+        "app/placements/page": {
+          "moduleId": 17267,
+          "async": false
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "lib/department-page-public.ts"
+    },
+    "8070219478ba709313ed4acf6d5b6fdd4f5e9d90fd": {
+      "workers": {
+        "app/placements/page": {
+          "moduleId": 17267,
+          "async": false
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "lib/departments-public.ts"
+    },
+    "802f30ef3422e706645578bca1d25b483b4388e3ce": {
+      "workers": {
+        "app/placements/page": {
+          "moduleId": 17267,
+          "async": false
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "lib/placement-cell-public.ts"
+    }
+  },
+  "edge": {}
+}

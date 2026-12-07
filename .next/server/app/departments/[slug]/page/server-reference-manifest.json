@@ -1,0 +1,25 @@
+{
+  "node": {
+    "c0d98998141c142b4408e269385cd494932fd3d508": {
+      "workers": {
+        "app/departments/[slug]/page": {
+          "moduleId": 23315,
+          "async": false
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "lib/department-page-public.ts"
+    },
+    "8070219478ba709313ed4acf6d5b6fdd4f5e9d90fd": {
+      "workers": {
+        "app/departments/[slug]/page": {
+          "moduleId": 23315,
+          "async": false
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "lib/departments-public.ts"
+    }
+  },
+  "edge": {}
+}

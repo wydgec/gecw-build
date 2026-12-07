@@ -1,0 +1,15 @@
+{
+  "node": {
+    "80afe865fa69461cac03fc94619fd0f591dd7413dd": {
+      "workers": {
+        "app/tenders/[slug]/page": {
+          "moduleId": 66213,
+          "async": false
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "lib/tenders-public.ts"
+    }
+  },
+  "edge": {}
+}

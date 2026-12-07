@@ -1,0 +1,45 @@
+{
+  "node": {
+    "802ba5720f59ecaa717570b27dd125dfa44770b7fa": {
+      "workers": {
+        "app/about/page": {
+          "moduleId": 26661,
+          "async": false
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "lib/about-docs-public.ts"
+    },
+    "8042a2d155e38374c6a83d126a40f894e7547865d2": {
+      "workers": {
+        "app/about/page": {
+          "moduleId": 26661,
+          "async": false
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_1",
+      "filename": "lib/about-docs-public.ts"
+    },
+    "80106feeb97e2ccbadc9b33d5b634a335ffb77cc77": {
+      "workers": {
+        "app/about/page": {
+          "moduleId": 26661,
+          "async": false
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "lib/mandatory-disclosure-public.ts"
+    },
+    "8092338e8c6fa78944b33e90c78cfa8ed7df675a97": {
+      "workers": {
+        "app/about/page": {
+          "moduleId": 26661,
+          "async": false
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "lib/college-info.ts"
+    }
+  },
+  "edge": {}
+}

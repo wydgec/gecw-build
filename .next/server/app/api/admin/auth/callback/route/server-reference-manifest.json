@@ -1,0 +1,77 @@
+{
+  "node": {
+    "8070219478ba709313ed4acf6d5b6fdd4f5e9d90fd": {
+      "workers": {
+        "app/api/admin/auth/callback/route": {
+          "moduleId": 28148,
+          "async": false
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "lib/departments-public.ts"
+    },
+    "807921e2591f1a5bb8040c2147faecda2d34fc2d1e": {
+      "workers": {
+        "app/api/admin/auth/callback/route": {
+          "moduleId": 28148,
+          "async": false,
+          "durability": "db68d08d104159245db4bd03f167159d"
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "lib/news-events-public.ts",
+      "durability": {
+        "db68d08d104159245db4bd03f167159d": {
+          "codeHash": "cc1ffebee830a396e8922db906a7a666",
+          "runtimeEnvVarsRead": [
+            "NEWS_EVENTS_SHEET_ID",
+            "NEXT_OTEL_FETCH_DISABLED",
+            "NEXT_OTEL_PERFORMANCE_PREFIX",
+            "NEXT_OTEL_VERBOSE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_MAX_SIZE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_TTL",
+            "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY"
+          ],
+          "runtimeEnvVarsExistence": [
+            "NEXT_PRIVATE_DEBUG_CACHE",
+            "NEXT_PRIVATE_DEBUG_RUNTIME_DATA",
+            "NEXT_PRIVATE_DEBUG_VALIDATION",
+            "__NEXT_DEV_SERVER"
+          ]
+        }
+      }
+    },
+    "80316308f9a4b82b150dcd7906f1354e49dd494db2": {
+      "workers": {
+        "app/api/admin/auth/callback/route": {
+          "moduleId": 28148,
+          "async": false,
+          "durability": "7fa65262c888c7cbbd6ba03ed7491f4d"
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "lib/notifications-public.ts",
+      "durability": {
+        "7fa65262c888c7cbbd6ba03ed7491f4d": {
+          "codeHash": "01af00e198c01cc3dc8b72741bf03368",
+          "runtimeEnvVarsRead": [
+            "NEXT_OTEL_FETCH_DISABLED",
+            "NEXT_OTEL_PERFORMANCE_PREFIX",
+            "NEXT_OTEL_VERBOSE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_MAX_SIZE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_TTL",
+            "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY",
+            "NOTIFICATIONS_SHEET_ID"
+          ],
+          "runtimeEnvVarsExistence": [
+            "NEXT_PRIVATE_DEBUG_CACHE",
+            "NEXT_PRIVATE_DEBUG_RUNTIME_DATA",
+            "NEXT_PRIVATE_DEBUG_VALIDATION",
+            "__NEXT_DEV_SERVER"
+          ]
+        }
+      }
+    }
+  },
+  "edge": {}
+}

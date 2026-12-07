@@ -1,0 +1,41 @@
+{
+  "status": 200,
+  "headers": {
+    "link": "</_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/departments/layout,_N_T_/departments/[slug]/layout,_N_T_/departments/[slug]/page,_N_T_/departments/ece,departments,department-ece"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/departments/$d$slug/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 114752,
+    "slots": {
+      "children": {
+        "hints": 114784,
+        "slots": {
+          "children": {
+            "hints": 114784,
+            "slots": {
+              "children": {
+                "hints": 114848,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/e5ec5a491c164d99fcd561b8a4969cb4b39e4e49febc46f7c48af113e2ecfc72/$/departments/ece",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/departments/[slug]/page"
+    },
+    "isFallback": false
+  }
+}

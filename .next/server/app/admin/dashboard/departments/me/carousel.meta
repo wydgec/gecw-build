@@ -1,0 +1,57 @@
+{
+  "status": 307,
+  "headers": {
+    "location": "/admin/login",
+    "link": "</_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/admin/layout,_N_T_/admin/dashboard/layout,_N_T_/admin/dashboard/departments/layout,_N_T_/admin/dashboard/departments/[code]/layout,_N_T_/admin/dashboard/departments/[code]/[section]/layout,_N_T_/admin/dashboard/departments/[code]/[section]/page,_N_T_/admin/dashboard/departments/me/carousel"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/admin/dashboard/departments/$d$code/$d$section/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 114752,
+    "slots": {
+      "children": {
+        "hints": 114784,
+        "slots": {
+          "children": {
+            "hints": 114784,
+            "slots": {
+              "children": {
+                "hints": 114784,
+                "slots": {
+                  "children": {
+                    "hints": 114784,
+                    "slots": {
+                      "children": {
+                        "hints": 114784,
+                        "slots": {
+                          "children": {
+                            "hints": 114848,
+                            "slots": null
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/ebb8b9253429aeb2fb281e513239ef86ce94346cfb60f735ac5dc55ed1a36251/$/admin/dashboard/departments/me/carousel",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/admin/dashboard/departments/[code]/[section]/page"
+    },
+    "isFallback": false
+  }
+}

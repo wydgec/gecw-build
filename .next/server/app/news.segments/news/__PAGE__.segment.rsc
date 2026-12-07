@@ -1,0 +1,64 @@
+1:"$Sreact.fragment"
+2:"$Sreact.suspense"
+3:"/_next/static/chunks/2exykz-bdafku.js"
+4:"/_next/static/chunks/0ktimlg5petan.js"
+5:I[60554,["$3","$4"],"MacNav"]
+6:I[39756,["$3","$4"],"default"]
+7:I[37457,["$3","$4"],"default"]
+8:I[76841,["$3","$4"],"Footer"]
+10:"/_next/static/chunks/26igq4wffrtqp.js"
+11:I[63147,["$3","$4","$10"],"NewsList"]
+18:"ViewportBoundary"
+19:I[97367,["$3","$4"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$3","$4"],"$1a"]
+1c:I[27201,["$3","$4"],"IconMark"]
+:HL["/_next/static/chunks/07os084ex_szi.css","style"]
+:HL["/_next/static/chunks/0phn0edjc4npr.css","style"]
+a:X
+a:C
+b:X
+b:300
+b:300
+b:C
+e:X
+e:C
+12:T4db,APJ Abdul Kalam Technological University has issued circular No. KTU/ASST1(STUDENT AFFAIRS)/1776/2026 dated **05.11.2026** regarding the timely intimation of accident and death claims under the Suraksha Scheme.
+
+### Reporting Incidents
+
+Any accident or death covered under the Group Personal Accident Insurance (GPAI) Scheme must be intimated to National Insurance Company Ltd. and the University within **30 days** from the date of occurrence. The intimation must be sent from the official email ID of the college to [571600@nic.co.in](mailto:571600@nic.co.in), with a copy to [suraksha@ktu.edu.in](mailto:suraksha@ktu.edu.in). Failure to intimate the incident within this one-month period may result in the rejection of the claim.
+
+### Required Details
+
+The initial intimation email must contain the student's name, KTU ID, course, name of the institution, and details of the incident including date, time, nature, and extent of injury or death. No supporting documents are required to be attached with the initial intimation email. Subsequent claim documents should be submitted only after obtaining a No Objection Certificate from the University.
+
+> For complete details, instructions and enclosures, please refer to the attached circular.13:Td23,എ.പി.ജെ. അബ്ദുൾ കലാം സാങ്കേതിക സർവ്വകലാശാല, സുരക്ഷ പദ്ധതി പ്രകാരമുള്ള അപകട, മരണ ക്ലെയിമുകൾ സമയബന്ധിതമായി അറിയിക്കുന്നത് സംബന്ധിച്ച് **05.11.2026** തീയതിയിലെ KTU/ASST1(STUDENT AFFAIRS)/1776/2026 നമ്പർ സർക്കുലർ പുറത്തിറക്കിയിട്ടുണ്ട്.
+
+### സംഭവങ്ങൾ റിപ്പോർട്ട് ചെയ്യൽ
+
+ഗ്രൂപ്പ് പേഴ്സണൽ ആക്‌സിഡന്റ് ഇൻഷുറൻസ് (GPAI) പദ്ധതിയുടെ പരിധിയിൽ വരുന്ന ഏതൊരു അപകടവും മരണവും സംഭവ തീയതി മുതൽ **30 ദിവസത്തിനുള്ളിൽ** നാഷണൽ ഇൻഷുറൻസ് കമ്പനി ലിമിറ്റഡിനെയും സർവ്വകലാശാലയെയും അറിയിക്കേണ്ടതാണ്. കോളേജിന്റെ ഔദ്യോഗിക ഇമെയിൽ ഐഡിയിൽ നിന്ന് [571600@nic.co.in](mailto:571600@nic.co.in) എന്ന വിലാസത്തിലേക്കും, [suraksha@ktu.edu.in](mailto:suraksha@ktu.edu.in) എന്ന വിലാസത്തിലേക്ക് പകർപ്പും സഹിതം അറിയിപ്പ് അയക്കേണ്ടതാണ്. ഈ ഒരു മാസത്തെ കാലാവധിക്കുള്ളിൽ സംഭവം അറിയിക്കുന്നതിൽ പരാജയപ്പെടുന്നത് ക്ലെയിം നിരസിക്കപ്പെടുന്നതിന് ഇടയാക്കിയേക്കാം.
+
+### ആവശ്യമായ വിവരങ്ങൾ
+
+প্রাથમিক അറിയിപ്പ് ഇമെയിലിൽ വിദ്യാർത്ഥിയുടെ പേര്, KTU ID, കോഴ്സ്, സ്ഥാപനത്തിന്റെ പേര്, കൂടാതെ തീയതി, സമയം, സ്വഭാവം, പരിക്കിന്റെയോ മരണത്തിന്റെയോ വ്യാപ്തി എന്നിവ ഉൾപ്പെടെയുള്ള സംഭവത്തിന്റെ വിശദാംശങ്ങൾ ഉണ്ടായിരിക്കണം. പ്രാരംഭ അറിയിപ്പ് ഇമെയിലിനൊപ്പം സപ്പോർട്ടിംഗ് രേഖകൾ ഒന്നും തന്നെ ചേർക്കേണ്ടതില്ല. സർവ്വകലാശാലയിൽ നിന്ന് നോ ഒബ്ജക്ഷൻ സർട്ടിഫിക്കറ്റ് ലഭിച്ചതിന് ശേഷം മാത്രമേ തുടർന്നുള്ള ക്ലെയിം രേഖകൾ സമർപ്പിക്കാവൂ.
+
+> പൂർണ്ണമായ വിവരങ്ങൾക്കും നിർദ്ദേശങ്ങൾക്കും അടക്കം ചെയ്തിട്ടുള്ള സർക്കുലർ പരിശോധിക്കുക.17:X
+17:C
+f:[["children",{"s":"__PAGE__","h":114850,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex-1 bg-neutral-950 text-white","children":["$","main",null,{"className":"mx-auto w-full max-w-7xl px-6 pb-28 pt-28 sm:pt-32 sm:px-10","children":[["$","h1",null,{"className":"text-4xl font-medium tracking-tight sm:text-6xl","children":"News & notifications"}],["$","p",null,{"className":"mt-4 max-w-md text-white/60","children":"Circulars, notices and announcements from the college, newest first."}],["$","div",null,{"className":"mt-12","children":["$","$L11",null,{"items":[{"slug":"test-notification","title":"Test notification","category":"Admissions","date":"7 Dec 2026","summary":"This is a tesst notification to make sure it is reaching there","body":"# main conatins\nthis is the main content","attachmentUrl":"https://drive.google.com/thumbnail?id=1O3bWQDX3N-CckHi-XdLbTtxKD4TDDADx&sz=w1000","pinned":false,"published":true,"updatedAt":"2026-12-07T08:37:52.140Z","titleMl":"","summaryMl":"","bodyMl":"","seoTitle":"","seoDescription":"","seoKeywords":""},{"slug":"walk-in-interview-for-project-engineer-position","title":"Walk-in Interview for Project Engineer Position","category":"Placements","date":"7 Dec 2026","summary":"Government Engineering College Wayanad invites candidates for a walk-in interview for the Project Engineer post under the Centre of Excellence on 03.11.2026.","body":"Government Engineering College, Wayanad has issued circular No. **GECWYD/687/2026-E1(A)** dated **29.10.2026** regarding the recruitment of a Project Engineer for the Centre of Excellence in Climate Smart Farming & Bio-Economy.\n\n### Eligibility and Position Details\n\nThere is **1** vacancy for a duration of **6 months**. Candidates with a B.Tech degree in Computer Science, Electronics, or Communication Engineering are eligible to apply. Applicants with research experience, data collection and analysis skills, app development, and IoT background will be given preference.\n\n### Walk-in Interview Details\n\nEligible and interested candidates must attend the walk-in interview with their original certificates on **03.11.2026** at **10.30 AM** at Government Engineering College, Wayanad.\n\n> For complete details, instructions and enclosures, please refer to the attached circular.","attachmentUrl":"https://drive.google.com/file/d/1Z650HNV_ErlSPxpuAj54Zl5im8QsTUeH/view","pinned":false,"published":true,"updatedAt":"2026-12-07T09:41:21.177Z","titleMl":"പ്രോജക്റ്റ് എൻജിനീയർ തസ്തികയിലേക്കുള്ള വാക്ക്-ഇൻ ഇൻ്റർവ്യൂ","summaryMl":"ഗവൺമെന്റ് എഞ്ചിനീയറിംഗ് കോളേജ് വയനാട്, സെന്റർ ഓഫ് എക്സലൻസിന് കീഴിലുള്ള പ്രോജക്റ്റ് എൻജിനീയർ തസ്തികയിലേക്ക് 03.11.2026-ൽ വാക്ക്-ഇൻ ഇൻ്റർവ്യൂവിന് ഉദ്യോഗാർത്ഥികളെ ക്ഷണിക്കുന്നു.","bodyMl":"ഗവൺമെന്റ് എഞ്ചിനീയറിംഗ് കോളേജ് വയനാട്, സെന്റർ ഓഫ് എക്സലൻ ഇൻ ക്ലൈമേറ്റ് സ്മാർട്ട് ഫാർമിങ് & ബയോ-ഇക്കോണമിക്ക് കീഴിലുള്ള പ്രോജക്റ്റ് എൻജിനീയർ നിയമനം സംബന്ധിച്ച് **29.10.2026** തീയതിയിലെ **GECWYD/687/2026-E1(A)** നമ്പർ സർക്കുലർ പുറത്തിറക്കിയിട്ടുണ്ട്.\n\n### യോഗ്യതയും തസ്തികയുടെ വിവരങ്ങളും\n\n**6** മാസത്തേക്ക് **1** ഒഴിവാണ് ഉള്ളത്. കമ്പ്യൂട്ടർ സയൻസ്, ഇലക്ട്രോണിക്സ്, അല്ലെങ്കിൽ കമ്മ്യൂണിക്കേഷൻ എഞ്ചിനീയറിംഗ് ബി.ടെക് ബിരുദമുള്ള ഉദ്യോഗാർത്ഥികൾക്ക് അപേക്ഷിക്കാൻ അർഹതയുണ്ട്. ഗവേഷണ പരിചയം, ഡാറ്റ ശേഖരണവും വിശകലനവും നടത്താനുള്ള കഴിവ്, ആപ്പ് ഡെവലപ്‌മെന്റ്, ഐ.ഒ.ടി പശ്ചാത്തലം എന്നിവ ഉള്ള അപേക്ഷകർക്ക് മുൻഗണന നൽകുന്നതാണ്.\n\n### വാക്ക്-ഇൻ ഇൻ്റർവ്യൂ വിവരങ്ങൾ\n\nഅർഹതയും താൽപ്പര്യവുമുള്ള ഉദ്യോഗാർത്ഥികൾ യോഗ്യതാ സർട്ടിഫിക്കറ്റുകളുടെ അസ്സലുമായി **03.11.2026** തീയതി രാവിലെ **10.30 AM** മണിക്ക് ഗവൺമെന്റ് എഞ്ചിനീയറിംഗ് കോളേജ് വയനാട്ടിൽ വെച്ച് നടക്കുന്ന വാക്ക്-ഇൻ ഇൻ്റർവ്യൂവിൽ പങ്കെടുക്കേണ്ടതാണ്.\n\n> പൂർണ്ണമായ വിവരങ്ങൾക്കും നിർദ്ദേശങ്ങൾക്കും അനുബന്ധങ്ങൾക്കും, ദയവായി ചേർത്തിരിക്കുന്ന സർക്കുലർ പരിശോധിക്കുക.","seoTitle":"Walk-in Interview for Project Engineer at GEC Wayanad","seoDescription":"Government Engineering College Wayanad invites candidates for a walk-in interview for the Project Engineer post under the Centre of Excellence on 03.11.2026.","seoKeywords":"Government Engineering College Wayanad, Project Engineer walk-in interview, GECW recruitment, Centre of Excellence, B.Tech jobs Wayanad, Kerala government jobs"},{"slug":"timely-intimation-of-suraksha-scheme-accident-and-death-claims","title":"Timely Intimation of Suraksha Scheme Accident and Death Claims","category":"Campus","date":"7 Dec 2026","summary":"APJAKTU issues instructions for timely intimation of accident and death claims under the Suraksha Scheme to the National Insurance Company Ltd.","body":"$12","attachmentUrl":"https://drive.google.com/file/d/13W9lcj_wbESL0KQcdxuUDPmPBQjQMRdz/view","pinned":false,"published":true,"updatedAt":"2026-12-07T09:42:45.025Z","titleMl":"സുരക്ഷ പദ്ധതി അപകട, മരണ ക്ലെയിമുകൾ സമയബന്ധിതമായി അറിയിക്കുന്നത് സംബന്ധിച്ച്","summaryMl":"സുരക്ഷ പദ്ധതി പ്രകാരമുള്ള അപകട, മരണ ക്ലെയിമുകൾ നാഷണൽ ഇൻഷുറൻസ് കമ്പനി ലിമിറ്റഡിനെ സമയബന്ധിതമായി അറിയിക്കുന്നതിനുള്ള നിർദ്ദേശങ്ങൾ APJAKTU പുറപ്പെടുവിക്കുന്നു.","bodyMl":"$13","seoTitle":"KTU Suraksha Scheme Accident and Death Claims Intimation","seoDescription":"Read the KTU circular on timely intimation of accident and death claims under the Suraksha Scheme for students to National Insurance Company.","seoKeywords":"KTU Suraksha Scheme, GPAI Scheme claims, KTU student accident claim, National Insurance Company claims, APJAKTU circular Suraksha Scheme"}]}]}]]}]}],["$L14"],"$L15"]}],"p":"$@16","v":"$17","s":"$b"}}]]
+c:[["children",{"s":"news","h":114786,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+1e:X
+1e:C
+21:X
+21:C
+0:{"t":{"t":{"s":"","h":114770,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/07os084ex_szi.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/0phn0edjc4npr.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2exykz-bdafku.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0ktimlg5petan.js","async":true}]],["$","html",null,{"lang":"en","className":"T19VSG_variable _8Li5zG_variable Tt4oMW_variable h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col","children":[["$","$2",null,{"fallback":null,"children":["$","$L5",null,{}]}],["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$2",null,{"fallback":null,"children":["$","$L8",null,{}]}]]}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"News & notifications | GECW"}],["$","meta","1",{"name":"description","content":"Circulars, notices and announcements from Government Engineering College, Wayanad."}],["$","link","2",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1c","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1d","v":"$1e","s":"$b"}},"u":"$@1f","a":"$@20","b":"Uixx51bu4WQwx382TTnap","r":"$21"}
+22:I[97367,["$3","$4"],"OutletBoundary"]
+14:["$","script","script-0",{"src":"/_next/static/chunks/26igq4wffrtqp.js","async":true}]
+15:["$","$L22",null,{"children":["$","$2",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
+1f:false
+23:null
+20:[]
+d:"$undefined"
+9:"$undefined"
+1d:"$undefined"
+16:"$undefined"

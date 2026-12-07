@@ -1,0 +1,3 @@
+{
+  "/api/admin/notifications/[slug]/route": "app/api/admin/notifications/[slug]/route.js"
+}

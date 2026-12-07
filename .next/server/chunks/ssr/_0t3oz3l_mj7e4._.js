@@ -1,0 +1,3 @@
+(()=>{"use strict";module.exports=[77081,a=>{a.s(["C",0,a=>`/news/${a}`,"u",0,["Admissions","Academics","Events","Examinations","Placements","Scholarships","Campus"]])},83138,a=>{var b=a.i(64831);let c={name:"file-text",size:24,node:[["path",{d:"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z",key:"1oefj6"}],["path",{d:"M14 2v5a1 1 0 0 0 1 1h5",key:"wfsgrz"}],["path",{d:"M10 9H8",key:"b1mrlr"}],["path",{d:"M16 13H8",key:"t4e002"}],["path",{d:"M16 17H8",key:"z1uh3a"}]]};c.node;let d=(0,b.f)(c);a.s(["f",0,d],83138)}];})()
+
+//# sourceMappingURL=_0t3oz3l_mj7e4._.js.map
