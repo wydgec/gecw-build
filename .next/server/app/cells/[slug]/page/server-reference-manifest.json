@@ -1,0 +1,15 @@
+{
+  "node": {
+    "c0a72dd95612d95656936a01e5c8b1b4ef31600d63": {
+      "workers": {
+        "app/cells/[slug]/page": {
+          "moduleId": 76653,
+          "async": false
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "lib/cells-public.ts"
+    }
+  },
+  "edge": {}
+}

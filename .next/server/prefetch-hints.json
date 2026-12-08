@@ -210,6 +210,30 @@
       }
     }
   },
+  "/admin/dashboard/alumni": {
+    "hints": 114752,
+    "slots": {
+      "children": {
+        "hints": 114784,
+        "slots": {
+          "children": {
+            "hints": 114784,
+            "slots": {
+              "children": {
+                "hints": 114784,
+                "slots": {
+                  "children": {
+                    "hints": 114848,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
   "/admin/dashboard/departments/[code]/[section]/[id]/edit": {
     "hints": 114752,
     "slots": {
@@ -473,6 +497,30 @@
     }
   },
   "/admin/dashboard/facilities": {
+    "hints": 114752,
+    "slots": {
+      "children": {
+        "hints": 114784,
+        "slots": {
+          "children": {
+            "hints": 114784,
+            "slots": {
+              "children": {
+                "hints": 114784,
+                "slots": {
+                  "children": {
+                    "hints": 114848,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "/admin/dashboard/grievance": {
     "hints": 114752,
     "slots": {
       "children": {
@@ -911,6 +959,54 @@
       }
     }
   },
+  "/admin/dashboard/public-grievance": {
+    "hints": 114752,
+    "slots": {
+      "children": {
+        "hints": 114784,
+        "slots": {
+          "children": {
+            "hints": 114784,
+            "slots": {
+              "children": {
+                "hints": 114784,
+                "slots": {
+                  "children": {
+                    "hints": 114848,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "/admin/dashboard/she-cell": {
+    "hints": 114752,
+    "slots": {
+      "children": {
+        "hints": 114784,
+        "slots": {
+          "children": {
+            "hints": 114784,
+            "slots": {
+              "children": {
+                "hints": 114784,
+                "slots": {
+                  "children": {
+                    "hints": 114848,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
   "/admin/dashboard/tenders/[slug]/edit": {
     "hints": 16448,
     "slots": {
@@ -1133,6 +1229,30 @@
       }
     }
   },
+  "/admin/dashboard/women-cell": {
+    "hints": 114752,
+    "slots": {
+      "children": {
+        "hints": 114784,
+        "slots": {
+          "children": {
+            "hints": 114784,
+            "slots": {
+              "children": {
+                "hints": 114784,
+                "slots": {
+                  "children": {
+                    "hints": 114848,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
   "/admin/login": {
     "hints": 16448,
     "slots": {
@@ -1167,6 +1287,39 @@
     }
   },
   "/admissions": {
+    "hints": 114752,
+    "slots": {
+      "children": {
+        "hints": 114784,
+        "slots": {
+          "children": {
+            "hints": 114848,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "/cells/[slug]": {
+    "hints": 114752,
+    "slots": {
+      "children": {
+        "hints": 114784,
+        "slots": {
+          "children": {
+            "hints": 114784,
+            "slots": {
+              "children": {
+                "hints": 114848,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "/cells": {
     "hints": 114752,
     "slots": {
       "children": {

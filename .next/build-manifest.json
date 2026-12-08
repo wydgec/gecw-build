@@ -7,9 +7,9 @@
     "static/chunks/0cz1d0mv5g_q7.js"
   ],
   "lowPriorityFiles": [
-    "static/Uixx51bu4WQwx382TTnap/_buildManifest.js",
-    "static/Uixx51bu4WQwx382TTnap/_ssgManifest.js",
-    "static/Uixx51bu4WQwx382TTnap/_clientMiddlewareManifest.js"
+    "static/Y8UgIVbiDTdXoFYmIQw7s/_buildManifest.js",
+    "static/Y8UgIVbiDTdXoFYmIQw7s/_ssgManifest.js",
+    "static/Y8UgIVbiDTdXoFYmIQw7s/_clientMiddlewareManifest.js"
   ],
   "rootMainFiles": [
     "static/chunks/3j2d556z-uppx.js",
@@ -152,6 +152,17 @@
         94553
       ]
     },
+    "/admin/dashboard/alumni/page": {
+      "otherChunks": [
+        "static/chunks/3j2d556z-uppx.js",
+        "static/chunks/3rxx2a2-mheoe.js",
+        "static/chunks/2eip17fzcnkp9.js",
+        "static/chunks/334g8j_-0mdjf.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
     "/admin/dashboard/departments/page": {
       "otherChunks": [
         "static/chunks/3j2d556z-uppx.js",
@@ -241,6 +252,17 @@
       ]
     },
     "/admin/dashboard/facilities/new/page": {
+      "otherChunks": [
+        "static/chunks/3j2d556z-uppx.js",
+        "static/chunks/3rxx2a2-mheoe.js",
+        "static/chunks/2eip17fzcnkp9.js",
+        "static/chunks/334g8j_-0mdjf.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/admin/dashboard/grievance/page": {
       "otherChunks": [
         "static/chunks/3j2d556z-uppx.js",
         "static/chunks/3rxx2a2-mheoe.js",
@@ -405,6 +427,28 @@
         94553
       ]
     },
+    "/admin/dashboard/public-grievance/page": {
+      "otherChunks": [
+        "static/chunks/3j2d556z-uppx.js",
+        "static/chunks/3rxx2a2-mheoe.js",
+        "static/chunks/2eip17fzcnkp9.js",
+        "static/chunks/334g8j_-0mdjf.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/admin/dashboard/she-cell/page": {
+      "otherChunks": [
+        "static/chunks/3j2d556z-uppx.js",
+        "static/chunks/3rxx2a2-mheoe.js",
+        "static/chunks/2eip17fzcnkp9.js",
+        "static/chunks/334g8j_-0mdjf.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
     "/admin/dashboard/tenders/page": {
       "otherChunks": [
         "static/chunks/3j2d556z-uppx.js",
@@ -493,6 +537,17 @@
         94553
       ]
     },
+    "/admin/dashboard/women-cell/page": {
+      "otherChunks": [
+        "static/chunks/3j2d556z-uppx.js",
+        "static/chunks/3rxx2a2-mheoe.js",
+        "static/chunks/2eip17fzcnkp9.js",
+        "static/chunks/334g8j_-0mdjf.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
     "/admin/login/page": {
       "otherChunks": [
         "static/chunks/3j2d556z-uppx.js",
@@ -505,6 +560,28 @@
       ]
     },
     "/admissions/page": {
+      "otherChunks": [
+        "static/chunks/3j2d556z-uppx.js",
+        "static/chunks/3rxx2a2-mheoe.js",
+        "static/chunks/2eip17fzcnkp9.js",
+        "static/chunks/334g8j_-0mdjf.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/cells/page": {
+      "otherChunks": [
+        "static/chunks/3j2d556z-uppx.js",
+        "static/chunks/3rxx2a2-mheoe.js",
+        "static/chunks/2eip17fzcnkp9.js",
+        "static/chunks/334g8j_-0mdjf.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/cells/[slug]/page": {
       "otherChunks": [
         "static/chunks/3j2d556z-uppx.js",
         "static/chunks/3rxx2a2-mheoe.js",

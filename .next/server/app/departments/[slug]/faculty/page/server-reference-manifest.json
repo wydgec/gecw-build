@@ -1,6 +1,6 @@
 {
   "node": {
-    "c0d98998141c142b4408e269385cd494932fd3d508": {
+    "c0656baa1dbf6ae3109c6ac6a80212e1ffc8eec495": {
       "workers": {
         "app/departments/[slug]/faculty/page": {
           "moduleId": 15537,
@@ -10,7 +10,7 @@
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/department-page-public.ts"
     },
-    "8070219478ba709313ed4acf6d5b6fdd4f5e9d90fd": {
+    "806bb982184e83fe84119e8194daa49d5e60eb5a1b": {
       "workers": {
         "app/departments/[slug]/faculty/page": {
           "moduleId": 15537,

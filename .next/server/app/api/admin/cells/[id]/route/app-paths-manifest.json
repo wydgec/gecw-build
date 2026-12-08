@@ -1,0 +1,3 @@
+{
+  "/api/admin/cells/[id]/route": "app/api/admin/cells/[id]/route.js"
+}

@@ -1185,6 +1185,14 @@
       "namedRegex": "^/api/admin/about\\-docs/(?<nxtPkind>[^/]+?)/(?<nxtPslug>[^/]+?)(?:/)?$"
     },
     {
+      "page": "/api/admin/cells/[id]",
+      "regex": "^/api/admin/cells/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/admin/cells/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
       "page": "/api/admin/departments/[code]",
       "regex": "^/api/admin/departments/([^/]+?)(?:/)?$",
       "routeKeys": {
@@ -1231,6 +1239,23 @@
         "nxtPslug": "nxtPslug"
       },
       "namedRegex": "^/api/admin/tenders/(?<nxtPslug>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/cells/[slug]",
+      "regex": "^/cells/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/cells/(?<nxtPslug>[^/]+?)(?:/)?$",
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/cells/[slug].segments/cells/$d$slug$segment",
+          "source": "^/cells/(?<nxtPslug>[^/]+?)\\.segments/cells/\\$d\\$slug(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPslug": "nxtPslug"
+          }
+        }
+      ]
     },
     {
       "page": "/departments/[slug]",
@@ -1401,6 +1426,12 @@
       "namedRegex": "^/admin/dashboard/aicte/new(?:/)?$"
     },
     {
+      "page": "/admin/dashboard/alumni",
+      "regex": "^/admin/dashboard/alumni(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/dashboard/alumni(?:/)?$"
+    },
+    {
       "page": "/admin/dashboard/departments",
       "regex": "^/admin/dashboard/departments(?:/)?$",
       "routeKeys": {},
@@ -1417,6 +1448,12 @@
       "regex": "^/admin/dashboard/facilities/new(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/admin/dashboard/facilities/new(?:/)?$"
+    },
+    {
+      "page": "/admin/dashboard/grievance",
+      "regex": "^/admin/dashboard/grievance(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/dashboard/grievance(?:/)?$"
     },
     {
       "page": "/admin/dashboard/mandatory-disclosure",
@@ -1467,6 +1504,18 @@
       "namedRegex": "^/admin/dashboard/principal(?:/)?$"
     },
     {
+      "page": "/admin/dashboard/public-grievance",
+      "regex": "^/admin/dashboard/public\\-grievance(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/dashboard/public\\-grievance(?:/)?$"
+    },
+    {
+      "page": "/admin/dashboard/she-cell",
+      "regex": "^/admin/dashboard/she\\-cell(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/dashboard/she\\-cell(?:/)?$"
+    },
+    {
       "page": "/admin/dashboard/tenders",
       "regex": "^/admin/dashboard/tenders(?:/)?$",
       "routeKeys": {},
@@ -1501,6 +1550,12 @@
       "regex": "^/admin/dashboard/vision\\-mission(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/admin/dashboard/vision\\-mission(?:/)?$"
+    },
+    {
+      "page": "/admin/dashboard/women-cell",
+      "regex": "^/admin/dashboard/women\\-cell(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/dashboard/women\\-cell(?:/)?$"
     },
     {
       "page": "/admin/login",
@@ -1621,6 +1676,12 @@
       "regex": "^/api/admin/vision\\-mission(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/api/admin/vision\\-mission(?:/)?$"
+    },
+    {
+      "page": "/cells",
+      "regex": "^/cells(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/cells(?:/)?$"
     },
     {
       "page": "/contact",
