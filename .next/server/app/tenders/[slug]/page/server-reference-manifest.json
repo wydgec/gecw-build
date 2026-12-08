@@ -1,6 +1,6 @@
 {
   "node": {
-    "8027bf2d30512adf37040753417194de840f963de2": {
+    "80b0feedacce3418bb85534434a7bf18a90a8faa68": {
       "workers": {
         "app/tenders/[slug]/page": {
           "moduleId": 66213,
