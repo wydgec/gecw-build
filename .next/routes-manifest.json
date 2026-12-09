@@ -1168,6 +1168,386 @@
       ]
     },
     {
+      "page": "/admin/dashboard/[cell]",
+      "regex": "^/admin/dashboard/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPcell": "nxtPcell"
+      },
+      "namedRegex": "^/admin/dashboard/(?<nxtPcell>[^/]+?)(?:/)?$",
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/[cell].segments/admin/dashboard/$d$cell$segment",
+          "source": "^/admin/dashboard/(?<nxtPcell>[^/]+?)\\.segments/admin/dashboard/\\$d\\$cell(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPcell": "nxtPcell"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/[cell]/[section]",
+      "page": "/admin/dashboard/alumni/[section]",
+      "regex": "^/admin/dashboard/alumni/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/alumni/(?<nxtPsection>[^/]+?)(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/alumni/[section].segments/admin/dashboard/$d$cell/$d$section$segment",
+          "source": "^/admin/dashboard/alumni/(?<nxtPsection>[^/]+?)\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/[cell]/[section]",
+      "page": "/admin/dashboard/gbot/[section]",
+      "regex": "^/admin/dashboard/gbot/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/gbot/(?<nxtPsection>[^/]+?)(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/gbot/[section].segments/admin/dashboard/$d$cell/$d$section$segment",
+          "source": "^/admin/dashboard/gbot/(?<nxtPsection>[^/]+?)\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/[cell]/[section]",
+      "page": "/admin/dashboard/grievance/[section]",
+      "regex": "^/admin/dashboard/grievance/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/grievance/(?<nxtPsection>[^/]+?)(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/grievance/[section].segments/admin/dashboard/$d$cell/$d$section$segment",
+          "source": "^/admin/dashboard/grievance/(?<nxtPsection>[^/]+?)\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/[cell]/[section]",
+      "page": "/admin/dashboard/ieee/[section]",
+      "regex": "^/admin/dashboard/ieee/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/ieee/(?<nxtPsection>[^/]+?)(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/ieee/[section].segments/admin/dashboard/$d$cell/$d$section$segment",
+          "source": "^/admin/dashboard/ieee/(?<nxtPsection>[^/]+?)\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/[cell]/[section]",
+      "page": "/admin/dashboard/literary-club/[section]",
+      "regex": "^/admin/dashboard/literary\\-club/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/literary\\-club/(?<nxtPsection>[^/]+?)(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/literary-club/[section].segments/admin/dashboard/$d$cell/$d$section$segment",
+          "source": "^/admin/dashboard/literary\\-club/(?<nxtPsection>[^/]+?)\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/[cell]/[section]",
+      "page": "/admin/dashboard/public-grievance/[section]",
+      "regex": "^/admin/dashboard/public\\-grievance/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/public\\-grievance/(?<nxtPsection>[^/]+?)(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/public-grievance/[section].segments/admin/dashboard/$d$cell/$d$section$segment",
+          "source": "^/admin/dashboard/public\\-grievance/(?<nxtPsection>[^/]+?)\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/[cell]/[section]",
+      "page": "/admin/dashboard/she-cell/[section]",
+      "regex": "^/admin/dashboard/she\\-cell/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/she\\-cell/(?<nxtPsection>[^/]+?)(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/she-cell/[section].segments/admin/dashboard/$d$cell/$d$section$segment",
+          "source": "^/admin/dashboard/she\\-cell/(?<nxtPsection>[^/]+?)\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/[cell]/[section]",
+      "page": "/admin/dashboard/women-cell/[section]",
+      "regex": "^/admin/dashboard/women\\-cell/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/women\\-cell/(?<nxtPsection>[^/]+?)(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/women-cell/[section].segments/admin/dashboard/$d$cell/$d$section$segment",
+          "source": "^/admin/dashboard/women\\-cell/(?<nxtPsection>[^/]+?)\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/admin/dashboard/[cell]/[section]",
+      "regex": "^/admin/dashboard/([^/]+?)/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPcell": "nxtPcell",
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/(?<nxtPcell>[^/]+?)/(?<nxtPsection>[^/]+?)(?:/)?$",
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/[cell]/[section].segments/admin/dashboard/$d$cell/$d$section$segment",
+          "source": "^/admin/dashboard/(?<nxtPcell>[^/]+?)/(?<nxtPsection>[^/]+?)\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPcell": "nxtPcell",
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/[cell]/[section]/new",
+      "page": "/admin/dashboard/alumni/[section]/new",
+      "regex": "^/admin/dashboard/alumni/([^/]+?)/new(?:/)?$",
+      "routeKeys": {
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/alumni/(?<nxtPsection>[^/]+?)/new(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/alumni/[section]/new.segments/admin/dashboard/$d$cell/$d$section/new$segment",
+          "source": "^/admin/dashboard/alumni/(?<nxtPsection>[^/]+?)/new\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section/new(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/[cell]/[section]/new",
+      "page": "/admin/dashboard/gbot/[section]/new",
+      "regex": "^/admin/dashboard/gbot/([^/]+?)/new(?:/)?$",
+      "routeKeys": {
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/gbot/(?<nxtPsection>[^/]+?)/new(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/gbot/[section]/new.segments/admin/dashboard/$d$cell/$d$section/new$segment",
+          "source": "^/admin/dashboard/gbot/(?<nxtPsection>[^/]+?)/new\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section/new(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/[cell]/[section]/new",
+      "page": "/admin/dashboard/grievance/[section]/new",
+      "regex": "^/admin/dashboard/grievance/([^/]+?)/new(?:/)?$",
+      "routeKeys": {
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/grievance/(?<nxtPsection>[^/]+?)/new(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/grievance/[section]/new.segments/admin/dashboard/$d$cell/$d$section/new$segment",
+          "source": "^/admin/dashboard/grievance/(?<nxtPsection>[^/]+?)/new\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section/new(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/[cell]/[section]/new",
+      "page": "/admin/dashboard/ieee/[section]/new",
+      "regex": "^/admin/dashboard/ieee/([^/]+?)/new(?:/)?$",
+      "routeKeys": {
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/ieee/(?<nxtPsection>[^/]+?)/new(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/ieee/[section]/new.segments/admin/dashboard/$d$cell/$d$section/new$segment",
+          "source": "^/admin/dashboard/ieee/(?<nxtPsection>[^/]+?)/new\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section/new(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/[cell]/[section]/new",
+      "page": "/admin/dashboard/literary-club/[section]/new",
+      "regex": "^/admin/dashboard/literary\\-club/([^/]+?)/new(?:/)?$",
+      "routeKeys": {
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/literary\\-club/(?<nxtPsection>[^/]+?)/new(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/literary-club/[section]/new.segments/admin/dashboard/$d$cell/$d$section/new$segment",
+          "source": "^/admin/dashboard/literary\\-club/(?<nxtPsection>[^/]+?)/new\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section/new(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/[cell]/[section]/new",
+      "page": "/admin/dashboard/public-grievance/[section]/new",
+      "regex": "^/admin/dashboard/public\\-grievance/([^/]+?)/new(?:/)?$",
+      "routeKeys": {
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/public\\-grievance/(?<nxtPsection>[^/]+?)/new(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/public-grievance/[section]/new.segments/admin/dashboard/$d$cell/$d$section/new$segment",
+          "source": "^/admin/dashboard/public\\-grievance/(?<nxtPsection>[^/]+?)/new\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section/new(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/[cell]/[section]/new",
+      "page": "/admin/dashboard/she-cell/[section]/new",
+      "regex": "^/admin/dashboard/she\\-cell/([^/]+?)/new(?:/)?$",
+      "routeKeys": {
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/she\\-cell/(?<nxtPsection>[^/]+?)/new(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/she-cell/[section]/new.segments/admin/dashboard/$d$cell/$d$section/new$segment",
+          "source": "^/admin/dashboard/she\\-cell/(?<nxtPsection>[^/]+?)/new\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section/new(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/[cell]/[section]/new",
+      "page": "/admin/dashboard/women-cell/[section]/new",
+      "regex": "^/admin/dashboard/women\\-cell/([^/]+?)/new(?:/)?$",
+      "routeKeys": {
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/women\\-cell/(?<nxtPsection>[^/]+?)/new(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/women-cell/[section]/new.segments/admin/dashboard/$d$cell/$d$section/new$segment",
+          "source": "^/admin/dashboard/women\\-cell/(?<nxtPsection>[^/]+?)/new\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section/new(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/admin/dashboard/[cell]/[section]/new",
+      "regex": "^/admin/dashboard/([^/]+?)/([^/]+?)/new(?:/)?$",
+      "routeKeys": {
+        "nxtPcell": "nxtPcell",
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/(?<nxtPcell>[^/]+?)/(?<nxtPsection>[^/]+?)/new(?:/)?$",
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/[cell]/[section]/new.segments/admin/dashboard/$d$cell/$d$section/new$segment",
+          "source": "^/admin/dashboard/(?<nxtPcell>[^/]+?)/(?<nxtPsection>[^/]+?)/new\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section/new(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPcell": "nxtPcell",
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/admin/dashboard/[cell]/[section]/[index]/edit",
+      "regex": "^/admin/dashboard/([^/]+?)/([^/]+?)/([^/]+?)/edit(?:/)?$",
+      "routeKeys": {
+        "nxtPcell": "nxtPcell",
+        "nxtPsection": "nxtPsection",
+        "nxtPindex": "nxtPindex"
+      },
+      "namedRegex": "^/admin/dashboard/(?<nxtPcell>[^/]+?)/(?<nxtPsection>[^/]+?)/(?<nxtPindex>[^/]+?)/edit(?:/)?$",
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/[cell]/[section]/[index]/edit.segments/admin/dashboard/$d$cell/$d$section/$d$index/edit$segment",
+          "source": "^/admin/dashboard/(?<nxtPcell>[^/]+?)/(?<nxtPsection>[^/]+?)/(?<nxtPindex>[^/]+?)/edit\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section/\\$d\\$index/edit(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPcell": "nxtPcell",
+            "nxtPsection": "nxtPsection",
+            "nxtPindex": "nxtPindex"
+          }
+        }
+      ]
+    },
+    {
       "page": "/api/admin/about-docs/[kind]",
       "regex": "^/api/admin/about\\-docs/([^/]+?)(?:/)?$",
       "routeKeys": {
@@ -1502,12 +1882,6 @@
       "namedRegex": "^/admin/dashboard/aicte/new(?:/)?$"
     },
     {
-      "page": "/admin/dashboard/alumni",
-      "regex": "^/admin/dashboard/alumni(?:/)?$",
-      "routeKeys": {},
-      "namedRegex": "^/admin/dashboard/alumni(?:/)?$"
-    },
-    {
       "page": "/admin/dashboard/departments",
       "regex": "^/admin/dashboard/departments(?:/)?$",
       "routeKeys": {},
@@ -1524,12 +1898,6 @@
       "regex": "^/admin/dashboard/facilities/new(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/admin/dashboard/facilities/new(?:/)?$"
-    },
-    {
-      "page": "/admin/dashboard/grievance",
-      "regex": "^/admin/dashboard/grievance(?:/)?$",
-      "routeKeys": {},
-      "namedRegex": "^/admin/dashboard/grievance(?:/)?$"
     },
     {
       "page": "/admin/dashboard/mandatory-disclosure",
@@ -1580,18 +1948,6 @@
       "namedRegex": "^/admin/dashboard/principal(?:/)?$"
     },
     {
-      "page": "/admin/dashboard/public-grievance",
-      "regex": "^/admin/dashboard/public\\-grievance(?:/)?$",
-      "routeKeys": {},
-      "namedRegex": "^/admin/dashboard/public\\-grievance(?:/)?$"
-    },
-    {
-      "page": "/admin/dashboard/she-cell",
-      "regex": "^/admin/dashboard/she\\-cell(?:/)?$",
-      "routeKeys": {},
-      "namedRegex": "^/admin/dashboard/she\\-cell(?:/)?$"
-    },
-    {
       "page": "/admin/dashboard/tenders",
       "regex": "^/admin/dashboard/tenders(?:/)?$",
       "routeKeys": {},
@@ -1626,12 +1982,6 @@
       "regex": "^/admin/dashboard/vision\\-mission(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/admin/dashboard/vision\\-mission(?:/)?$"
-    },
-    {
-      "page": "/admin/dashboard/women-cell",
-      "regex": "^/admin/dashboard/women\\-cell(?:/)?$",
-      "routeKeys": {},
-      "namedRegex": "^/admin/dashboard/women\\-cell(?:/)?$"
     },
     {
       "page": "/admin/login",
@@ -1758,6 +2108,12 @@
       "regex": "^/cells(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/cells(?:/)?$"
+    },
+    {
+      "page": "/clubs",
+      "regex": "^/clubs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/clubs(?:/)?$"
     },
     {
       "page": "/contact",

@@ -1,0 +1,58 @@
+{
+  "status": 307,
+  "headers": {
+    "location": "/admin/login",
+    "link": "</_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/admin/layout,_N_T_/admin/dashboard/layout,_N_T_/admin/dashboard/[cell]/layout,_N_T_/admin/dashboard/[cell]/[section]/layout,_N_T_/admin/dashboard/[cell]/[section]/new/layout,_N_T_/admin/dashboard/[cell]/[section]/new/page"
+  },
+  "postponed": "1948:11[\"section\"][1,{\"nextSegmentId\":2,\"rootFormatContext\":{\"insertionMode\":0,\"selectedValue\":null,\"tagScope\":0,\"viewTransition\":null},\"progressiveChunkSize\":12800,\"resumableState\":{\"idPrefix\":\"\",\"nextFormID\":0,\"streamingFormat\":0,\"instructions\":96,\"hasBody\":true,\"hasHtml\":true,\"unknownResources\":{\"font\":{\"/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2\":[],\"/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2\":[],\"/_next/static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2\":[]}},\"dnsResources\":{},\"connectResources\":{\"default\":{},\"anonymous\":{},\"credentials\":{}},\"imageResources\":{},\"styleResources\":{\"/_next/static/chunks/07os084ex_szi.css\":null,\"/_next/static/chunks/06ybay7uiykmo.css\":null},\"scriptResources\":{\"/_next/static/chunks/3j2d556z-uppx.js\":null,\"/_next/static/chunks/3rxx2a2-mheoe.js\":null,\"/_next/static/chunks/2eip17fzcnkp9.js\":null,\"/_next/static/chunks/334g8j_-0mdjf.js\":null,\"/_next/static/chunks/turbopack-2lihmh2pdnr2x.js\":null,\"/_next/static/chunks/2t2o8qldma6mf.js\":null,\"/_next/static/chunks/2tnbd7t-cw6vt.js\":null,\"/_next/static/chunks/12os63zyvr38z.js\":null,\"/_next/static/chunks/2lrdlcuzo7-hg.js\":null},\"moduleUnknownResources\":{},\"moduleScriptResources\":{\"/_next/static/chunks/3j2d556z-uppx.js\":null}},\"replayNodes\":[[\"sc\",0,[[\"Context\",0,[[\"Context\",0,[[\"ServerInsertedHTMLProvider\",0,[[\"Context\",0,[[\"id\",0,[[\"aK\",0,[[\"aX\",0,[[\"aG\",0,[[\"ic\",0,[[\"Fragment\",0,[[\"Context\",2,[[\"Context\",0,[[\"Context\",0,[[\"Context\",0,[[\"Context\",0,[[\"Context\",0,[[\"Context\",0,[[\"aK\",0,[[\"aX\",0,[[\"aG\",0,[[\"au\",0,[[\"al\",0,[[\"__next_root_layout_boundary__\",1,[[\"Fragment\",\"c\",[[\"html\",1,[[\"body\",0,[[\"Suspense\",0,[],0,[\"Suspense Fallback\",0,[],null],0],[\"Suspense\",2,[],1,[\"Suspense Fallback\",2,[],null],1]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],\"replaySlots\":null}]null",
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/admin/dashboard/$d$cell/$d$section/new/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 114752,
+    "slots": {
+      "children": {
+        "hints": 114784,
+        "slots": {
+          "children": {
+            "hints": 114784,
+            "slots": {
+              "children": {
+                "hints": 114784,
+                "slots": {
+                  "children": {
+                    "hints": 114784,
+                    "slots": {
+                      "children": {
+                        "hints": 114784,
+                        "slots": {
+                          "children": {
+                            "hints": 114848,
+                            "slots": null
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/2652b8622b9d9356855498186af22a7556ec4d78493d878b38210399dd9438ad/$/admin/dashboard/women-cell/[section]/new",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/admin/dashboard/[cell]/[section]/new/page"
+    },
+    "isFallback": true
+  }
+}

@@ -16,8 +16,8 @@ R.c("server/chunks/ssr/_next-internal_server_app_about_page_actions_mjs_1ldsubux
 R.c("server/chunks/ssr/[root-of-the-server]__0td2c7jecqk-8._.js")
 R.c("server/chunks/ssr/lib_about-docs-public_ts_0lr8ie6m3r_m2._.js")
 R.c("server/chunks/ssr/_1yvj4m5ivq2so._.js")
-R.c("server/chunks/ssr/node_modules_next_dist_06lqf1upg5g2y._.js")
 R.c("server/chunks/ssr/node_modules_next_dist_111k5_rmmuyub._.js")
+R.c("server/chunks/ssr/node_modules_next_dist_06lqf1upg5g2y._.js")
 R.c("server/chunks/ssr/lib_04bxtrqwsagzq._.js")
 R.m(54367)
 module.exports=R.m(54367).exports

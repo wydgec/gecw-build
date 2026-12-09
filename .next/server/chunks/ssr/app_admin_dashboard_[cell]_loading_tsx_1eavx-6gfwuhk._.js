@@ -1,0 +1,3 @@
+module.exports=[90123,a=>{"use strict";var b=a.i(7997);a.s(["default",0,function(){return(0,b.jsxs)("div",{className:"mx-auto max-w-6xl animate-pulse space-y-6",children:[(0,b.jsx)("div",{className:"h-8 w-64 rounded-xl bg-white"}),(0,b.jsx)("div",{className:"grid gap-4 sm:grid-cols-2 lg:grid-cols-4",children:[0,1,2,3].map(a=>(0,b.jsx)("div",{className:"h-36 rounded-2xl bg-white"},a))})]})}])},70447,function(a){a.n(a.i(90123))}];
+
+//# sourceMappingURL=app_admin_dashboard_%5Bcell%5D_loading_tsx_1eavx-6gfwuhk._.js.map

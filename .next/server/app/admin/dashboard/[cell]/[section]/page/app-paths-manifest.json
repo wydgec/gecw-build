@@ -1,0 +1,3 @@
+{
+  "/admin/dashboard/[cell]/[section]/page": "app/admin/dashboard/[cell]/[section]/page.js"
+}

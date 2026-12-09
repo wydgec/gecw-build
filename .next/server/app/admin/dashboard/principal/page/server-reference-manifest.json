@@ -1,6 +1,6 @@
 {
   "node": {
-    "801faba6a4e2f8121f9eed8aa695a051b68a5f6343": {
+    "80b46af4a27bb94cbf24b8d78ae319e40e541ae003": {
       "workers": {
         "app/admin/dashboard/principal/page": {
           "moduleId": 29052,
@@ -10,19 +10,19 @@
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/departments-public.ts"
     },
-    "80e20af626c89830182909b471905c5ba3403b8a32": {
+    "80ea7e64fe9b0b361f30d366251280de05b1c98511": {
       "workers": {
         "app/admin/dashboard/principal/page": {
           "moduleId": 29052,
           "async": false,
-          "durability": "bec5789de9449a22881a36d48a7a0e0c"
+          "durability": "8a78ed3fc229ddaa8fa7b3eddf4b7ec4"
         }
       },
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/news-events-public.ts",
       "durability": {
-        "bec5789de9449a22881a36d48a7a0e0c": {
-          "codeHash": "27e63be2c6d5f3d2e4cabd982752f30e",
+        "8a78ed3fc229ddaa8fa7b3eddf4b7ec4": {
+          "codeHash": "3b82384c0d8383859c6ceb2430338d8a",
           "runtimeEnvVarsRead": [
             "NEWS_EVENTS_SHEET_ID",
             "NEXT_OTEL_FETCH_DISABLED",
@@ -41,19 +41,19 @@
         }
       }
     },
-    "80f62606331091b092e2b3737e78dfa1e84d3abede": {
+    "80366eb82d0bcea6526eeb1b5e60f6c71a987ab9d7": {
       "workers": {
         "app/admin/dashboard/principal/page": {
           "moduleId": 29052,
           "async": false,
-          "durability": "a49fe1b5514a234ad414edb5c88d257c"
+          "durability": "cae6a8c34ffdb5ae54c079efbf348a59"
         }
       },
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/notifications-public.ts",
       "durability": {
-        "a49fe1b5514a234ad414edb5c88d257c": {
-          "codeHash": "92655ea105018e2c9be3ab0bc42fc6f0",
+        "cae6a8c34ffdb5ae54c079efbf348a59": {
+          "codeHash": "be817416d5cae8f2fbf7f7eb4bf7aa03",
           "runtimeEnvVarsRead": [
             "NEXT_OTEL_FETCH_DISABLED",
             "NEXT_OTEL_PERFORMANCE_PREFIX",

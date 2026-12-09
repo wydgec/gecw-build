@@ -1,5 +1,5 @@
 var R=require("../../../../../chunks/[turbopack]_runtime.js")("server/app/api/admin/ai/tender/route.js")
-R.c("server/chunks/node_modules_unpdf_dist_03-jysbbyadqw._.js")
+R.c("server/chunks/node_modules_unpdf_dist_0v6f8gkvkcq_j._.js")
 R.c("server/chunks/[root-of-the-server]__1qa9a0z032js5._.js")
 R.c("server/chunks/node_modules_unpdf_dist_index_mjs_0vlubic8i_jlg._.js")
 R.c("server/chunks/_1wqjsrg_vnb4l._.js")

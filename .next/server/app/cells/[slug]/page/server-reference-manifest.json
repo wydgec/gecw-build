@@ -1,6 +1,6 @@
 {
   "node": {
-    "c06d1538eedfc225bc90b2cbfc6ee4ea45e3eecb85": {
+    "c033c18f4f2f92d7220f010aef2ca62932bb852ff1": {
       "workers": {
         "app/cells/[slug]/page": {
           "moduleId": 76653,

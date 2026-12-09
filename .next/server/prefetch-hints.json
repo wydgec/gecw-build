@@ -36,6 +36,132 @@
       }
     }
   },
+  "/admin/dashboard/[cell]/[section]/[index]/edit": {
+    "hints": 16448,
+    "slots": {
+      "children": {
+        "hints": 16480,
+        "slots": {
+          "children": {
+            "hints": 16480,
+            "slots": {
+              "children": {
+                "hints": 16480,
+                "slots": {
+                  "children": {
+                    "hints": 16480,
+                    "slots": {
+                      "children": {
+                        "hints": 16480,
+                        "slots": {
+                          "children": {
+                            "hints": 16480,
+                            "slots": {
+                              "children": {
+                                "hints": 16544,
+                                "slots": null
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "/admin/dashboard/[cell]/[section]/new": {
+    "hints": 114752,
+    "slots": {
+      "children": {
+        "hints": 114784,
+        "slots": {
+          "children": {
+            "hints": 114784,
+            "slots": {
+              "children": {
+                "hints": 114784,
+                "slots": {
+                  "children": {
+                    "hints": 114784,
+                    "slots": {
+                      "children": {
+                        "hints": 114784,
+                        "slots": {
+                          "children": {
+                            "hints": 114848,
+                            "slots": null
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "/admin/dashboard/[cell]/[section]": {
+    "hints": 114752,
+    "slots": {
+      "children": {
+        "hints": 114784,
+        "slots": {
+          "children": {
+            "hints": 114784,
+            "slots": {
+              "children": {
+                "hints": 114784,
+                "slots": {
+                  "children": {
+                    "hints": 114784,
+                    "slots": {
+                      "children": {
+                        "hints": 114848,
+                        "slots": null
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "/admin/dashboard/[cell]": {
+    "hints": 114752,
+    "slots": {
+      "children": {
+        "hints": 114784,
+        "slots": {
+          "children": {
+            "hints": 114784,
+            "slots": {
+              "children": {
+                "hints": 114784,
+                "slots": {
+                  "children": {
+                    "hints": 114848,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
   "/admin/dashboard/affiliation/[slug]/edit": {
     "hints": 16448,
     "slots": {
@@ -187,30 +313,6 @@
     }
   },
   "/admin/dashboard/aicte": {
-    "hints": 114752,
-    "slots": {
-      "children": {
-        "hints": 114784,
-        "slots": {
-          "children": {
-            "hints": 114784,
-            "slots": {
-              "children": {
-                "hints": 114784,
-                "slots": {
-                  "children": {
-                    "hints": 114848,
-                    "slots": null
-                  }
-                }
-              }
-            }
-          }
-        }
-      }
-    }
-  },
-  "/admin/dashboard/alumni": {
     "hints": 114752,
     "slots": {
       "children": {
@@ -497,30 +599,6 @@
     }
   },
   "/admin/dashboard/facilities": {
-    "hints": 114752,
-    "slots": {
-      "children": {
-        "hints": 114784,
-        "slots": {
-          "children": {
-            "hints": 114784,
-            "slots": {
-              "children": {
-                "hints": 114784,
-                "slots": {
-                  "children": {
-                    "hints": 114848,
-                    "slots": null
-                  }
-                }
-              }
-            }
-          }
-        }
-      }
-    }
-  },
-  "/admin/dashboard/grievance": {
     "hints": 114752,
     "slots": {
       "children": {
@@ -959,54 +1037,6 @@
       }
     }
   },
-  "/admin/dashboard/public-grievance": {
-    "hints": 114752,
-    "slots": {
-      "children": {
-        "hints": 114784,
-        "slots": {
-          "children": {
-            "hints": 114784,
-            "slots": {
-              "children": {
-                "hints": 114784,
-                "slots": {
-                  "children": {
-                    "hints": 114848,
-                    "slots": null
-                  }
-                }
-              }
-            }
-          }
-        }
-      }
-    }
-  },
-  "/admin/dashboard/she-cell": {
-    "hints": 114752,
-    "slots": {
-      "children": {
-        "hints": 114784,
-        "slots": {
-          "children": {
-            "hints": 114784,
-            "slots": {
-              "children": {
-                "hints": 114784,
-                "slots": {
-                  "children": {
-                    "hints": 114848,
-                    "slots": null
-                  }
-                }
-              }
-            }
-          }
-        }
-      }
-    }
-  },
   "/admin/dashboard/tenders/[slug]/edit": {
     "hints": 16448,
     "slots": {
@@ -1229,30 +1259,6 @@
       }
     }
   },
-  "/admin/dashboard/women-cell": {
-    "hints": 114752,
-    "slots": {
-      "children": {
-        "hints": 114784,
-        "slots": {
-          "children": {
-            "hints": 114784,
-            "slots": {
-              "children": {
-                "hints": 114784,
-                "slots": {
-                  "children": {
-                    "hints": 114848,
-                    "slots": null
-                  }
-                }
-              }
-            }
-          }
-        }
-      }
-    }
-  },
   "/admin/login": {
     "hints": 16448,
     "slots": {
@@ -1320,6 +1326,20 @@
     }
   },
   "/cells": {
+    "hints": 114752,
+    "slots": {
+      "children": {
+        "hints": 114784,
+        "slots": {
+          "children": {
+            "hints": 114848,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "/clubs": {
     "hints": 114752,
     "slots": {
       "children": {
