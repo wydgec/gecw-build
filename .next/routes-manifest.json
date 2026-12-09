@@ -1293,6 +1293,25 @@
     },
     {
       "sourcePage": "/departments/[slug]/faculty/[member]",
+      "page": "/departments/ce/faculty/[member]",
+      "regex": "^/departments/ce/faculty/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPmember": "nxtPmember"
+      },
+      "namedRegex": "^/departments/ce/faculty/(?<nxtPmember>[^/]+?)(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/departments/ce/faculty/[member].segments/departments/$d$slug/faculty/$d$member$segment",
+          "source": "^/departments/ce/faculty/(?<nxtPmember>[^/]+?)\\.segments/departments/\\$d\\$slug/faculty/\\$d\\$member(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPmember": "nxtPmember"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/departments/[slug]/faculty/[member]",
       "page": "/departments/cse/faculty/[member]",
       "regex": "^/departments/cse/faculty/([^/]+?)(?:/)?$",
       "routeKeys": {
@@ -1304,6 +1323,63 @@
         {
           "destination": "/departments/cse/faculty/[member].segments/departments/$d$slug/faculty/$d$member$segment",
           "source": "^/departments/cse/faculty/(?<nxtPmember>[^/]+?)\\.segments/departments/\\$d\\$slug/faculty/\\$d\\$member(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPmember": "nxtPmember"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/departments/[slug]/faculty/[member]",
+      "page": "/departments/ece/faculty/[member]",
+      "regex": "^/departments/ece/faculty/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPmember": "nxtPmember"
+      },
+      "namedRegex": "^/departments/ece/faculty/(?<nxtPmember>[^/]+?)(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/departments/ece/faculty/[member].segments/departments/$d$slug/faculty/$d$member$segment",
+          "source": "^/departments/ece/faculty/(?<nxtPmember>[^/]+?)\\.segments/departments/\\$d\\$slug/faculty/\\$d\\$member(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPmember": "nxtPmember"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/departments/[slug]/faculty/[member]",
+      "page": "/departments/eee/faculty/[member]",
+      "regex": "^/departments/eee/faculty/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPmember": "nxtPmember"
+      },
+      "namedRegex": "^/departments/eee/faculty/(?<nxtPmember>[^/]+?)(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/departments/eee/faculty/[member].segments/departments/$d$slug/faculty/$d$member$segment",
+          "source": "^/departments/eee/faculty/(?<nxtPmember>[^/]+?)\\.segments/departments/\\$d\\$slug/faculty/\\$d\\$member(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPmember": "nxtPmember"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/departments/[slug]/faculty/[member]",
+      "page": "/departments/me/faculty/[member]",
+      "regex": "^/departments/me/faculty/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPmember": "nxtPmember"
+      },
+      "namedRegex": "^/departments/me/faculty/(?<nxtPmember>[^/]+?)(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/departments/me/faculty/[member].segments/departments/$d$slug/faculty/$d$member$segment",
+          "source": "^/departments/me/faculty/(?<nxtPmember>[^/]+?)\\.segments/departments/\\$d\\$slug/faculty/\\$d\\$member(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
           "routeKeys": {
             "nxtPmember": "nxtPmember"
           }

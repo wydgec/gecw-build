@@ -1,3 +1,3 @@
-module.exports=[22942,a=>{"use strict";var b=a.i(10167),c=a.i(24714),d=a.i(41882);a.S([c,"80152b814ae745cadda94317a9ca107236c4617a91,k",0,d,"808da8b80883c7aba83c1a616e64acd99ff81bc887,k",0,b,"809bf50e524eb142c39be6552d9bbb1140bfd415f8,k"],22942)}];
+module.exports=[22942,a=>{"use strict";var b=a.i(10167),c=a.i(24714),d=a.i(41882);a.S([b,"801faba6a4e2f8121f9eed8aa695a051b68a5f6343,k",0,c,"80e20af626c89830182909b471905c5ba3403b8a32,k",0,d,"80f62606331091b092e2b3737e78dfa1e84d3abede,k"],22942)}];
 
 //# sourceMappingURL=1jng_app_admin_dashboard_departments_%5Bcode%5D_%5Bsection%5D_page_actions_mjs_0-jr4g17j37w_._.js.map

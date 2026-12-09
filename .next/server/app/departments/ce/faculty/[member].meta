@@ -1,0 +1,53 @@
+{
+  "status": 200,
+  "headers": {
+    "link": "</_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "x-next-prelude-metadata": "0",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/departments/layout,_N_T_/departments/[slug]/layout,_N_T_/departments/[slug]/faculty/layout,_N_T_/departments/[slug]/faculty/[member]/layout,_N_T_/departments/[slug]/faculty/[member]/page"
+  },
+  "postponed": "4185:10[\"member\"][1,{\"nextSegmentId\":6,\"rootFormatContext\":{\"insertionMode\":0,\"selectedValue\":null,\"tagScope\":0,\"viewTransition\":null},\"progressiveChunkSize\":12800,\"resumableState\":{\"idPrefix\":\"\",\"nextFormID\":0,\"streamingFormat\":0,\"instructions\":96,\"hasBody\":true,\"hasHtml\":true,\"unknownResources\":{\"font\":{\"/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2\":[],\"/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2\":[],\"/_next/static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2\":[]}},\"dnsResources\":{},\"connectResources\":{\"default\":{},\"anonymous\":{},\"credentials\":{}},\"imageResources\":{},\"styleResources\":{\"/_next/static/chunks/07os084ex_szi.css\":null,\"/_next/static/chunks/02dnmyfmdo591.css\":null},\"scriptResources\":{\"/_next/static/chunks/3j2d556z-uppx.js\":null,\"/_next/static/chunks/3rxx2a2-mheoe.js\":null,\"/_next/static/chunks/2eip17fzcnkp9.js\":null,\"/_next/static/chunks/334g8j_-0mdjf.js\":null,\"/_next/static/chunks/turbopack-2lihmh2pdnr2x.js\":null,\"/_next/static/chunks/2t2o8qldma6mf.js\":null,\"/_next/static/chunks/29j5mzocsmhy3.js\":null,\"/_next/static/chunks/0lj9daiu60aju.js\":null},\"moduleUnknownResources\":{},\"moduleScriptResources\":{\"/_next/static/chunks/3j2d556z-uppx.js\":null}},\"replayNodes\":[[\"sc\",0,[[\"Context\",0,[[\"Context\",0,[[\"ServerInsertedHTMLProvider\",0,[[\"Context\",0,[[\"id\",0,[[\"aK\",0,[[\"aX\",0,[[\"aG\",0,[[\"ic\",0,[[\"Fragment\",0,[[\"Context\",2,[[\"Context\",0,[[\"Context\",0,[[\"Context\",0,[[\"Context\",0,[[\"Context\",0,[[\"Context\",0,[[\"aK\",0,[[\"aX\",0,[[\"aG\",0,[[\"au\",0,[[\"al\",0,[[\"__next_root_layout_boundary__\",1,[[\"Fragment\",\"c\",[[\"html\",1,[[\"body\",0,[[\"Suspense\",0,[],0,[\"Suspense Fallback\",0,[],null],0],[\"Suspense\",2,[],1,[\"Suspense Fallback\",2,[],null],1],[null,1,[[\"Activity\",\"departments\",[[\"Context\",\"departments\",[[null,2,[[\"Fragment\",0,[[\"E\",0,[[\"D\",0,[[\"Fragment\",0,[[\"n\",0,[[\"Fragment\",0,[[\"G\",0,[[\"Fragment\",0,[[null,0,[[\"m\",0,[[\"x\",0,[[\"w\",0,[[\"F\",0,[[\"Context\",0,[[\"Fragment\",\"c\",[[null,1,[[\"Activity\",\"slug|d\",[[\"Context\",\"slug|d\",[[null,2,[[\"Fragment\",0,[[\"E\",0,[[\"D\",0,[[\"Fragment\",0,[[\"n\",0,[[\"Fragment\",0,[[\"G\",0,[[\"Fragment\",0,[[null,0,[[\"Fragment\",0,[[\"x\",0,[[\"w\",0,[[\"F\",0,[[\"Context\",0,[[null,0,[[\"Context\",0,[[\"Fragment\",\"c\",[[null,1,[[\"Activity\",\"faculty\",[[\"Context\",\"faculty\",[[null,2,[[\"Fragment\",0,[[\"E\",0,[[\"D\",0,[[\"Fragment\",0,[[\"n\",0,[[\"Fragment\",0,[[\"G\",0,[[\"Suspense\",0,[[null,0,[[\"Fragment\",0,[[\"x\",0,[[\"w\",0,[[\"F\",0,[[\"Context\",0,[[null,0,[[\"Context\",0,[[\"Fragment\",\"c\",[[null,1,[[\"Activity\",\"member|d\",[[\"Context\",\"member|d\",[[null,2,[[\"Fragment\",0,[[\"E\",0,[[\"D\",0,[[\"Fragment\",0,[[\"n\",0,[[\"Fragment\",0,[[\"G\",0,[[\"Suspense\",0,[[null,0,[[\"Fragment\",0,[[\"x\",0,[[\"w\",0,[[\"F\",0,[[\"Context\",0,[[null,0,[[\"Context\",0,[[\"Fragment\",\"c\",[[null,1,[[\"Activity\",\"__PAGE__\",[[\"Context\",\"__PAGE__\",[[null,2,[[\"Fragment\",0,[[\"E\",0,[[\"D\",0,[[\"Fragment\",0,[[\"n\",0,[[\"Fragment\",0,[[\"G\",0,[[\"Suspense\",0,[[null,0,[[\"Fragment\",0,[[\"x\",0,[[\"w\",0,[[\"F\",0,[[\"Context\",0,[[\"Fragment\",\"c\",[[\"__next_outlet_boundary__\",2,[[\"Suspense\",0,[],5,[\"Suspense Fallback\",0,[],null],5]],null]],{\"0\":4}]],null]],null]],null]],null]],null]],null]],null,[\"Suspense Fallback\",0,[],null],3]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null],[\"iu\",\"/departments/$d$slug/faculty/$d$member/__PAGE__/_head\",[[\"Fragment\",\"h\",[[\"__next_metadata_boundary__\",2,[[\"div\",0,[[\"Suspense\",0,[],2,[\"Suspense Fallback\",0,[],null],2]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],\"replaySlots\":null}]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",
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/departments/$d$slug/faculty/$d$member/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 114752,
+    "slots": {
+      "children": {
+        "hints": 114784,
+        "slots": {
+          "children": {
+            "hints": 114784,
+            "slots": {
+              "children": {
+                "hints": 114784,
+                "slots": {
+                  "children": {
+                    "hints": 114784,
+                    "slots": {
+                      "children": {
+                        "hints": 114848,
+                        "slots": null
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/29d3bb55c6d7b92d9457da0990a3b54ee43c950ca44b570d558a54eeed04b4fe/$/departments/ce/faculty/[member]",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/departments/[slug]/faculty/[member]/page"
+    },
+    "isFallback": true
+  }
+}

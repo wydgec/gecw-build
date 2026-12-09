@@ -1,3 +1,3 @@
-module.exports=[8592,a=>{"use strict";var b=a.i(41882);a.S([b,"808da8b80883c7aba83c1a616e64acd99ff81bc887,k"],8592)}];
+module.exports=[8592,a=>{"use strict";var b=a.i(41882);a.S([b,"80f62606331091b092e2b3737e78dfa1e84d3abede,k"],8592)}];
 
 //# sourceMappingURL=_next-internal_server_app_news_page_actions_mjs_0fj96jsdml7ht._.js.map
