@@ -1,6 +1,6 @@
 {
   "node": {
-    "80be3f72e3681b16eb667e9825f39b9f57146dd08b": {
+    "80f33ca630a20750166b9b1ed1df760d116ddf706d": {
       "workers": {
         "app/api/admin/mandatory-disclosure/[slug]/route": {
           "moduleId": 13168,
@@ -10,19 +10,19 @@
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/departments-public.ts"
     },
-    "802c2ca6aae9ae128ffd901c99cb84e8f91ca13c58": {
+    "80268b6d89eafd572e8fa36f324575869c9e763fe3": {
       "workers": {
         "app/api/admin/mandatory-disclosure/[slug]/route": {
           "moduleId": 13168,
           "async": false,
-          "durability": "f584176f37778231e35724461a011bb4"
+          "durability": "ce025f3da55a101356968d6e843af8da"
         }
       },
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/news-events-public.ts",
       "durability": {
-        "f584176f37778231e35724461a011bb4": {
-          "codeHash": "72da827596a4d1f16495eec9240e3ac4",
+        "ce025f3da55a101356968d6e843af8da": {
+          "codeHash": "d31c90d08803a79ddc679b9b57ac8cab",
           "runtimeEnvVarsRead": [
             "NEWS_EVENTS_SHEET_ID",
             "NEXT_OTEL_FETCH_DISABLED",
@@ -41,19 +41,19 @@
         }
       }
     },
-    "80c44270cab70e302a9b450221b3237f101791f045": {
+    "809b0ddceb1ea24281c493bbbe9cd80d6ce93478c6": {
       "workers": {
         "app/api/admin/mandatory-disclosure/[slug]/route": {
           "moduleId": 13168,
           "async": false,
-          "durability": "afcdea1ad7abf8f338e2e39e50d3019f"
+          "durability": "8803ecf40563d950f09ac8f64890ddeb"
         }
       },
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/notifications-public.ts",
       "durability": {
-        "afcdea1ad7abf8f338e2e39e50d3019f": {
-          "codeHash": "15efc978f0fd429a8a4e56ed7d847419",
+        "8803ecf40563d950f09ac8f64890ddeb": {
+          "codeHash": "dd558ac0b873a6fbcc081a7652371fb7",
           "runtimeEnvVarsRead": [
             "NEXT_OTEL_FETCH_DISABLED",
             "NEXT_OTEL_PERFORMANCE_PREFIX",
@@ -72,7 +72,7 @@
         }
       }
     },
-    "807d30c18e355ca3a90197678c4cda515d7d94a791": {
+    "805ba39614d795307ff0b4ed5b05982a23c6c00495": {
       "workers": {
         "app/api/admin/mandatory-disclosure/[slug]/route": {
           "moduleId": 13168,
@@ -82,19 +82,19 @@
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/mandatory-disclosure-public.ts"
     },
-    "c0ad6836d50909427acc9cace2308ddbc540ffd7ee": {
+    "c03f9398517ae7f80baec6430f6e2402edd2a93c0f": {
       "workers": {
         "app/api/admin/mandatory-disclosure/[slug]/route": {
           "moduleId": 13168,
           "async": false,
-          "durability": "d80b2042871015bc7fa79ff026a69721"
+          "durability": "cb17d825bfe7bda28eecd856af5ce334"
         }
       },
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/news-content.ts",
       "durability": {
-        "d80b2042871015bc7fa79ff026a69721": {
-          "codeHash": "6ebcaccb1e6985984cd15c13067bf762",
+        "cb17d825bfe7bda28eecd856af5ce334": {
+          "codeHash": "ab2165e2043bbce664fdc701ebb65f41",
           "runtimeEnvVarsRead": [
             "NEXT_OTEL_PERFORMANCE_PREFIX",
             "NEXT_OTEL_VERBOSE",
