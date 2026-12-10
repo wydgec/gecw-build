@@ -2,13 +2,13 @@
 2:"$Sreact.suspense"
 3:"/_next/static/chunks/2t2o8qldma6mf.js"
 4:"/_next/static/chunks/1ohaaj6mew6vt.js"
-5:"/_next/static/chunks/2fypjsr1g_43c.js"
+5:"/_next/static/chunks/2fp1svp-oed8v.js"
 6:I[60554,["$3","$4","$5"],"MacNav"]
 7:I[39756,["$3","$4","$5"],"default"]
 8:I[37457,["$3","$4","$5"],"default"]
 9:I[76841,["$3","$4","$5"],"Footer"]
 17:"/_next/static/chunks/3qnklw7iwdc-9.js"
-18:"/_next/static/chunks/30tn4gjm3hjqu.js"
+18:"/_next/static/chunks/2u5ujyfykighc.js"
 19:"NotificationsTable"
 1a:I[28535,["$3","$4","$5","$17","$18"],"$19"]
 1b:I[97367,["$3","$4","$5"],"OutletBoundary"]
@@ -18,7 +18,7 @@
 22:I[97367,["$3","$4","$5"],"$21"]
 23:I[27201,["$3","$4","$5"],"IconMark"]
 :HL["/_next/static/chunks/07os084ex_szi.css","style"]
-:HL["/_next/static/chunks/22xyc89_e5r_8.css","style"]
+:HL["/_next/static/chunks/1ji3unsg6y8he.css","style"]
 b:X
 b:C
 c:X
@@ -30,7 +30,7 @@ f:C
 13:C
 1e:X
 1e:C
-16:[["children",{"s":"__PAGE__","h":162,"d":{"r":["$","$1","c",{"children":[["$","$L1a",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/30tn4gjm3hjqu.js","async":true}]],["$","$L1b",null,{"children":["$","$2",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}],"p":"$@1d","v":"$1e","s":"$c"}}]]
+16:[["children",{"s":"__PAGE__","h":162,"d":{"r":["$","$1","c",{"children":[["$","$L1a",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/2u5ujyfykighc.js","async":true}]],["$","$L1b",null,{"children":["$","$2",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}],"p":"$@1d","v":"$1e","s":"$c"}}]]
 14:[["children",{"s":"notifications","h":98,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@15","v":"$f","s":"$c"},"c":"$Q16"}]]
 10:[["children",{"s":"dashboard","h":98,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/3qnklw7iwdc-9.js","async":true}]],["$","$2",null,{"fallback":["$","div",null,{"className":"flex min-h-svh flex-1 items-center justify-center bg-[#F5F4F0] px-6 text-navy","children":["$","p",null,{"className":"text-base text-neutral-600","children":"Loading workspace…"}]}],"children":"$L11"}]]}],"p":"$@12","v":"$13","s":"$c"},"c":"$Q14"}]]
 d:[["children",{"s":"admin","h":98,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
@@ -38,7 +38,7 @@ d:[["children",{"s":"admin","h":98,"d":{"r":["$","$1","c",{"children":[null,["$"
 25:C
 28:X
 28:C
-0:{"t":{"t":{"s":"","h":82,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/07os084ex_szi.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/22xyc89_e5r_8.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2t2o8qldma6mf.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1ohaaj6mew6vt.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2fypjsr1g_43c.js","async":true}]],["$","html",null,{"lang":"en","className":"T19VSG_variable _8Li5zG_variable Tt4oMW_variable h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col","children":[["$","$2",null,{"fallback":null,"children":["$","$L6",null,{}]}],["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$2",null,{"fallback":null,"children":["$","$L9",null,{}]}]]}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Notifications | GECW Admin"}],["$","meta","1",{"name":"description","content":"A tradition of excellence and forward-thinking engineering education."}],["$","link","2",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L23","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@24","v":"$25","s":"$c"}},"u":"$@26","a":"$@27","b":"jPQeaCU58pkPI6DkpCN1y","r":"$28"}
+0:{"t":{"t":{"s":"","h":82,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/07os084ex_szi.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1ji3unsg6y8he.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2t2o8qldma6mf.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1ohaaj6mew6vt.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2fp1svp-oed8v.js","async":true}]],["$","html",null,{"lang":"en","className":"T19VSG_variable _8Li5zG_variable Tt4oMW_variable h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col","children":[["$","$2",null,{"fallback":null,"children":["$","$L6",null,{}]}],["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$2",null,{"fallback":null,"children":["$","$L9",null,{}]}]]}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Notifications | GECW Admin"}],["$","meta","1",{"name":"description","content":"A tradition of excellence and forward-thinking engineering education."}],["$","link","2",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L23","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@24","v":"$25","s":"$c"}},"u":"$@26","a":"$@27","b":"jJudp7aPkNPJpbNmPAvXo","r":"$28"}
 1c:null
 26:true
 27:[]
