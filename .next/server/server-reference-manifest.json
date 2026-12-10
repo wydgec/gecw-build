@@ -1,6 +1,6 @@
 {
   "node": {
-    "8088afa1d07ba2dce6662b5de57664beeb456f184d": {
+    "806f3aec8a34dd82b578b5efa2a1041ad24608926c": {
       "workers": {
         "app/admin/dashboard/[cell]/[section]/[index]/edit/page": {
           "moduleId": 59152,
@@ -302,369 +302,369 @@
       "filename": "lib/departments-public.ts",
       "exportedName": "$$RSC_SERVER_CACHE_0"
     },
-    "802367a27c22e0779bc56acb974da9726b968778ff": {
+    "80a547e44a8b06ab801777d54202470b8d96047edc": {
       "workers": {
         "app/admin/dashboard/[cell]/[section]/[index]/edit/page": {
           "moduleId": 59152,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/[cell]/[section]/new/page": {
           "moduleId": 75708,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/[cell]/[section]/page": {
           "moduleId": 67182,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/[cell]/page": {
           "moduleId": 4403,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/affiliation/[slug]/edit/page": {
           "moduleId": 82665,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/affiliation/new/page": {
           "moduleId": 40763,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/affiliation/page": {
           "moduleId": 30094,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/aicte/[slug]/edit/page": {
           "moduleId": 52397,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/aicte/new/page": {
           "moduleId": 92475,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/aicte/page": {
           "moduleId": 69021,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/departments/[code]/[section]/[id]/edit/page": {
           "moduleId": 28218,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/departments/[code]/[section]/new/page": {
           "moduleId": 36778,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/departments/[code]/[section]/page": {
           "moduleId": 22942,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/departments/[code]/page": {
           "moduleId": 63927,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/departments/page": {
           "moduleId": 92934,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/facilities/[id]/edit/page": {
           "moduleId": 48076,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/facilities/[id]/page": {
           "moduleId": 6356,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/facilities/new/page": {
           "moduleId": 6114,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/facilities/page": {
           "moduleId": 15591,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/mandatory-disclosure/[slug]/edit/page": {
           "moduleId": 4871,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/mandatory-disclosure/[slug]/page": {
           "moduleId": 23552,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/mandatory-disclosure/new/page": {
           "moduleId": 15168,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/mandatory-disclosure/page": {
           "moduleId": 84211,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/news-events/[slug]/edit/page": {
           "moduleId": 34891,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/news-events/[slug]/page": {
           "moduleId": 18542,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/news-events/new/page": {
           "moduleId": 91691,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/news-events/page": {
           "moduleId": 74745,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/notifications/[slug]/edit/page": {
           "moduleId": 80909,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/notifications/[slug]/page": {
           "moduleId": 29618,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/notifications/new/page": {
           "moduleId": 95664,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/notifications/page": {
           "moduleId": 29902,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/page": {
           "moduleId": 50564,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/placement-cell/page": {
           "moduleId": 60326,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/principal/page": {
           "moduleId": 29052,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/tenders/[slug]/edit/page": {
           "moduleId": 84671,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/tenders/[slug]/page": {
           "moduleId": 47976,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/tenders/new/page": {
           "moduleId": 21175,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/tenders/page": {
           "moduleId": 92700,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/users/edit/page": {
           "moduleId": 89209,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/users/new/page": {
           "moduleId": 25906,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/users/page": {
           "moduleId": 59704,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/dashboard/vision-mission/page": {
           "moduleId": 10073,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/login/page": {
           "moduleId": 703,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/admin/page": {
           "moduleId": 27854,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/about-docs/[kind]/[slug]/route": {
           "moduleId": 80896,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/about-docs/[kind]/route": {
           "moduleId": 67332,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/ai/about-doc/route": {
           "moduleId": 58151,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/ai/notification/extras/route": {
           "moduleId": 80066,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/ai/notification/route": {
           "moduleId": 93517,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/ai/tender/route": {
           "moduleId": 22900,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/auth/callback/route": {
           "moduleId": 28148,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/cells/[id]/route": {
           "moduleId": 11928,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/departments/[code]/route": {
           "moduleId": 53776,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/departments/route": {
           "moduleId": 34326,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/drive/upload/route": {
           "moduleId": 75177,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/facilities/[id]/route": {
           "moduleId": 61757,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/facilities/route": {
           "moduleId": 29023,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/mandatory-disclosure/[slug]/route": {
           "moduleId": 13168,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/mandatory-disclosure/route": {
           "moduleId": 60598,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/news-events/[slug]/route": {
           "moduleId": 78461,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/news-events/route": {
           "moduleId": 65449,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/notifications/[slug]/route": {
           "moduleId": 71773,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/notifications/route": {
           "moduleId": 68680,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/placement-cell/route": {
           "moduleId": 78967,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/principal/route": {
           "moduleId": 21991,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/tenders/[slug]/route": {
           "moduleId": 3698,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/tenders/route": {
           "moduleId": 98851,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/users/route": {
           "moduleId": 73762,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/api/admin/vision-mission/route": {
           "moduleId": 29525,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/news/[slug]/page": {
           "moduleId": 61504,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         },
         "app/page": {
           "moduleId": 84752,
           "async": false,
-          "durability": "021561b86ae20a7959dd456291b2d899"
+          "durability": "da8f06fabc448cb414b529bc50962e67"
         }
       },
       "filename": "lib/news-events-public.ts",
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "durability": {
-        "021561b86ae20a7959dd456291b2d899": {
-          "codeHash": "3d5cbf07c3b50b06bb8675c39494aed1",
+        "da8f06fabc448cb414b529bc50962e67": {
+          "codeHash": "3e46d0e287e911bc7623d15284b1605c",
           "runtimeEnvVarsRead": [
             "NEWS_EVENTS_SHEET_ID",
             "NEXT_OTEL_FETCH_DISABLED",
@@ -683,374 +683,374 @@
         }
       }
     },
-    "80bb3af2820e9926dbca8c959a028819b6a02fbc2d": {
+    "80dd3d65d625c615aaa1a16e68fb195f2c595f6bf1": {
       "workers": {
         "app/admin/dashboard/[cell]/[section]/[index]/edit/page": {
           "moduleId": 59152,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/[cell]/[section]/new/page": {
           "moduleId": 75708,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/[cell]/[section]/page": {
           "moduleId": 67182,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/[cell]/page": {
           "moduleId": 4403,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/affiliation/[slug]/edit/page": {
           "moduleId": 82665,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/affiliation/new/page": {
           "moduleId": 40763,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/affiliation/page": {
           "moduleId": 30094,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/aicte/[slug]/edit/page": {
           "moduleId": 52397,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/aicte/new/page": {
           "moduleId": 92475,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/aicte/page": {
           "moduleId": 69021,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/departments/[code]/[section]/[id]/edit/page": {
           "moduleId": 28218,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/departments/[code]/[section]/new/page": {
           "moduleId": 36778,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/departments/[code]/[section]/page": {
           "moduleId": 22942,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/departments/[code]/page": {
           "moduleId": 63927,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/departments/page": {
           "moduleId": 92934,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/facilities/[id]/edit/page": {
           "moduleId": 48076,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/facilities/[id]/page": {
           "moduleId": 6356,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/facilities/new/page": {
           "moduleId": 6114,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/facilities/page": {
           "moduleId": 15591,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/mandatory-disclosure/[slug]/edit/page": {
           "moduleId": 4871,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/mandatory-disclosure/[slug]/page": {
           "moduleId": 23552,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/mandatory-disclosure/new/page": {
           "moduleId": 15168,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/mandatory-disclosure/page": {
           "moduleId": 84211,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/news-events/[slug]/edit/page": {
           "moduleId": 34891,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/news-events/[slug]/page": {
           "moduleId": 18542,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/news-events/new/page": {
           "moduleId": 91691,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/news-events/page": {
           "moduleId": 74745,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/notifications/[slug]/edit/page": {
           "moduleId": 80909,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/notifications/[slug]/page": {
           "moduleId": 29618,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/notifications/new/page": {
           "moduleId": 95664,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/notifications/page": {
           "moduleId": 29902,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/page": {
           "moduleId": 50564,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/placement-cell/page": {
           "moduleId": 60326,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/principal/page": {
           "moduleId": 29052,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/tenders/[slug]/edit/page": {
           "moduleId": 84671,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/tenders/[slug]/page": {
           "moduleId": 47976,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/tenders/new/page": {
           "moduleId": 21175,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/tenders/page": {
           "moduleId": 92700,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/users/edit/page": {
           "moduleId": 89209,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/users/new/page": {
           "moduleId": 25906,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/users/page": {
           "moduleId": 59704,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/dashboard/vision-mission/page": {
           "moduleId": 10073,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/login/page": {
           "moduleId": 703,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/admin/page": {
           "moduleId": 27854,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/about-docs/[kind]/[slug]/route": {
           "moduleId": 80896,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/about-docs/[kind]/route": {
           "moduleId": 67332,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/ai/about-doc/route": {
           "moduleId": 58151,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/ai/notification/extras/route": {
           "moduleId": 80066,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/ai/notification/route": {
           "moduleId": 93517,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/ai/tender/route": {
           "moduleId": 22900,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/auth/callback/route": {
           "moduleId": 28148,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/cells/[id]/route": {
           "moduleId": 11928,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/departments/[code]/route": {
           "moduleId": 53776,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/departments/route": {
           "moduleId": 34326,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/drive/upload/route": {
           "moduleId": 75177,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/facilities/[id]/route": {
           "moduleId": 61757,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/facilities/route": {
           "moduleId": 29023,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/mandatory-disclosure/[slug]/route": {
           "moduleId": 13168,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/mandatory-disclosure/route": {
           "moduleId": 60598,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/news-events/[slug]/route": {
           "moduleId": 78461,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/news-events/route": {
           "moduleId": 65449,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/notifications/[slug]/route": {
           "moduleId": 71773,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/notifications/route": {
           "moduleId": 68680,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/placement-cell/route": {
           "moduleId": 78967,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/principal/route": {
           "moduleId": 21991,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/tenders/[slug]/route": {
           "moduleId": 3698,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/tenders/route": {
           "moduleId": 98851,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/users/route": {
           "moduleId": 73762,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/api/admin/vision-mission/route": {
           "moduleId": 29525,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/news/[slug]/page": {
           "moduleId": 61504,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/news/page": {
           "moduleId": 8592,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         },
         "app/page": {
           "moduleId": 84752,
           "async": false,
-          "durability": "ca1f2a8d93f7fec9330a58fa423e4130"
+          "durability": "960f6dddb71e65107ae1941a578e1710"
         }
       },
       "filename": "lib/notifications-public.ts",
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "durability": {
-        "ca1f2a8d93f7fec9330a58fa423e4130": {
-          "codeHash": "fab9a57661e4ac54b2e751868c8cf72d",
+        "960f6dddb71e65107ae1941a578e1710": {
+          "codeHash": "25e76aad9037b53b08003b1b3591776b",
           "runtimeEnvVarsRead": [
             "NEXT_OTEL_FETCH_DISABLED",
             "NEXT_OTEL_PERFORMANCE_PREFIX",
@@ -1069,7 +1069,7 @@
         }
       }
     },
-    "c0e2bae8f316093d12f308e506ab874e8a8dea9d67": {
+    "c0b7ded607b62141ca18810621efd9152408592d5b": {
       "workers": {
         "app/api/admin/cells/[id]/route": {
           "moduleId": 11928,
@@ -1091,7 +1091,7 @@
       "filename": "lib/cells-public.ts",
       "exportedName": "$$RSC_SERVER_CACHE_0"
     },
-    "80ea65017b90726bafe42fb951174c30e71ba89c4b": {
+    "8039f699287fa04cdf70293496fdbc95b8626a1c9f": {
       "workers": {
         "app/about/page": {
           "moduleId": 26661,
@@ -1113,29 +1113,29 @@
       "filename": "lib/mandatory-disclosure-public.ts",
       "exportedName": "$$RSC_SERVER_CACHE_0"
     },
-    "c0fb86005ba61361ed58c8dea2e4e188d5d907f0f1": {
+    "c062214c4f2d81e54af9eac1f55e198ca44dd8139a": {
       "workers": {
         "app/api/admin/mandatory-disclosure/[slug]/route": {
           "moduleId": 13168,
           "async": false,
-          "durability": "0dfa04d92114d7720ec7cb0a70d17b12"
+          "durability": "07f354006cc79b664de472f2a1994509"
         },
         "app/api/admin/mandatory-disclosure/route": {
           "moduleId": 60598,
           "async": false,
-          "durability": "0dfa04d92114d7720ec7cb0a70d17b12"
+          "durability": "07f354006cc79b664de472f2a1994509"
         },
         "app/news/[slug]/page": {
           "moduleId": 61504,
           "async": false,
-          "durability": "0dfa04d92114d7720ec7cb0a70d17b12"
+          "durability": "07f354006cc79b664de472f2a1994509"
         }
       },
       "filename": "lib/news-content.ts",
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "durability": {
-        "0dfa04d92114d7720ec7cb0a70d17b12": {
-          "codeHash": "902888c32f329c7993c14874309fce68",
+        "07f354006cc79b664de472f2a1994509": {
+          "codeHash": "376690516ed312f96fa1aefe32a873d6",
           "runtimeEnvVarsRead": [
             "NEXT_OTEL_PERFORMANCE_PREFIX",
             "NEXT_OTEL_VERBOSE",
@@ -1150,7 +1150,7 @@
         }
       }
     },
-    "80d0edc759e4d7737102a3fafccd2b114da363d208": {
+    "8077f2025e7573f2e7073946337b4547642a12ab47": {
       "workers": {
         "app/api/admin/placement-cell/route": {
           "moduleId": 78967,
@@ -1164,7 +1164,7 @@
       "filename": "lib/placement-cell-public.ts",
       "exportedName": "$$RSC_SERVER_CACHE_0"
     },
-    "8048246e207e0985ccbf2fa9978026a9c5466c93f9": {
+    "8093c968a01c9dd83e9e561208344f38fe1cc41875": {
       "workers": {
         "app/api/admin/tenders/route": {
           "moduleId": 98851,
@@ -1182,24 +1182,24 @@
       "filename": "lib/tenders-public.ts",
       "exportedName": "$$RSC_SERVER_CACHE_0"
     },
-    "80ab83690ae077595139514697c2c915441343e25f": {
+    "8094ba648ef5843517ca41316af44bb055d549ff70": {
       "workers": {
         "app/facilities/page": {
           "moduleId": 28587,
           "async": false,
-          "durability": "8878f227cc61fbda42a364d21725a765"
+          "durability": "96739ef04ce778fde3305f3b2b1fafbe"
         },
         "app/page": {
           "moduleId": 84752,
           "async": false,
-          "durability": "8878f227cc61fbda42a364d21725a765"
+          "durability": "96739ef04ce778fde3305f3b2b1fafbe"
         }
       },
       "filename": "lib/facilities-public.ts",
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "durability": {
-        "8878f227cc61fbda42a364d21725a765": {
-          "codeHash": "ec3231c18aef439a71f4dc9ab9a56d49",
+        "96739ef04ce778fde3305f3b2b1fafbe": {
+          "codeHash": "93c535da0a0f39bdeda8fb48b60e40ed",
           "runtimeEnvVarsRead": [
             "FACILITIES_SHEET_ID",
             "NEXT_OTEL_FETCH_DISABLED",
@@ -1218,7 +1218,7 @@
         }
       }
     },
-    "80e5beea2e476d3fb787861f263eef99ccdc1cb95b": {
+    "801abe66ebb927c19da0314171fdb0e2aef922bf28": {
       "workers": {
         "app/about/page": {
           "moduleId": 26661,
@@ -1232,17 +1232,7 @@
       "filename": "lib/college-info.ts",
       "exportedName": "$$RSC_SERVER_CACHE_0"
     },
-    "80438e8c1087cb2dd749e615d6b4cec6607f9f8a4e": {
-      "workers": {
-        "app/about/page": {
-          "moduleId": 26661,
-          "async": false
-        }
-      },
-      "filename": "lib/about-docs-public.ts",
-      "exportedName": "$$RSC_SERVER_CACHE_1"
-    },
-    "8094cd68e9e3bf7b84e41aebfd3796f3f791bf564c": {
+    "801c9e639dce6aca65b1e4ba732832212d8e7b0ebc": {
       "workers": {
         "app/about/page": {
           "moduleId": 26661,
@@ -1252,7 +1242,17 @@
       "filename": "lib/about-docs-public.ts",
       "exportedName": "$$RSC_SERVER_CACHE_0"
     },
-    "c0dc4023517a82f523253564e7669a286520172024": {
+    "80afb466afba400386d6071b2a0184a28c5f79d8d5": {
+      "workers": {
+        "app/about/page": {
+          "moduleId": 26661,
+          "async": false
+        }
+      },
+      "filename": "lib/about-docs-public.ts",
+      "exportedName": "$$RSC_SERVER_CACHE_1"
+    },
+    "c019f60dccd4c84d1bf6d688640a209e964e1713e5": {
       "workers": {
         "app/departments/[slug]/faculty/[member]/page": {
           "moduleId": 1497,
@@ -1276,5 +1276,5 @@
     }
   },
   "edge": {},
-  "encryptionKey": "yE7xPjCn453eFtED6k3kkmrI3IaEl8o9+49wr2ieP3E="
+  "encryptionKey": "OaXTwG7PynK26YVuR+eMgImwt6aBjfKriajcT2c8q4Q="
 }

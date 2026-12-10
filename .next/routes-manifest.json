@@ -379,6 +379,25 @@
     },
     {
       "sourcePage": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
+      "page": "/admin/dashboard/departments/ce/news/[id]/edit",
+      "regex": "^/admin/dashboard/departments/ce/news/([^/]+?)/edit(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/admin/dashboard/departments/ce/news/(?<nxtPid>[^/]+?)/edit(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/departments/ce/news/[id]/edit.segments/admin/dashboard/departments/$d$code/$d$section/$d$id/edit$segment",
+          "source": "^/admin/dashboard/departments/ce/news/(?<nxtPid>[^/]+?)/edit\\.segments/admin/dashboard/departments/\\$d\\$code/\\$d\\$section/\\$d\\$id/edit(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPid": "nxtPid"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "page": "/admin/dashboard/departments/ce/newsletters/[id]/edit",
       "regex": "^/admin/dashboard/departments/ce/newsletters/([^/]+?)/edit(?:/)?$",
       "routeKeys": {
@@ -506,6 +525,25 @@
         {
           "destination": "/admin/dashboard/departments/cse/magazines/[id]/edit.segments/admin/dashboard/departments/$d$code/$d$section/$d$id/edit$segment",
           "source": "^/admin/dashboard/departments/cse/magazines/(?<nxtPid>[^/]+?)/edit\\.segments/admin/dashboard/departments/\\$d\\$code/\\$d\\$section/\\$d\\$id/edit(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPid": "nxtPid"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
+      "page": "/admin/dashboard/departments/cse/news/[id]/edit",
+      "regex": "^/admin/dashboard/departments/cse/news/([^/]+?)/edit(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/admin/dashboard/departments/cse/news/(?<nxtPid>[^/]+?)/edit(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/departments/cse/news/[id]/edit.segments/admin/dashboard/departments/$d$code/$d$section/$d$id/edit$segment",
+          "source": "^/admin/dashboard/departments/cse/news/(?<nxtPid>[^/]+?)/edit\\.segments/admin/dashboard/departments/\\$d\\$code/\\$d\\$section/\\$d\\$id/edit(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
           "routeKeys": {
             "nxtPid": "nxtPid"
           }
@@ -649,6 +687,25 @@
     },
     {
       "sourcePage": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
+      "page": "/admin/dashboard/departments/ece/news/[id]/edit",
+      "regex": "^/admin/dashboard/departments/ece/news/([^/]+?)/edit(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/admin/dashboard/departments/ece/news/(?<nxtPid>[^/]+?)/edit(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/departments/ece/news/[id]/edit.segments/admin/dashboard/departments/$d$code/$d$section/$d$id/edit$segment",
+          "source": "^/admin/dashboard/departments/ece/news/(?<nxtPid>[^/]+?)/edit\\.segments/admin/dashboard/departments/\\$d\\$code/\\$d\\$section/\\$d\\$id/edit(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPid": "nxtPid"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "page": "/admin/dashboard/departments/ece/newsletters/[id]/edit",
       "regex": "^/admin/dashboard/departments/ece/newsletters/([^/]+?)/edit(?:/)?$",
       "routeKeys": {
@@ -784,6 +841,25 @@
     },
     {
       "sourcePage": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
+      "page": "/admin/dashboard/departments/eee/news/[id]/edit",
+      "regex": "^/admin/dashboard/departments/eee/news/([^/]+?)/edit(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/admin/dashboard/departments/eee/news/(?<nxtPid>[^/]+?)/edit(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/departments/eee/news/[id]/edit.segments/admin/dashboard/departments/$d$code/$d$section/$d$id/edit$segment",
+          "source": "^/admin/dashboard/departments/eee/news/(?<nxtPid>[^/]+?)/edit\\.segments/admin/dashboard/departments/\\$d\\$code/\\$d\\$section/\\$d\\$id/edit(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPid": "nxtPid"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "page": "/admin/dashboard/departments/eee/newsletters/[id]/edit",
       "regex": "^/admin/dashboard/departments/eee/newsletters/([^/]+?)/edit(?:/)?$",
       "routeKeys": {
@@ -911,6 +987,25 @@
         {
           "destination": "/admin/dashboard/departments/me/magazines/[id]/edit.segments/admin/dashboard/departments/$d$code/$d$section/$d$id/edit$segment",
           "source": "^/admin/dashboard/departments/me/magazines/(?<nxtPid>[^/]+?)/edit\\.segments/admin/dashboard/departments/\\$d\\$code/\\$d\\$section/\\$d\\$id/edit(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPid": "nxtPid"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
+      "page": "/admin/dashboard/departments/me/news/[id]/edit",
+      "regex": "^/admin/dashboard/departments/me/news/([^/]+?)/edit(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/admin/dashboard/departments/me/news/(?<nxtPid>[^/]+?)/edit(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/departments/me/news/[id]/edit.segments/admin/dashboard/departments/$d$code/$d$section/$d$id/edit$segment",
+          "source": "^/admin/dashboard/departments/me/news/(?<nxtPid>[^/]+?)/edit\\.segments/admin/dashboard/departments/\\$d\\$code/\\$d\\$section/\\$d\\$id/edit(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
           "routeKeys": {
             "nxtPid": "nxtPid"
           }
