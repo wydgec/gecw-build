@@ -1013,6 +1013,64 @@
       }
     }
   },
+  "/admin/dashboard/placement-cell/records": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 96,
+                    "slots": {
+                      "children": {
+                        "hints": 160,
+                        "slots": null
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "/admin/dashboard/placement-cell/recruiters": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 96,
+                    "slots": {
+                      "children": {
+                        "hints": 160,
+                        "slots": null
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
   "/admin/dashboard/principal": {
     "hints": 64,
     "slots": {
@@ -1301,6 +1359,35 @@
           "children": {
             "hints": 114848,
             "slots": null
+          }
+        }
+      }
+    }
+  },
+  "/cells/[slug]/activities/[activity]": {
+    "hints": 114752,
+    "slots": {
+      "children": {
+        "hints": 114784,
+        "slots": {
+          "children": {
+            "hints": 114784,
+            "slots": {
+              "children": {
+                "hints": 114784,
+                "slots": {
+                  "children": {
+                    "hints": 114784,
+                    "slots": {
+                      "children": {
+                        "hints": 114848,
+                        "slots": null
+                      }
+                    }
+                  }
+                }
+              }
+            }
           }
         }
       }

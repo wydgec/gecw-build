@@ -175,6 +175,16 @@
       "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
       "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
     ],
+    "[project]/app/admin/dashboard/placement-cell/records/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/admin/dashboard/placement-cell/recruiters/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
     "[project]/app/admin/dashboard/principal/page": [
       "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
       "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
@@ -231,6 +241,11 @@
       "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
     ],
     "[project]/app/admissions/page": [
+      "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
+      "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
+      "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"
+    ],
+    "[project]/app/cells/[slug]/activities/[activity]/page": [
       "static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2",
       "static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2",
       "static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2"

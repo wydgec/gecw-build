@@ -1809,6 +1809,44 @@
       ]
     },
     {
+      "sourcePage": "/cells/[slug]/activities/[activity]",
+      "page": "/cells/gbot/activities/[activity]",
+      "regex": "^/cells/gbot/activities/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPactivity": "nxtPactivity"
+      },
+      "namedRegex": "^/cells/gbot/activities/(?<nxtPactivity>[^/]+?)(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/cells/gbot/activities/[activity].segments/cells/$d$slug/activities/$d$activity$segment",
+          "source": "^/cells/gbot/activities/(?<nxtPactivity>[^/]+?)\\.segments/cells/\\$d\\$slug/activities/\\$d\\$activity(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPactivity": "nxtPactivity"
+          }
+        }
+      ]
+    },
+    {
+      "page": "/cells/[slug]/activities/[activity]",
+      "regex": "^/cells/([^/]+?)/activities/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug",
+        "nxtPactivity": "nxtPactivity"
+      },
+      "namedRegex": "^/cells/(?<nxtPslug>[^/]+?)/activities/(?<nxtPactivity>[^/]+?)(?:/)?$",
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/cells/[slug]/activities/[activity].segments/cells/$d$slug/activities/$d$activity$segment",
+          "source": "^/cells/(?<nxtPslug>[^/]+?)/activities/(?<nxtPactivity>[^/]+?)\\.segments/cells/\\$d\\$slug/activities/\\$d\\$activity(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPslug": "nxtPslug",
+            "nxtPactivity": "nxtPactivity"
+          }
+        }
+      ]
+    },
+    {
       "page": "/departments/[slug]",
       "regex": "^/departments/([^/]+?)(?:/)?$",
       "routeKeys": {
@@ -2111,6 +2149,18 @@
       "regex": "^/admin/dashboard/placement\\-cell(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/admin/dashboard/placement\\-cell(?:/)?$"
+    },
+    {
+      "page": "/admin/dashboard/placement-cell/records",
+      "regex": "^/admin/dashboard/placement\\-cell/records(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/dashboard/placement\\-cell/records(?:/)?$"
+    },
+    {
+      "page": "/admin/dashboard/placement-cell/recruiters",
+      "regex": "^/admin/dashboard/placement\\-cell/recruiters(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/dashboard/placement\\-cell/recruiters(?:/)?$"
     },
     {
       "page": "/admin/dashboard/principal",
