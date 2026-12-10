@@ -1,6 +1,6 @@
 {
   "node": {
-    "80f33ca630a20750166b9b1ed1df760d116ddf706d": {
+    "80b9d8570bcacf1e728358e011431d325226ff7a07": {
       "workers": {
         "app/admin/dashboard/notifications/page": {
           "moduleId": 29902,
@@ -10,19 +10,19 @@
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/departments-public.ts"
     },
-    "80268b6d89eafd572e8fa36f324575869c9e763fe3": {
+    "80d9370b84dd92eae0785c2e357db0fab0a7d9aad2": {
       "workers": {
         "app/admin/dashboard/notifications/page": {
           "moduleId": 29902,
           "async": false,
-          "durability": "ce025f3da55a101356968d6e843af8da"
+          "durability": "562de37aee72459185a7c76c7088cdd4"
         }
       },
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/news-events-public.ts",
       "durability": {
-        "ce025f3da55a101356968d6e843af8da": {
-          "codeHash": "d31c90d08803a79ddc679b9b57ac8cab",
+        "562de37aee72459185a7c76c7088cdd4": {
+          "codeHash": "c1c18bae09d06e9e5e7fffb278975507",
           "runtimeEnvVarsRead": [
             "NEWS_EVENTS_SHEET_ID",
             "NEXT_OTEL_FETCH_DISABLED",
@@ -41,19 +41,19 @@
         }
       }
     },
-    "809b0ddceb1ea24281c493bbbe9cd80d6ce93478c6": {
+    "80587acd3fa8af7024003de14bbf6f74bb3c6856d4": {
       "workers": {
         "app/admin/dashboard/notifications/page": {
           "moduleId": 29902,
           "async": false,
-          "durability": "8803ecf40563d950f09ac8f64890ddeb"
+          "durability": "e227680c9f3832a30b395bae1fd4c50d"
         }
       },
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/notifications-public.ts",
       "durability": {
-        "8803ecf40563d950f09ac8f64890ddeb": {
-          "codeHash": "dd558ac0b873a6fbcc081a7652371fb7",
+        "e227680c9f3832a30b395bae1fd4c50d": {
+          "codeHash": "853352c19a4a6b68c134ecbc5d7a11d0",
           "runtimeEnvVarsRead": [
             "NEXT_OTEL_FETCH_DISABLED",
             "NEXT_OTEL_PERFORMANCE_PREFIX",

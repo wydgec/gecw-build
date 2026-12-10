@@ -37,28 +37,28 @@
     }
   },
   "/admin/dashboard/[cell]/[section]/[index]/edit": {
-    "hints": 16448,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 16480,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 16480,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 16480,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 16480,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 16480,
+                        "hints": 96,
                         "slots": {
                           "children": {
-                            "hints": 16480,
+                            "hints": 96,
                             "slots": {
                               "children": {
-                                "hints": 16544,
+                                "hints": 160,
                                 "slots": null
                               }
                             }
@@ -76,25 +76,25 @@
     }
   },
   "/admin/dashboard/[cell]/[section]/new": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114784,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 114784,
+                        "hints": 96,
                         "slots": {
                           "children": {
-                            "hints": 114848,
+                            "hints": 160,
                             "slots": null
                           }
                         }
@@ -110,22 +110,22 @@
     }
   },
   "/admin/dashboard/[cell]/[section]": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114784,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 114848,
+                        "hints": 160,
                         "slots": null
                       }
                     }
@@ -139,19 +139,19 @@
     }
   },
   "/admin/dashboard/[cell]": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114848,
+                    "hints": 160,
                     "slots": null
                   }
                 }
@@ -163,25 +163,25 @@
     }
   },
   "/admin/dashboard/affiliation/[slug]/edit": {
-    "hints": 16448,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 16480,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 16480,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 16480,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 16480,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 16480,
+                        "hints": 96,
                         "slots": {
                           "children": {
-                            "hints": 16544,
+                            "hints": 160,
                             "slots": null
                           }
                         }
@@ -197,22 +197,22 @@
     }
   },
   "/admin/dashboard/affiliation/new": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114784,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 114848,
+                        "hints": 160,
                         "slots": null
                       }
                     }
@@ -226,19 +226,19 @@
     }
   },
   "/admin/dashboard/affiliation": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114848,
+                    "hints": 160,
                     "slots": null
                   }
                 }
@@ -250,25 +250,25 @@
     }
   },
   "/admin/dashboard/aicte/[slug]/edit": {
-    "hints": 16448,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 16480,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 16480,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 16480,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 16480,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 16480,
+                        "hints": 96,
                         "slots": {
                           "children": {
-                            "hints": 16544,
+                            "hints": 160,
                             "slots": null
                           }
                         }
@@ -284,22 +284,22 @@
     }
   },
   "/admin/dashboard/aicte/new": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114784,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 114848,
+                        "hints": 160,
                         "slots": null
                       }
                     }
@@ -313,19 +313,19 @@
     }
   },
   "/admin/dashboard/aicte": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114848,
+                    "hints": 160,
                     "slots": null
                   }
                 }
@@ -337,31 +337,31 @@
     }
   },
   "/admin/dashboard/departments/[code]/[section]/[id]/edit": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114784,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 114784,
+                        "hints": 96,
                         "slots": {
                           "children": {
-                            "hints": 114784,
+                            "hints": 96,
                             "slots": {
                               "children": {
-                                "hints": 114784,
+                                "hints": 96,
                                 "slots": {
                                   "children": {
-                                    "hints": 114848,
+                                    "hints": 160,
                                     "slots": null
                                   }
                                 }
@@ -381,28 +381,28 @@
     }
   },
   "/admin/dashboard/departments/[code]/[section]/new": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114784,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 114784,
+                        "hints": 96,
                         "slots": {
                           "children": {
-                            "hints": 114784,
+                            "hints": 96,
                             "slots": {
                               "children": {
-                                "hints": 114848,
+                                "hints": 160,
                                 "slots": null
                               }
                             }
@@ -420,25 +420,25 @@
     }
   },
   "/admin/dashboard/departments/[code]/[section]": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114784,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 114784,
+                        "hints": 96,
                         "slots": {
                           "children": {
-                            "hints": 114848,
+                            "hints": 160,
                             "slots": null
                           }
                         }
@@ -454,22 +454,22 @@
     }
   },
   "/admin/dashboard/departments/[code]": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114784,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 114848,
+                        "hints": 160,
                         "slots": null
                       }
                     }
@@ -483,19 +483,19 @@
     }
   },
   "/admin/dashboard/departments": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114848,
+                    "hints": 160,
                     "slots": null
                   }
                 }
@@ -507,25 +507,25 @@
     }
   },
   "/admin/dashboard/facilities/[id]/edit": {
-    "hints": 16448,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 16480,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 16480,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 16480,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 16480,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 16480,
+                        "hints": 96,
                         "slots": {
                           "children": {
-                            "hints": 16544,
+                            "hints": 160,
                             "slots": null
                           }
                         }
@@ -541,22 +541,22 @@
     }
   },
   "/admin/dashboard/facilities/[id]": {
-    "hints": 16448,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 16480,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 16480,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 16480,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 16480,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 16544,
+                        "hints": 160,
                         "slots": null
                       }
                     }
@@ -570,22 +570,22 @@
     }
   },
   "/admin/dashboard/facilities/new": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114784,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 114848,
+                        "hints": 160,
                         "slots": null
                       }
                     }
@@ -599,19 +599,19 @@
     }
   },
   "/admin/dashboard/facilities": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114848,
+                    "hints": 160,
                     "slots": null
                   }
                 }
@@ -623,25 +623,25 @@
     }
   },
   "/admin/dashboard/mandatory-disclosure/[slug]/edit": {
-    "hints": 16448,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 16480,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 16480,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 16480,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 16480,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 16480,
+                        "hints": 96,
                         "slots": {
                           "children": {
-                            "hints": 16544,
+                            "hints": 160,
                             "slots": null
                           }
                         }
@@ -657,22 +657,22 @@
     }
   },
   "/admin/dashboard/mandatory-disclosure/[slug]": {
-    "hints": 16448,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 16480,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 16480,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 16480,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 16480,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 16544,
+                        "hints": 160,
                         "slots": null
                       }
                     }
@@ -686,22 +686,22 @@
     }
   },
   "/admin/dashboard/mandatory-disclosure/new": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114784,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 114848,
+                        "hints": 160,
                         "slots": null
                       }
                     }
@@ -715,19 +715,19 @@
     }
   },
   "/admin/dashboard/mandatory-disclosure": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114848,
+                    "hints": 160,
                     "slots": null
                   }
                 }
@@ -739,25 +739,25 @@
     }
   },
   "/admin/dashboard/news-events/[slug]/edit": {
-    "hints": 16448,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 16480,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 16480,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 16480,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 16480,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 16480,
+                        "hints": 96,
                         "slots": {
                           "children": {
-                            "hints": 16544,
+                            "hints": 160,
                             "slots": null
                           }
                         }
@@ -773,22 +773,22 @@
     }
   },
   "/admin/dashboard/news-events/[slug]": {
-    "hints": 16448,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 16480,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 16480,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 16480,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 16480,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 16544,
+                        "hints": 160,
                         "slots": null
                       }
                     }
@@ -802,22 +802,22 @@
     }
   },
   "/admin/dashboard/news-events/new": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114784,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 114848,
+                        "hints": 160,
                         "slots": null
                       }
                     }
@@ -831,19 +831,19 @@
     }
   },
   "/admin/dashboard/news-events": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114848,
+                    "hints": 160,
                     "slots": null
                   }
                 }
@@ -855,25 +855,25 @@
     }
   },
   "/admin/dashboard/notifications/[slug]/edit": {
-    "hints": 16448,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 16480,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 16480,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 16480,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 16480,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 16480,
+                        "hints": 96,
                         "slots": {
                           "children": {
-                            "hints": 16544,
+                            "hints": 160,
                             "slots": null
                           }
                         }
@@ -889,22 +889,22 @@
     }
   },
   "/admin/dashboard/notifications/[slug]": {
-    "hints": 16448,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 16480,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 16480,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 16480,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 16480,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 16544,
+                        "hints": 160,
                         "slots": null
                       }
                     }
@@ -918,22 +918,22 @@
     }
   },
   "/admin/dashboard/notifications/new": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114784,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 114848,
+                        "hints": 160,
                         "slots": null
                       }
                     }
@@ -947,19 +947,19 @@
     }
   },
   "/admin/dashboard/notifications": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114848,
+                    "hints": 160,
                     "slots": null
                   }
                 }
@@ -971,16 +971,16 @@
     }
   },
   "/admin/dashboard": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114848,
+                "hints": 160,
                 "slots": null
               }
             }
@@ -990,19 +990,19 @@
     }
   },
   "/admin/dashboard/placement-cell": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114848,
+                    "hints": 160,
                     "slots": null
                   }
                 }
@@ -1014,19 +1014,19 @@
     }
   },
   "/admin/dashboard/principal": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114848,
+                    "hints": 160,
                     "slots": null
                   }
                 }
@@ -1038,25 +1038,25 @@
     }
   },
   "/admin/dashboard/tenders/[slug]/edit": {
-    "hints": 16448,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 16480,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 16480,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 16480,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 16480,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 16480,
+                        "hints": 96,
                         "slots": {
                           "children": {
-                            "hints": 16544,
+                            "hints": 160,
                             "slots": null
                           }
                         }
@@ -1072,22 +1072,22 @@
     }
   },
   "/admin/dashboard/tenders/[slug]": {
-    "hints": 16448,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 16480,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 16480,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 16480,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 16480,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 16544,
+                        "hints": 160,
                         "slots": null
                       }
                     }
@@ -1101,22 +1101,22 @@
     }
   },
   "/admin/dashboard/tenders/new": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114784,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 114848,
+                        "hints": 160,
                         "slots": null
                       }
                     }
@@ -1130,19 +1130,19 @@
     }
   },
   "/admin/dashboard/tenders": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114848,
+                    "hints": 160,
                     "slots": null
                   }
                 }
@@ -1154,22 +1154,22 @@
     }
   },
   "/admin/dashboard/users/edit": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114784,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 114848,
+                        "hints": 160,
                         "slots": null
                       }
                     }
@@ -1183,22 +1183,22 @@
     }
   },
   "/admin/dashboard/users/new": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114784,
+                    "hints": 96,
                     "slots": {
                       "children": {
-                        "hints": 114848,
+                        "hints": 160,
                         "slots": null
                       }
                     }
@@ -1212,19 +1212,19 @@
     }
   },
   "/admin/dashboard/users": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114848,
+                    "hints": 160,
                     "slots": null
                   }
                 }
@@ -1236,19 +1236,19 @@
     }
   },
   "/admin/dashboard/vision-mission": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114784,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 114784,
+                "hints": 96,
                 "slots": {
                   "children": {
-                    "hints": 114848,
+                    "hints": 160,
                     "slots": null
                   }
                 }
@@ -1260,16 +1260,16 @@
     }
   },
   "/admin/login": {
-    "hints": 16448,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 16480,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 16480,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 16544,
+                "hints": 160,
                 "slots": null
               }
             }
@@ -1279,13 +1279,13 @@
     }
   },
   "/admin": {
-    "hints": 114752,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 114784,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 114848,
+            "hints": 160,
             "slots": null
           }
         }

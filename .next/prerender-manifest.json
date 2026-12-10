@@ -151,9 +151,9 @@
     "/admin": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 9239,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1901,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -174,7 +174,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin",
       "dataRoute": "/admin.rsc",
-      "prefetchDataRoute": "/admin.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -187,9 +186,9 @@
     "/admin/dashboard": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 9961,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2021,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -210,7 +209,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard",
       "dataRoute": "/admin/dashboard.rsc",
-      "prefetchDataRoute": "/admin/dashboard.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -223,9 +221,9 @@
     "/admin/dashboard/affiliation": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 10464,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2006,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -246,7 +244,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/affiliation",
       "dataRoute": "/admin/dashboard/affiliation.rsc",
-      "prefetchDataRoute": "/admin/dashboard/affiliation.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -259,9 +256,9 @@
     "/admin/dashboard/affiliation/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 11115,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2012,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -282,7 +279,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/affiliation/new",
       "dataRoute": "/admin/dashboard/affiliation/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/affiliation/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -295,9 +291,9 @@
     "/admin/dashboard/aicte": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 10440,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2003,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -318,7 +314,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/aicte",
       "dataRoute": "/admin/dashboard/aicte.rsc",
-      "prefetchDataRoute": "/admin/dashboard/aicte.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -331,9 +326,9 @@
     "/admin/dashboard/aicte/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 11087,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2007,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -354,7 +349,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/aicte/new",
       "dataRoute": "/admin/dashboard/aicte/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/aicte/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -367,9 +361,9 @@
     "/admin/dashboard/alumni": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 11430,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2006,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -390,7 +384,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]",
       "dataRoute": "/admin/dashboard/alumni.rsc",
-      "prefetchDataRoute": "/admin/dashboard/alumni.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -403,9 +396,9 @@
     "/admin/dashboard/alumni/activities": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12958,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2078,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -426,7 +419,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/alumni/activities.rsc",
-      "prefetchDataRoute": "/admin/dashboard/alumni/activities.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -439,9 +431,9 @@
     "/admin/dashboard/alumni/activities/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13247,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1991,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -462,7 +454,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]/new",
       "dataRoute": "/admin/dashboard/alumni/activities/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/alumni/activities/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -475,9 +466,9 @@
     "/admin/dashboard/alumni/awards": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12973,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2091,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -498,7 +489,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/alumni/awards.rsc",
-      "prefetchDataRoute": "/admin/dashboard/alumni/awards.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -511,9 +501,9 @@
     "/admin/dashboard/alumni/awards/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13235,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1991,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -534,7 +524,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]/new",
       "dataRoute": "/admin/dashboard/alumni/awards/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/alumni/awards/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -547,9 +536,9 @@
     "/admin/dashboard/alumni/committee": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12963,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2082,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -570,7 +559,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/alumni/committee.rsc",
-      "prefetchDataRoute": "/admin/dashboard/alumni/committee.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -583,9 +571,9 @@
     "/admin/dashboard/alumni/committee/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13244,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1991,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -606,7 +594,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]/new",
       "dataRoute": "/admin/dashboard/alumni/committee/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/alumni/committee/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -619,9 +606,9 @@
     "/admin/dashboard/alumni/overview": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12941,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2085,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -642,7 +629,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/alumni/overview.rsc",
-      "prefetchDataRoute": "/admin/dashboard/alumni/overview.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -655,9 +641,9 @@
     "/admin/dashboard/departments": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 10441,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1999,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -678,7 +664,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments",
       "dataRoute": "/admin/dashboard/departments.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -691,9 +676,9 @@
     "/admin/dashboard/departments/ce": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13973,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2071,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -714,7 +699,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]",
       "dataRoute": "/admin/dashboard/departments/ce.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ce.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -727,9 +711,9 @@
     "/admin/dashboard/departments/ce/carousel": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15351,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2076,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -750,7 +734,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/ce/carousel.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ce/carousel.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -763,9 +746,9 @@
     "/admin/dashboard/departments/ce/carousel/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15861,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2076,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -786,7 +769,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/ce/carousel/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ce/carousel/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -799,9 +781,9 @@
     "/admin/dashboard/departments/ce/carousel/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16468,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2077,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -822,7 +804,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/ce/carousel/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ce/carousel/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -835,9 +816,9 @@
     "/admin/dashboard/departments/ce/facilities": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15355,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2074,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -858,7 +839,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/ce/facilities.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ce/facilities.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -871,9 +851,9 @@
     "/admin/dashboard/departments/ce/facilities/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15871,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2078,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -894,7 +874,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/ce/facilities/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ce/facilities/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -907,9 +886,9 @@
     "/admin/dashboard/departments/ce/facilities/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16478,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2079,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -930,7 +909,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/ce/facilities/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ce/facilities/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -943,9 +921,9 @@
     "/admin/dashboard/departments/ce/faculty": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15337,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2071,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -966,7 +944,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/ce/faculty.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ce/faculty.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -979,9 +956,9 @@
     "/admin/dashboard/departments/ce/faculty/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15835,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2075,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1002,7 +979,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/ce/faculty/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ce/faculty/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1015,9 +991,9 @@
     "/admin/dashboard/departments/ce/faculty/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16442,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2076,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1038,7 +1014,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/ce/faculty/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ce/faculty/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1051,9 +1026,9 @@
     "/admin/dashboard/departments/ce/hod": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15329,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2075,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1074,7 +1049,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/ce/hod.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ce/hod.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1087,9 +1061,9 @@
     "/admin/dashboard/departments/ce/magazines": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15349,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2073,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1110,7 +1084,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/ce/magazines.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ce/magazines.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1123,9 +1096,9 @@
     "/admin/dashboard/departments/ce/magazines/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15866,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2077,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1146,7 +1119,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/ce/magazines/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ce/magazines/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1159,9 +1131,9 @@
     "/admin/dashboard/departments/ce/magazines/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16473,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2078,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1182,7 +1154,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/ce/magazines/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ce/magazines/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1195,9 +1166,9 @@
     "/admin/dashboard/departments/ce/newsletters": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15361,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2075,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1218,7 +1189,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/ce/newsletters.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ce/newsletters.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1231,9 +1201,9 @@
     "/admin/dashboard/departments/ce/newsletters/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15876,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2079,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1254,7 +1224,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/ce/newsletters/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ce/newsletters/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1267,9 +1236,9 @@
     "/admin/dashboard/departments/ce/newsletters/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16483,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2080,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1290,7 +1259,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/ce/newsletters/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ce/newsletters/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1303,9 +1271,9 @@
     "/admin/dashboard/departments/ce/placements": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15355,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2074,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1326,7 +1294,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/ce/placements.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ce/placements.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1339,9 +1306,9 @@
     "/admin/dashboard/departments/ce/placements/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15849,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2078,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1362,7 +1329,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/ce/placements/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ce/placements/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1375,9 +1341,9 @@
     "/admin/dashboard/departments/ce/placements/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16456,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2079,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1398,7 +1364,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/ce/placements/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ce/placements/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1411,9 +1376,9 @@
     "/admin/dashboard/departments/ce/vision-mission": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15392,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2084,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1434,7 +1399,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/ce/vision-mission.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ce/vision-mission.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1447,9 +1411,9 @@
     "/admin/dashboard/departments/cse": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13979,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2072,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1470,7 +1434,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]",
       "dataRoute": "/admin/dashboard/departments/cse.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/cse.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1483,9 +1446,9 @@
     "/admin/dashboard/departments/cse/carousel": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15357,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2077,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1506,7 +1469,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/cse/carousel.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/cse/carousel.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1519,9 +1481,9 @@
     "/admin/dashboard/departments/cse/carousel/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15866,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2077,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1542,7 +1504,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/cse/carousel/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/cse/carousel/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1555,9 +1516,9 @@
     "/admin/dashboard/departments/cse/carousel/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16473,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2078,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1578,7 +1539,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/cse/carousel/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/cse/carousel/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1591,9 +1551,9 @@
     "/admin/dashboard/departments/cse/facilities": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15361,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2075,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1614,7 +1574,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/cse/facilities.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/cse/facilities.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1627,9 +1586,9 @@
     "/admin/dashboard/departments/cse/facilities/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15876,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2079,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1650,7 +1609,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/cse/facilities/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/cse/facilities/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1663,9 +1621,9 @@
     "/admin/dashboard/departments/cse/facilities/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16483,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2080,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1686,7 +1644,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/cse/facilities/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/cse/facilities/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1699,9 +1656,9 @@
     "/admin/dashboard/departments/cse/faculty": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15343,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2072,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1722,7 +1679,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/cse/faculty.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/cse/faculty.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1735,9 +1691,9 @@
     "/admin/dashboard/departments/cse/faculty/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15840,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2076,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1758,7 +1714,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/cse/faculty/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/cse/faculty/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1771,9 +1726,9 @@
     "/admin/dashboard/departments/cse/faculty/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16447,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2077,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1794,7 +1749,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/cse/faculty/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/cse/faculty/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1807,9 +1761,9 @@
     "/admin/dashboard/departments/cse/hod": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15335,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2076,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1830,7 +1784,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/cse/hod.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/cse/hod.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1843,9 +1796,9 @@
     "/admin/dashboard/departments/cse/magazines": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15355,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2074,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1866,7 +1819,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/cse/magazines.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/cse/magazines.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1879,9 +1831,9 @@
     "/admin/dashboard/departments/cse/magazines/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15871,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2078,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1902,7 +1854,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/cse/magazines/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/cse/magazines/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1915,9 +1866,9 @@
     "/admin/dashboard/departments/cse/magazines/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16478,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2079,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1938,7 +1889,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/cse/magazines/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/cse/magazines/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1951,9 +1901,9 @@
     "/admin/dashboard/departments/cse/newsletters": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15367,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2076,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -1974,7 +1924,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/cse/newsletters.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/cse/newsletters.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1987,9 +1936,9 @@
     "/admin/dashboard/departments/cse/newsletters/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15881,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2080,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2010,7 +1959,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/cse/newsletters/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/cse/newsletters/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2023,9 +1971,9 @@
     "/admin/dashboard/departments/cse/newsletters/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16488,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2081,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2046,7 +1994,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/cse/newsletters/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/cse/newsletters/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2059,9 +2006,9 @@
     "/admin/dashboard/departments/cse/placements": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15361,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2075,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2082,7 +2029,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/cse/placements.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/cse/placements.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2095,9 +2041,9 @@
     "/admin/dashboard/departments/cse/placements/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15854,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2079,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2118,7 +2064,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/cse/placements/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/cse/placements/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2131,9 +2076,9 @@
     "/admin/dashboard/departments/cse/placements/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16461,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2080,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2154,7 +2099,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/cse/placements/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/cse/placements/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2167,9 +2111,9 @@
     "/admin/dashboard/departments/cse/vision-mission": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15398,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2085,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2190,7 +2134,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/cse/vision-mission.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/cse/vision-mission.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2203,9 +2146,9 @@
     "/admin/dashboard/departments/ece": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13979,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2072,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2226,7 +2169,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]",
       "dataRoute": "/admin/dashboard/departments/ece.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ece.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2239,9 +2181,9 @@
     "/admin/dashboard/departments/ece/carousel": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15357,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2077,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2262,7 +2204,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/ece/carousel.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ece/carousel.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2275,9 +2216,9 @@
     "/admin/dashboard/departments/ece/carousel/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15866,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2077,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2298,7 +2239,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/ece/carousel/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ece/carousel/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2311,9 +2251,9 @@
     "/admin/dashboard/departments/ece/carousel/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16473,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2078,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2334,7 +2274,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/ece/carousel/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ece/carousel/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2347,9 +2286,9 @@
     "/admin/dashboard/departments/ece/facilities": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15361,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2075,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2370,7 +2309,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/ece/facilities.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ece/facilities.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2383,9 +2321,9 @@
     "/admin/dashboard/departments/ece/facilities/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15876,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2079,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2406,7 +2344,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/ece/facilities/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ece/facilities/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2419,9 +2356,9 @@
     "/admin/dashboard/departments/ece/facilities/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16483,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2080,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2442,7 +2379,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/ece/facilities/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ece/facilities/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2455,9 +2391,9 @@
     "/admin/dashboard/departments/ece/faculty": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15343,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2072,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2478,7 +2414,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/ece/faculty.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ece/faculty.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2491,9 +2426,9 @@
     "/admin/dashboard/departments/ece/faculty/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15840,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2076,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2514,7 +2449,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/ece/faculty/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ece/faculty/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2527,9 +2461,9 @@
     "/admin/dashboard/departments/ece/faculty/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16447,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2077,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2550,7 +2484,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/ece/faculty/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ece/faculty/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2563,9 +2496,9 @@
     "/admin/dashboard/departments/ece/hod": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15335,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2076,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2586,7 +2519,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/ece/hod.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ece/hod.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2599,9 +2531,9 @@
     "/admin/dashboard/departments/ece/magazines": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15355,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2074,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2622,7 +2554,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/ece/magazines.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ece/magazines.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2635,9 +2566,9 @@
     "/admin/dashboard/departments/ece/magazines/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15871,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2078,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2658,7 +2589,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/ece/magazines/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ece/magazines/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2671,9 +2601,9 @@
     "/admin/dashboard/departments/ece/magazines/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16478,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2079,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2694,7 +2624,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/ece/magazines/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ece/magazines/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2707,9 +2636,9 @@
     "/admin/dashboard/departments/ece/newsletters": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15367,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2076,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2730,7 +2659,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/ece/newsletters.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ece/newsletters.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2743,9 +2671,9 @@
     "/admin/dashboard/departments/ece/newsletters/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15881,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2080,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2766,7 +2694,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/ece/newsletters/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ece/newsletters/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2779,9 +2706,9 @@
     "/admin/dashboard/departments/ece/newsletters/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16488,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2081,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2802,7 +2729,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/ece/newsletters/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ece/newsletters/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2815,9 +2741,9 @@
     "/admin/dashboard/departments/ece/placements": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15361,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2075,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2838,7 +2764,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/ece/placements.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ece/placements.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2851,9 +2776,9 @@
     "/admin/dashboard/departments/ece/placements/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15854,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2079,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2874,7 +2799,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/ece/placements/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ece/placements/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2887,9 +2811,9 @@
     "/admin/dashboard/departments/ece/placements/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16461,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2080,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2910,7 +2834,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/ece/placements/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ece/placements/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2923,9 +2846,9 @@
     "/admin/dashboard/departments/ece/vision-mission": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15398,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2085,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2946,7 +2869,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/ece/vision-mission.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/ece/vision-mission.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2959,9 +2881,9 @@
     "/admin/dashboard/departments/eee": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13979,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2072,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -2982,7 +2904,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]",
       "dataRoute": "/admin/dashboard/departments/eee.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/eee.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2995,9 +2916,9 @@
     "/admin/dashboard/departments/eee/carousel": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15357,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2077,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3018,7 +2939,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/eee/carousel.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/eee/carousel.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3031,9 +2951,9 @@
     "/admin/dashboard/departments/eee/carousel/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15866,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2077,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3054,7 +2974,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/eee/carousel/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/eee/carousel/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3067,9 +2986,9 @@
     "/admin/dashboard/departments/eee/carousel/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16473,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2078,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3090,7 +3009,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/eee/carousel/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/eee/carousel/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3103,9 +3021,9 @@
     "/admin/dashboard/departments/eee/facilities": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15361,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2075,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3126,7 +3044,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/eee/facilities.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/eee/facilities.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3139,9 +3056,9 @@
     "/admin/dashboard/departments/eee/facilities/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15876,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2079,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3162,7 +3079,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/eee/facilities/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/eee/facilities/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3175,9 +3091,9 @@
     "/admin/dashboard/departments/eee/facilities/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16483,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2080,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3198,7 +3114,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/eee/facilities/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/eee/facilities/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3211,9 +3126,9 @@
     "/admin/dashboard/departments/eee/faculty": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15343,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2072,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3234,7 +3149,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/eee/faculty.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/eee/faculty.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3247,9 +3161,9 @@
     "/admin/dashboard/departments/eee/faculty/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15840,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2076,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3270,7 +3184,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/eee/faculty/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/eee/faculty/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3283,9 +3196,9 @@
     "/admin/dashboard/departments/eee/faculty/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16447,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2077,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3306,7 +3219,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/eee/faculty/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/eee/faculty/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3319,9 +3231,9 @@
     "/admin/dashboard/departments/eee/hod": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15335,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2076,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3342,7 +3254,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/eee/hod.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/eee/hod.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3355,9 +3266,9 @@
     "/admin/dashboard/departments/eee/magazines": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15355,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2074,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3378,7 +3289,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/eee/magazines.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/eee/magazines.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3391,9 +3301,9 @@
     "/admin/dashboard/departments/eee/magazines/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15871,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2078,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3414,7 +3324,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/eee/magazines/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/eee/magazines/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3427,9 +3336,9 @@
     "/admin/dashboard/departments/eee/magazines/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16478,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2079,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3450,7 +3359,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/eee/magazines/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/eee/magazines/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3463,9 +3371,9 @@
     "/admin/dashboard/departments/eee/newsletters": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15367,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2076,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3486,7 +3394,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/eee/newsletters.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/eee/newsletters.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3499,9 +3406,9 @@
     "/admin/dashboard/departments/eee/newsletters/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15881,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2080,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3522,7 +3429,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/eee/newsletters/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/eee/newsletters/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3535,9 +3441,9 @@
     "/admin/dashboard/departments/eee/newsletters/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16488,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2081,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3558,7 +3464,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/eee/newsletters/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/eee/newsletters/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3571,9 +3476,9 @@
     "/admin/dashboard/departments/eee/placements": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15361,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2075,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3594,7 +3499,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/eee/placements.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/eee/placements.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3607,9 +3511,9 @@
     "/admin/dashboard/departments/eee/placements/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15854,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2079,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3630,7 +3534,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/eee/placements/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/eee/placements/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3643,9 +3546,9 @@
     "/admin/dashboard/departments/eee/placements/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16461,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2080,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3666,7 +3569,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/eee/placements/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/eee/placements/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3679,9 +3581,9 @@
     "/admin/dashboard/departments/eee/vision-mission": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15398,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2085,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3702,7 +3604,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/eee/vision-mission.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/eee/vision-mission.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3715,9 +3616,9 @@
     "/admin/dashboard/departments/me": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13973,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2071,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3738,7 +3639,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]",
       "dataRoute": "/admin/dashboard/departments/me.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/me.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3751,9 +3651,9 @@
     "/admin/dashboard/departments/me/carousel": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15351,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2076,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3774,7 +3674,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/me/carousel.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/me/carousel.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3787,9 +3686,9 @@
     "/admin/dashboard/departments/me/carousel/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15861,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2076,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3810,7 +3709,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/me/carousel/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/me/carousel/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3823,9 +3721,9 @@
     "/admin/dashboard/departments/me/carousel/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16468,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2077,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3846,7 +3744,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/me/carousel/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/me/carousel/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3859,9 +3756,9 @@
     "/admin/dashboard/departments/me/facilities": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15355,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2074,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3882,7 +3779,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/me/facilities.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/me/facilities.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3895,9 +3791,9 @@
     "/admin/dashboard/departments/me/facilities/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15871,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2078,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3918,7 +3814,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/me/facilities/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/me/facilities/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3931,9 +3826,9 @@
     "/admin/dashboard/departments/me/facilities/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16478,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2079,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3954,7 +3849,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/me/facilities/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/me/facilities/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -3967,9 +3861,9 @@
     "/admin/dashboard/departments/me/faculty": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15337,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2071,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -3990,7 +3884,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/me/faculty.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/me/faculty.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4003,9 +3896,9 @@
     "/admin/dashboard/departments/me/faculty/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15835,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2075,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4026,7 +3919,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/me/faculty/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/me/faculty/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4039,9 +3931,9 @@
     "/admin/dashboard/departments/me/faculty/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16442,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2076,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4062,7 +3954,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/me/faculty/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/me/faculty/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4075,9 +3966,9 @@
     "/admin/dashboard/departments/me/hod": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15329,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2075,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4098,7 +3989,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/me/hod.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/me/hod.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4111,9 +4001,9 @@
     "/admin/dashboard/departments/me/magazines": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15349,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2073,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4134,7 +4024,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/me/magazines.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/me/magazines.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4147,9 +4036,9 @@
     "/admin/dashboard/departments/me/magazines/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15866,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2077,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4170,7 +4059,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/me/magazines/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/me/magazines/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4183,9 +4071,9 @@
     "/admin/dashboard/departments/me/magazines/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16473,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2078,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4206,7 +4094,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/me/magazines/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/me/magazines/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4219,9 +4106,9 @@
     "/admin/dashboard/departments/me/newsletters": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15361,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2075,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4242,7 +4129,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/me/newsletters.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/me/newsletters.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4255,9 +4141,9 @@
     "/admin/dashboard/departments/me/newsletters/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15876,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2079,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4278,7 +4164,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/me/newsletters/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/me/newsletters/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4291,9 +4176,9 @@
     "/admin/dashboard/departments/me/newsletters/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16483,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2080,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4314,7 +4199,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/me/newsletters/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/me/newsletters/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4327,9 +4211,9 @@
     "/admin/dashboard/departments/me/placements": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15355,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2074,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4350,7 +4234,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/me/placements.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/me/placements.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4363,9 +4246,9 @@
     "/admin/dashboard/departments/me/placements/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15849,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2078,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4386,7 +4269,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/new",
       "dataRoute": "/admin/dashboard/departments/me/placements/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/me/placements/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4399,9 +4281,9 @@
     "/admin/dashboard/departments/me/placements/placeholder/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 16456,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2079,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4422,7 +4304,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]/[id]/edit",
       "dataRoute": "/admin/dashboard/departments/me/placements/placeholder/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/me/placements/placeholder/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4435,9 +4316,9 @@
     "/admin/dashboard/departments/me/vision-mission": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 15392,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2084,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4458,7 +4339,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/departments/[code]/[section]",
       "dataRoute": "/admin/dashboard/departments/me/vision-mission.rsc",
-      "prefetchDataRoute": "/admin/dashboard/departments/me/vision-mission.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4471,9 +4351,9 @@
     "/admin/dashboard/drone-club": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 11426,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1998,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4494,7 +4374,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]",
       "dataRoute": "/admin/dashboard/drone-club.rsc",
-      "prefetchDataRoute": "/admin/dashboard/drone-club.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4507,9 +4386,9 @@
     "/admin/dashboard/drone-club/activities": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12978,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2082,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4530,7 +4409,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/drone-club/activities.rsc",
-      "prefetchDataRoute": "/admin/dashboard/drone-club/activities.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4543,9 +4421,9 @@
     "/admin/dashboard/drone-club/activities/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13259,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1991,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4566,7 +4444,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]/new",
       "dataRoute": "/admin/dashboard/drone-club/activities/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/drone-club/activities/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4579,9 +4456,9 @@
     "/admin/dashboard/drone-club/committee": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12973,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2081,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4602,7 +4479,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/drone-club/committee.rsc",
-      "prefetchDataRoute": "/admin/dashboard/drone-club/committee.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4615,9 +4491,9 @@
     "/admin/dashboard/drone-club/committee/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13256,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1991,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4638,7 +4514,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]/new",
       "dataRoute": "/admin/dashboard/drone-club/committee/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/drone-club/committee/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4651,9 +4526,9 @@
     "/admin/dashboard/drone-club/overview": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12961,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2089,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4674,7 +4549,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/drone-club/overview.rsc",
-      "prefetchDataRoute": "/admin/dashboard/drone-club/overview.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4687,9 +4561,9 @@
     "/admin/dashboard/facilities": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 10423,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1998,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4710,7 +4584,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/facilities",
       "dataRoute": "/admin/dashboard/facilities.rsc",
-      "prefetchDataRoute": "/admin/dashboard/facilities.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4723,9 +4596,9 @@
     "/admin/dashboard/facilities/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 10941,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2003,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4746,7 +4619,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/facilities/new",
       "dataRoute": "/admin/dashboard/facilities/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/facilities/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4759,9 +4631,9 @@
     "/admin/dashboard/gbot": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 11396,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1992,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4782,7 +4654,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]",
       "dataRoute": "/admin/dashboard/gbot.rsc",
-      "prefetchDataRoute": "/admin/dashboard/gbot.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4795,9 +4666,9 @@
     "/admin/dashboard/gbot/activities": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12948,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2076,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4818,7 +4689,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/gbot/activities.rsc",
-      "prefetchDataRoute": "/admin/dashboard/gbot/activities.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4831,9 +4701,9 @@
     "/admin/dashboard/gbot/activities/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13241,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1991,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4854,7 +4724,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]/new",
       "dataRoute": "/admin/dashboard/gbot/activities/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/gbot/activities/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4867,9 +4736,9 @@
     "/admin/dashboard/gbot/committee": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12943,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2075,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4890,7 +4759,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/gbot/committee.rsc",
-      "prefetchDataRoute": "/admin/dashboard/gbot/committee.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4903,9 +4771,9 @@
     "/admin/dashboard/gbot/committee/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13238,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1991,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4926,7 +4794,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]/new",
       "dataRoute": "/admin/dashboard/gbot/committee/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/gbot/committee/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4939,9 +4806,9 @@
     "/admin/dashboard/gbot/overview": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12931,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2083,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4962,7 +4829,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/gbot/overview.rsc",
-      "prefetchDataRoute": "/admin/dashboard/gbot/overview.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4975,9 +4841,9 @@
     "/admin/dashboard/grievance": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 11451,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2012,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -4998,7 +4864,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]",
       "dataRoute": "/admin/dashboard/grievance.rsc",
-      "prefetchDataRoute": "/admin/dashboard/grievance.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5011,9 +4876,9 @@
     "/admin/dashboard/grievance/activities": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12993,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2091,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5034,7 +4899,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/grievance/activities.rsc",
-      "prefetchDataRoute": "/admin/dashboard/grievance/activities.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5047,9 +4911,9 @@
     "/admin/dashboard/grievance/activities/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13256,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1991,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5070,7 +4934,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]/new",
       "dataRoute": "/admin/dashboard/grievance/activities/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/grievance/activities/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5083,9 +4946,9 @@
     "/admin/dashboard/grievance/committee": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12984,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2088,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5106,7 +4969,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/grievance/committee.rsc",
-      "prefetchDataRoute": "/admin/dashboard/grievance/committee.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5119,9 +4981,9 @@
     "/admin/dashboard/grievance/committee/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13253,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1991,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5142,7 +5004,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]/new",
       "dataRoute": "/admin/dashboard/grievance/committee/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/grievance/committee/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5155,9 +5016,9 @@
     "/admin/dashboard/grievance/overview": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12976,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2098,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5178,7 +5039,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/grievance/overview.rsc",
-      "prefetchDataRoute": "/admin/dashboard/grievance/overview.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5191,9 +5051,9 @@
     "/admin/dashboard/ieee": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 11426,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2007,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5214,7 +5074,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]",
       "dataRoute": "/admin/dashboard/ieee.rsc",
-      "prefetchDataRoute": "/admin/dashboard/ieee.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5227,9 +5086,9 @@
     "/admin/dashboard/ieee/activities": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12948,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2076,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5250,7 +5109,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/ieee/activities.rsc",
-      "prefetchDataRoute": "/admin/dashboard/ieee/activities.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5263,9 +5121,9 @@
     "/admin/dashboard/ieee/activities/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13241,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1991,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5286,7 +5144,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]/new",
       "dataRoute": "/admin/dashboard/ieee/activities/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/ieee/activities/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5299,9 +5156,9 @@
     "/admin/dashboard/ieee/committee": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12943,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2075,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5322,7 +5179,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/ieee/committee.rsc",
-      "prefetchDataRoute": "/admin/dashboard/ieee/committee.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5335,9 +5191,9 @@
     "/admin/dashboard/ieee/committee/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13238,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1991,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5358,7 +5214,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]/new",
       "dataRoute": "/admin/dashboard/ieee/committee/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/ieee/committee/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5371,9 +5226,9 @@
     "/admin/dashboard/ieee/overview": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12931,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2083,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5394,7 +5249,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/ieee/overview.rsc",
-      "prefetchDataRoute": "/admin/dashboard/ieee/overview.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5407,9 +5261,9 @@
     "/admin/dashboard/literary-club": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 11441,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2001,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5430,7 +5284,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]",
       "dataRoute": "/admin/dashboard/literary-club.rsc",
-      "prefetchDataRoute": "/admin/dashboard/literary-club.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5443,9 +5296,9 @@
     "/admin/dashboard/literary-club/activities": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12993,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2085,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5466,7 +5319,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/literary-club/activities.rsc",
-      "prefetchDataRoute": "/admin/dashboard/literary-club/activities.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5479,9 +5331,9 @@
     "/admin/dashboard/literary-club/activities/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13268,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1991,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5502,7 +5354,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]/new",
       "dataRoute": "/admin/dashboard/literary-club/activities/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/literary-club/activities/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5515,9 +5366,9 @@
     "/admin/dashboard/literary-club/committee": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12988,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2084,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5538,7 +5389,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/literary-club/committee.rsc",
-      "prefetchDataRoute": "/admin/dashboard/literary-club/committee.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5551,9 +5401,9 @@
     "/admin/dashboard/literary-club/committee/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13265,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1991,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5574,7 +5424,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]/new",
       "dataRoute": "/admin/dashboard/literary-club/committee/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/literary-club/committee/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5587,9 +5436,9 @@
     "/admin/dashboard/literary-club/overview": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12976,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2092,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5610,7 +5459,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/literary-club/overview.rsc",
-      "prefetchDataRoute": "/admin/dashboard/literary-club/overview.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5623,9 +5471,9 @@
     "/admin/dashboard/mandatory-disclosure": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 10483,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2008,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5646,7 +5494,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/mandatory-disclosure",
       "dataRoute": "/admin/dashboard/mandatory-disclosure.rsc",
-      "prefetchDataRoute": "/admin/dashboard/mandatory-disclosure.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5659,9 +5506,9 @@
     "/admin/dashboard/mandatory-disclosure/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 11385,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2085,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5682,7 +5529,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/mandatory-disclosure/new",
       "dataRoute": "/admin/dashboard/mandatory-disclosure/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/mandatory-disclosure/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5695,9 +5541,9 @@
     "/admin/dashboard/news-events": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 10440,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2005,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5718,7 +5564,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/news-events",
       "dataRoute": "/admin/dashboard/news-events.rsc",
-      "prefetchDataRoute": "/admin/dashboard/news-events.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5731,9 +5576,9 @@
     "/admin/dashboard/news-events/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 10938,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2000,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5754,7 +5599,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/news-events/new",
       "dataRoute": "/admin/dashboard/news-events/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/news-events/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5767,9 +5611,9 @@
     "/admin/dashboard/notifications": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 10450,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2001,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5790,7 +5634,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/notifications",
       "dataRoute": "/admin/dashboard/notifications.rsc",
-      "prefetchDataRoute": "/admin/dashboard/notifications.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5803,9 +5646,9 @@
     "/admin/dashboard/notifications/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 11435,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2147,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5826,7 +5669,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/notifications/new",
       "dataRoute": "/admin/dashboard/notifications/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/notifications/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5839,9 +5681,9 @@
     "/admin/dashboard/orion": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 11401,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1993,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5862,7 +5704,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]",
       "dataRoute": "/admin/dashboard/orion.rsc",
-      "prefetchDataRoute": "/admin/dashboard/orion.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5875,9 +5716,9 @@
     "/admin/dashboard/orion/activities": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12953,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2077,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5898,7 +5739,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/orion/activities.rsc",
-      "prefetchDataRoute": "/admin/dashboard/orion/activities.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5911,9 +5751,9 @@
     "/admin/dashboard/orion/activities/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13244,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1991,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5934,7 +5774,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]/new",
       "dataRoute": "/admin/dashboard/orion/activities/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/orion/activities/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5947,9 +5786,9 @@
     "/admin/dashboard/orion/committee": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12948,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2076,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -5970,7 +5809,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/orion/committee.rsc",
-      "prefetchDataRoute": "/admin/dashboard/orion/committee.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -5983,9 +5821,9 @@
     "/admin/dashboard/orion/committee/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13241,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1991,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6006,7 +5844,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]/new",
       "dataRoute": "/admin/dashboard/orion/committee/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/orion/committee/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6019,9 +5856,9 @@
     "/admin/dashboard/orion/overview": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12936,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2084,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6042,7 +5879,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/orion/overview.rsc",
-      "prefetchDataRoute": "/admin/dashboard/orion/overview.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6055,9 +5891,9 @@
     "/admin/dashboard/placement-cell": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 10455,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2002,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6078,7 +5914,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/placement-cell",
       "dataRoute": "/admin/dashboard/placement-cell.rsc",
-      "prefetchDataRoute": "/admin/dashboard/placement-cell.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6091,9 +5926,9 @@
     "/admin/dashboard/principal": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 10467,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2021,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6114,7 +5949,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/principal",
       "dataRoute": "/admin/dashboard/principal.rsc",
-      "prefetchDataRoute": "/admin/dashboard/principal.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6127,9 +5961,9 @@
     "/admin/dashboard/public-grievance": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 11486,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2019,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6150,7 +5984,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]",
       "dataRoute": "/admin/dashboard/public-grievance.rsc",
-      "prefetchDataRoute": "/admin/dashboard/public-grievance.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6163,9 +5996,9 @@
     "/admin/dashboard/public-grievance/activities": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13008,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2088,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6186,7 +6019,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/public-grievance/activities.rsc",
-      "prefetchDataRoute": "/admin/dashboard/public-grievance/activities.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6199,9 +6031,9 @@
     "/admin/dashboard/public-grievance/activities/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13277,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1991,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6222,7 +6054,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]/new",
       "dataRoute": "/admin/dashboard/public-grievance/activities/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/public-grievance/activities/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6235,9 +6066,9 @@
     "/admin/dashboard/public-grievance/committee": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12999,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2085,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6258,7 +6089,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/public-grievance/committee.rsc",
-      "prefetchDataRoute": "/admin/dashboard/public-grievance/committee.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6271,9 +6101,9 @@
     "/admin/dashboard/public-grievance/committee/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13274,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1991,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6294,7 +6124,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]/new",
       "dataRoute": "/admin/dashboard/public-grievance/committee/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/public-grievance/committee/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6307,9 +6136,9 @@
     "/admin/dashboard/public-grievance/overview": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12991,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2095,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6330,7 +6159,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/public-grievance/overview.rsc",
-      "prefetchDataRoute": "/admin/dashboard/public-grievance/overview.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6343,9 +6171,9 @@
     "/admin/dashboard/she-cell": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 11416,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1996,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6366,7 +6194,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]",
       "dataRoute": "/admin/dashboard/she-cell.rsc",
-      "prefetchDataRoute": "/admin/dashboard/she-cell.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6379,9 +6206,9 @@
     "/admin/dashboard/she-cell/activities": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12968,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2080,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6402,7 +6229,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/she-cell/activities.rsc",
-      "prefetchDataRoute": "/admin/dashboard/she-cell/activities.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6415,9 +6241,9 @@
     "/admin/dashboard/she-cell/activities/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13253,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1991,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6438,7 +6264,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]/new",
       "dataRoute": "/admin/dashboard/she-cell/activities/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/she-cell/activities/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6451,9 +6276,9 @@
     "/admin/dashboard/she-cell/committee": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12959,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2077,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6474,7 +6299,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/she-cell/committee.rsc",
-      "prefetchDataRoute": "/admin/dashboard/she-cell/committee.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6487,9 +6311,9 @@
     "/admin/dashboard/she-cell/committee/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13250,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1991,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6510,7 +6334,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]/new",
       "dataRoute": "/admin/dashboard/she-cell/committee/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/she-cell/committee/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6523,9 +6346,9 @@
     "/admin/dashboard/she-cell/overview": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12951,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2087,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6546,7 +6369,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/she-cell/overview.rsc",
-      "prefetchDataRoute": "/admin/dashboard/she-cell/overview.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6559,9 +6381,9 @@
     "/admin/dashboard/tenders": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 10408,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1995,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6582,7 +6404,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/tenders",
       "dataRoute": "/admin/dashboard/tenders.rsc",
-      "prefetchDataRoute": "/admin/dashboard/tenders.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6595,9 +6416,9 @@
     "/admin/dashboard/tenders/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 11593,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2138,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6618,7 +6439,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/tenders/new",
       "dataRoute": "/admin/dashboard/tenders/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/tenders/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6631,9 +6451,9 @@
     "/admin/dashboard/users": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 10428,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1999,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6654,7 +6474,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/users",
       "dataRoute": "/admin/dashboard/users.rsc",
-      "prefetchDataRoute": "/admin/dashboard/users.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6667,9 +6486,9 @@
     "/admin/dashboard/users/edit": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 11275,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1998,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6690,7 +6509,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/users/edit",
       "dataRoute": "/admin/dashboard/users/edit.rsc",
-      "prefetchDataRoute": "/admin/dashboard/users/edit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6703,9 +6521,9 @@
     "/admin/dashboard/users/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 10920,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1997,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6726,7 +6544,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/users/new",
       "dataRoute": "/admin/dashboard/users/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/users/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6739,9 +6556,9 @@
     "/admin/dashboard/vision-mission": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 10492,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2021,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6762,7 +6579,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/vision-mission",
       "dataRoute": "/admin/dashboard/vision-mission.rsc",
-      "prefetchDataRoute": "/admin/dashboard/vision-mission.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6775,9 +6591,9 @@
     "/admin/dashboard/women-cell": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 11426,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1998,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6798,7 +6614,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]",
       "dataRoute": "/admin/dashboard/women-cell.rsc",
-      "prefetchDataRoute": "/admin/dashboard/women-cell.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6811,9 +6626,9 @@
     "/admin/dashboard/women-cell/activities": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12978,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2082,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6834,7 +6649,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/women-cell/activities.rsc",
-      "prefetchDataRoute": "/admin/dashboard/women-cell/activities.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6847,9 +6661,9 @@
     "/admin/dashboard/women-cell/activities/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13259,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1991,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6870,7 +6684,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]/new",
       "dataRoute": "/admin/dashboard/women-cell/activities/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/women-cell/activities/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6883,9 +6696,9 @@
     "/admin/dashboard/women-cell/committee": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12969,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2079,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6906,7 +6719,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/women-cell/committee.rsc",
-      "prefetchDataRoute": "/admin/dashboard/women-cell/committee.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6919,9 +6731,9 @@
     "/admin/dashboard/women-cell/committee/new": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 13256,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 1991,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6942,7 +6754,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]/new",
       "dataRoute": "/admin/dashboard/women-cell/committee/new.rsc",
-      "prefetchDataRoute": "/admin/dashboard/women-cell/committee/new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6955,9 +6766,9 @@
     "/admin/dashboard/women-cell/overview": {
       "renderingMode": "PARTIALLY_STATIC",
       "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 12961,
+      "response": "initial",
+      "compute": "resuming",
+      "htmlSize": 2089,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6978,7 +6789,6 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/admin/dashboard/[cell]/[section]",
       "dataRoute": "/admin/dashboard/women-cell/overview.rsc",
-      "prefetchDataRoute": "/admin/dashboard/women-cell/overview.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -13868,7 +13678,7 @@
       "routeType": "shell",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2128,
+      "htmlSize": 2002,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -13915,7 +13725,7 @@
       "routeType": "shell",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2123,
+      "htmlSize": 1997,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -13968,7 +13778,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -14021,7 +13831,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2109,
+      "htmlSize": 1983,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -14074,7 +13884,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -14127,7 +13937,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -14180,7 +13990,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -14233,7 +14043,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -14286,7 +14096,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -14339,7 +14149,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -14392,7 +14202,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -14445,7 +14255,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -14502,7 +14312,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -14559,7 +14369,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -14612,7 +14422,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -14665,7 +14475,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -14718,7 +14528,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -14771,7 +14581,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -14824,7 +14634,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -14877,7 +14687,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -14930,7 +14740,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -14987,7 +14797,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -15044,7 +14854,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -15097,7 +14907,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -15150,7 +14960,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -15203,7 +15013,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -15256,7 +15066,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -15309,7 +15119,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -15362,7 +15172,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -15415,7 +15225,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -15472,7 +15282,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -15529,7 +15339,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -15582,7 +15392,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -15635,7 +15445,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -15688,7 +15498,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -15741,7 +15551,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -15794,7 +15604,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -15847,7 +15657,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -15900,7 +15710,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -15957,7 +15767,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -16014,7 +15824,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -16067,7 +15877,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -16120,7 +15930,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -16173,7 +15983,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -16226,7 +16036,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -16279,7 +16089,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -16332,7 +16142,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -16385,7 +16195,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -16442,7 +16252,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -16499,7 +16309,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -16556,7 +16366,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -16617,7 +16427,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -16682,7 +16492,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -16743,7 +16553,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -16796,7 +16606,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2109,
+      "htmlSize": 1983,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -16843,7 +16653,7 @@
       "routeType": "shell",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2119,
+      "htmlSize": 1993,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -16890,7 +16700,7 @@
       "routeType": "shell",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2119,
+      "htmlSize": 1993,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -16943,7 +16753,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -16996,7 +16806,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2109,
+      "htmlSize": 1983,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -17049,7 +16859,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -17102,7 +16912,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2109,
+      "htmlSize": 1983,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -17155,7 +16965,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -17208,7 +17018,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2109,
+      "htmlSize": 1983,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -17261,7 +17071,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -17314,7 +17124,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2109,
+      "htmlSize": 1983,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -17361,7 +17171,7 @@
       "routeType": "shell",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2131,
+      "htmlSize": 2005,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -17408,7 +17218,7 @@
       "routeType": "shell",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2131,
+      "htmlSize": 2005,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -17455,7 +17265,7 @@
       "routeType": "shell",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2116,
+      "htmlSize": 1990,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -17502,7 +17312,7 @@
       "routeType": "shell",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2116,
+      "htmlSize": 1990,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -17549,7 +17359,7 @@
       "routeType": "shell",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2123,
+      "htmlSize": 1997,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -17596,7 +17406,7 @@
       "routeType": "shell",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2123,
+      "htmlSize": 1997,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -17649,7 +17459,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -17702,7 +17512,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2109,
+      "htmlSize": 1983,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -17755,7 +17565,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -17808,7 +17618,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2109,
+      "htmlSize": 1983,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -17861,7 +17671,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -17914,7 +17724,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2109,
+      "htmlSize": 1983,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -17961,7 +17771,7 @@
       "routeType": "shell",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2112,
+      "htmlSize": 1986,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -18008,7 +17818,7 @@
       "routeType": "shell",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2117,
+      "htmlSize": 1991,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -18061,7 +17871,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -18114,7 +17924,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2109,
+      "htmlSize": 1983,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -18167,7 +17977,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -18224,7 +18034,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 1905,
+      "htmlSize": 1779,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -18285,7 +18095,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2109,
+      "htmlSize": 1983,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -18336,7 +18146,7 @@
       "routeType": "shell",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2110,
+      "htmlSize": 1984,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -18978,8 +18788,8 @@
   },
   "notFoundRoutes": [],
   "preview": {
-    "previewModeId": "ed122ac6d8569d130f23766a3d51c004",
-    "previewModeSigningKey": "d95944a52446439c8b8875c7a4b999e1ab40f7ce8343f61f1ee1ce3ba202d50c",
-    "previewModeEncryptionKey": "704f5b83effaae62f0edfc17f5318e21248ed64cb34daceaa02cebeb7c7ab05b"
+    "previewModeId": "2a5e7bc56e6b751c03c14a498b3fcd95",
+    "previewModeSigningKey": "c6286e1c0c0e84c63493c5d070cac37ca1fede7b8aad6c0f11f65dbafba34003",
+    "previewModeEncryptionKey": "7a10c3157a013042b995528835b23f32e5b050080dbba3a9e4856ddd234f5673"
   }
 }

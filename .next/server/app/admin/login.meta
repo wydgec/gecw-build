@@ -13,16 +13,16 @@
     "/admin/login/__PAGE__"
   ],
   "prefetchHints": {
-    "hints": 16448,
+    "hints": 64,
     "slots": {
       "children": {
-        "hints": 16480,
+        "hints": 96,
         "slots": {
           "children": {
-            "hints": 16480,
+            "hints": 96,
             "slots": {
               "children": {
-                "hints": 16544,
+                "hints": 160,
                 "slots": null
               }
             }
