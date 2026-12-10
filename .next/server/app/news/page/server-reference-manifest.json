@@ -1,18 +1,18 @@
 {
   "node": {
-    "80366eb82d0bcea6526eeb1b5e60f6c71a987ab9d7": {
+    "80c44270cab70e302a9b450221b3237f101791f045": {
       "workers": {
         "app/news/page": {
           "moduleId": 8592,
           "async": false,
-          "durability": "cae6a8c34ffdb5ae54c079efbf348a59"
+          "durability": "afcdea1ad7abf8f338e2e39e50d3019f"
         }
       },
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/notifications-public.ts",
       "durability": {
-        "cae6a8c34ffdb5ae54c079efbf348a59": {
-          "codeHash": "be817416d5cae8f2fbf7f7eb4bf7aa03",
+        "afcdea1ad7abf8f338e2e39e50d3019f": {
+          "codeHash": "15efc978f0fd429a8a4e56ed7d847419",
           "runtimeEnvVarsRead": [
             "NEXT_OTEL_FETCH_DISABLED",
             "NEXT_OTEL_PERFORMANCE_PREFIX",

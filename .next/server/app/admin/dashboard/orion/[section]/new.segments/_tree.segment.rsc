@@ -1,0 +1,12 @@
+:HL["/_next/static/chunks/07os084ex_szi.css","style"]
+:HL["/_next/static/chunks/06ybay7uiykmo.css","style"]
+:HL["/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+6:[["children",{"s":"__PAGE__","h":114850}]]
+5:[["children",{"s":"new","h":114786,"c":"$Q6"}]]
+4:[["children",{"s":{"n":"section","t":"d","k":null,"s":[]},"h":114790,"c":"$Q5"}]]
+3:[["children",{"s":{"n":"cell","t":"d","k":null,"s":["affiliation","aicte","departments","facilities","mandatory-disclosure","news-events","notifications","placement-cell","principal","tenders","users","vision-mission"]},"h":114798,"c":"$Q4"}]]
+2:[["children",{"s":"dashboard","h":114794,"c":"$Q3"}]]
+1:[["children",{"s":"admin","h":114794,"c":"$Q2"}]]
+0:{"b":"MLw_PeC6UW2qXzzIzwLBW","t":{"t":{"s":"","h":114778,"c":"$Q1"}}}

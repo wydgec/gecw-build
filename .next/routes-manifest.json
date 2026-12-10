@@ -1205,6 +1205,25 @@
     },
     {
       "sourcePage": "/admin/dashboard/[cell]/[section]",
+      "page": "/admin/dashboard/drone-club/[section]",
+      "regex": "^/admin/dashboard/drone\\-club/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/drone\\-club/(?<nxtPsection>[^/]+?)(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/drone-club/[section].segments/admin/dashboard/$d$cell/$d$section$segment",
+          "source": "^/admin/dashboard/drone\\-club/(?<nxtPsection>[^/]+?)\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/[cell]/[section]",
       "page": "/admin/dashboard/gbot/[section]",
       "regex": "^/admin/dashboard/gbot/([^/]+?)(?:/)?$",
       "routeKeys": {
@@ -1273,6 +1292,25 @@
         {
           "destination": "/admin/dashboard/literary-club/[section].segments/admin/dashboard/$d$cell/$d$section$segment",
           "source": "^/admin/dashboard/literary\\-club/(?<nxtPsection>[^/]+?)\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/[cell]/[section]",
+      "page": "/admin/dashboard/orion/[section]",
+      "regex": "^/admin/dashboard/orion/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/orion/(?<nxtPsection>[^/]+?)(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/orion/[section].segments/admin/dashboard/$d$cell/$d$section$segment",
+          "source": "^/admin/dashboard/orion/(?<nxtPsection>[^/]+?)\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
           "routeKeys": {
             "nxtPsection": "nxtPsection"
           }
@@ -1376,6 +1414,25 @@
     },
     {
       "sourcePage": "/admin/dashboard/[cell]/[section]/new",
+      "page": "/admin/dashboard/drone-club/[section]/new",
+      "regex": "^/admin/dashboard/drone\\-club/([^/]+?)/new(?:/)?$",
+      "routeKeys": {
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/drone\\-club/(?<nxtPsection>[^/]+?)/new(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/drone-club/[section]/new.segments/admin/dashboard/$d$cell/$d$section/new$segment",
+          "source": "^/admin/dashboard/drone\\-club/(?<nxtPsection>[^/]+?)/new\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section/new(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/[cell]/[section]/new",
       "page": "/admin/dashboard/gbot/[section]/new",
       "regex": "^/admin/dashboard/gbot/([^/]+?)/new(?:/)?$",
       "routeKeys": {
@@ -1444,6 +1501,25 @@
         {
           "destination": "/admin/dashboard/literary-club/[section]/new.segments/admin/dashboard/$d$cell/$d$section/new$segment",
           "source": "^/admin/dashboard/literary\\-club/(?<nxtPsection>[^/]+?)/new\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section/new(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPsection": "nxtPsection"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/admin/dashboard/[cell]/[section]/new",
+      "page": "/admin/dashboard/orion/[section]/new",
+      "regex": "^/admin/dashboard/orion/([^/]+?)/new(?:/)?$",
+      "routeKeys": {
+        "nxtPsection": "nxtPsection"
+      },
+      "namedRegex": "^/admin/dashboard/orion/(?<nxtPsection>[^/]+?)/new(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/admin/dashboard/orion/[section]/new.segments/admin/dashboard/$d$cell/$d$section/new$segment",
+          "source": "^/admin/dashboard/orion/(?<nxtPsection>[^/]+?)/new\\.segments/admin/dashboard/\\$d\\$cell/\\$d\\$section/new(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
           "routeKeys": {
             "nxtPsection": "nxtPsection"
           }

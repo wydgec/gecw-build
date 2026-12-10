@@ -1,6 +1,6 @@
 {
   "node": {
-    "80b46af4a27bb94cbf24b8d78ae319e40e541ae003": {
+    "80be3f72e3681b16eb667e9825f39b9f57146dd08b": {
       "workers": {
         "app/admin/dashboard/[cell]/[section]/page": {
           "moduleId": 67182,
@@ -10,19 +10,19 @@
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/departments-public.ts"
     },
-    "80ea7e64fe9b0b361f30d366251280de05b1c98511": {
+    "802c2ca6aae9ae128ffd901c99cb84e8f91ca13c58": {
       "workers": {
         "app/admin/dashboard/[cell]/[section]/page": {
           "moduleId": 67182,
           "async": false,
-          "durability": "8a78ed3fc229ddaa8fa7b3eddf4b7ec4"
+          "durability": "f584176f37778231e35724461a011bb4"
         }
       },
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/news-events-public.ts",
       "durability": {
-        "8a78ed3fc229ddaa8fa7b3eddf4b7ec4": {
-          "codeHash": "3b82384c0d8383859c6ceb2430338d8a",
+        "f584176f37778231e35724461a011bb4": {
+          "codeHash": "72da827596a4d1f16495eec9240e3ac4",
           "runtimeEnvVarsRead": [
             "NEWS_EVENTS_SHEET_ID",
             "NEXT_OTEL_FETCH_DISABLED",
@@ -41,19 +41,19 @@
         }
       }
     },
-    "80366eb82d0bcea6526eeb1b5e60f6c71a987ab9d7": {
+    "80c44270cab70e302a9b450221b3237f101791f045": {
       "workers": {
         "app/admin/dashboard/[cell]/[section]/page": {
           "moduleId": 67182,
           "async": false,
-          "durability": "cae6a8c34ffdb5ae54c079efbf348a59"
+          "durability": "afcdea1ad7abf8f338e2e39e50d3019f"
         }
       },
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/notifications-public.ts",
       "durability": {
-        "cae6a8c34ffdb5ae54c079efbf348a59": {
-          "codeHash": "be817416d5cae8f2fbf7f7eb4bf7aa03",
+        "afcdea1ad7abf8f338e2e39e50d3019f": {
+          "codeHash": "15efc978f0fd429a8a4e56ed7d847419",
           "runtimeEnvVarsRead": [
             "NEXT_OTEL_FETCH_DISABLED",
             "NEXT_OTEL_PERFORMANCE_PREFIX",

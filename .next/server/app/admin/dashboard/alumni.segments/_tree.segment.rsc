@@ -7,4 +7,4 @@
 3:[["children",{"s":{"n":"cell","t":"d","k":null,"s":["affiliation","aicte","departments","facilities","mandatory-disclosure","news-events","notifications","placement-cell","principal","tenders","users","vision-mission"]},"h":114790,"c":"$Q4"}]]
 2:[["children",{"s":"dashboard","h":114794,"c":"$Q3"}]]
 1:[["children",{"s":"admin","h":114794,"c":"$Q2"}]]
-0:{"b":"2NeBdIZJwUvHbTAeW2rsM","t":{"t":{"s":"","h":114778,"c":"$Q1"}}}
+0:{"b":"MLw_PeC6UW2qXzzIzwLBW","t":{"t":{"s":"","h":114778,"c":"$Q1"}}}
