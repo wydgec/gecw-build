@@ -1995,6 +1995,23 @@
       ]
     },
     {
+      "page": "/facilities/[id]",
+      "regex": "^/facilities/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/facilities/(?<nxtPid>[^/]+?)(?:/)?$",
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/facilities/[id].segments/facilities/$d$id$segment",
+          "source": "^/facilities/(?<nxtPid>[^/]+?)\\.segments/facilities/\\$d\\$id(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPid": "nxtPid"
+          }
+        }
+      ]
+    },
+    {
       "page": "/news/[slug]",
       "regex": "^/news/([^/]+?)(?:/)?$",
       "routeKeys": {

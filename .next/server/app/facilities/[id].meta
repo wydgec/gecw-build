@@ -1,0 +1,43 @@
+{
+  "status": 200,
+  "headers": {
+    "link": "</_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "x-next-prelude-metadata": "0",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/facilities/layout,_N_T_/facilities/[id]/layout,_N_T_/facilities/[id]/page"
+  },
+  "postponed": "3478:6[\"id\"][1,{\"nextSegmentId\":6,\"rootFormatContext\":{\"insertionMode\":0,\"selectedValue\":null,\"tagScope\":0,\"viewTransition\":null},\"progressiveChunkSize\":12800,\"resumableState\":{\"idPrefix\":\"\",\"nextFormID\":0,\"streamingFormat\":0,\"instructions\":96,\"hasBody\":true,\"hasHtml\":true,\"unknownResources\":{\"font\":{\"/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2\":[],\"/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2\":[],\"/_next/static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2\":[]}},\"dnsResources\":{},\"connectResources\":{\"default\":{},\"anonymous\":{},\"credentials\":{}},\"imageResources\":{},\"styleResources\":{\"/_next/static/chunks/07os084ex_szi.css\":null,\"/_next/static/chunks/1sv_ttw5ggr1z.css\":null},\"scriptResources\":{\"/_next/static/chunks/16jqcsqfwarxm.js\":null,\"/_next/static/chunks/1ywoyf1uqf4qv.js\":null,\"/_next/static/chunks/2md97tjbanmi9.js\":null,\"/_next/static/chunks/07-1np-97rdv6.js\":null,\"/_next/static/chunks/turbopack-2lihmh2pdnr2x.js\":null,\"/_next/static/chunks/1eyv_cy-4dz20.js\":null,\"/_next/static/chunks/17hfoqpd_n2kl.js\":null,\"/_next/static/chunks/0wvztq8rn411l.js\":null,\"/_next/static/chunks/27-ob1jilrkku.js\":null,\"/_next/static/chunks/2qy7ncqilft1-.js\":null,\"/_next/static/chunks/3cgcjm5ob0o_6.js\":null},\"moduleUnknownResources\":{},\"moduleScriptResources\":{\"/_next/static/chunks/16jqcsqfwarxm.js\":null}},\"replayNodes\":[[\"sc\",0,[[\"Context\",0,[[\"Context\",0,[[\"ServerInsertedHTMLProvider\",0,[[\"Context\",0,[[\"id\",0,[[\"aK\",0,[[\"aX\",0,[[\"aG\",0,[[\"ic\",0,[[\"Fragment\",0,[[\"Context\",2,[[\"Context\",0,[[\"Context\",0,[[\"Context\",0,[[\"Context\",0,[[\"Context\",0,[[\"Context\",0,[[\"aK\",0,[[\"aX\",0,[[\"aG\",0,[[\"au\",0,[[\"al\",0,[[\"__next_root_layout_boundary__\",1,[[\"Fragment\",\"c\",[[\"html\",1,[[\"body\",0,[[\"Suspense\",0,[],0,[\"Suspense Fallback\",0,[],null],0],[\"Suspense\",2,[],1,[\"Suspense Fallback\",2,[],null],1],[null,1,[[\"Activity\",\"facilities\",[[\"Context\",\"facilities\",[[null,2,[[\"Fragment\",0,[[\"E\",0,[[\"D\",0,[[\"Fragment\",0,[[\"n\",0,[[\"Fragment\",0,[[\"G\",0,[[\"Fragment\",0,[[null,0,[[\"m\",0,[[\"x\",0,[[\"w\",0,[[\"F\",0,[[\"Context\",0,[[\"Fragment\",\"c\",[[null,1,[[\"Activity\",\"id|d\",[[\"Context\",\"id|d\",[[null,2,[[\"Fragment\",0,[[\"E\",0,[[\"D\",0,[[\"Fragment\",0,[[\"n\",0,[[\"Fragment\",0,[[\"G\",0,[[\"Fragment\",0,[[null,0,[[\"Fragment\",0,[[\"x\",0,[[\"w\",0,[[\"F\",0,[[\"Context\",0,[[null,0,[[\"Context\",0,[[\"Fragment\",\"c\",[[null,1,[[\"Activity\",\"__PAGE__\",[[\"Context\",\"__PAGE__\",[[null,2,[[\"Fragment\",0,[[\"E\",0,[[\"D\",0,[[\"Fragment\",0,[[\"n\",0,[[\"Fragment\",0,[[\"G\",0,[[\"Suspense\",0,[[null,0,[[\"Fragment\",0,[[\"x\",0,[[\"w\",0,[[\"F\",0,[[\"Context\",0,[[\"Fragment\",\"c\",[[\"__next_outlet_boundary__\",2,[[\"Suspense\",0,[],5,[\"Suspense Fallback\",0,[],null],5]],null]],{\"0\":4}]],null]],null]],null]],null]],null]],null]],null,[\"Suspense Fallback\",0,[],null],3]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null],[\"iu\",\"/facilities/$d$id/__PAGE__/_head\",[[\"Fragment\",\"h\",[[\"__next_metadata_boundary__\",2,[[\"div\",0,[[\"Suspense\",0,[],2,[\"Suspense Fallback\",0,[],null],2]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],null]],\"replaySlots\":null}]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",
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/facilities/$d$id/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 114752,
+    "slots": {
+      "children": {
+        "hints": 114784,
+        "slots": {
+          "children": {
+            "hints": 114784,
+            "slots": {
+              "children": {
+                "hints": 114848,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/c46e1fd4da37bcf3358de0bbbf7ba56f681dcdb853e716d61609abd1c6418b24/$/facilities/[id]",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/facilities/[id]/page"
+    },
+    "isFallback": true
+  }
+}

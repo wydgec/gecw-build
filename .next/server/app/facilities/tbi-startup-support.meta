@@ -1,0 +1,41 @@
+{
+  "status": 200,
+  "headers": {
+    "link": "</_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/facilities/layout,_N_T_/facilities/[id]/layout,_N_T_/facilities/[id]/page,_N_T_/facilities/tbi-startup-support,facilities"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/facilities/$d$id/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 114752,
+    "slots": {
+      "children": {
+        "hints": 114784,
+        "slots": {
+          "children": {
+            "hints": 114784,
+            "slots": {
+              "children": {
+                "hints": 114848,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/c46e1fd4da37bcf3358de0bbbf7ba56f681dcdb853e716d61609abd1c6418b24/$/facilities/tbi-startup-support",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/facilities/[id]/page"
+    },
+    "isFallback": false
+  }
+}

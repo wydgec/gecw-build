@@ -84,6 +84,7 @@
   "/departments/[slug]/faculty/[member]/page": "app/departments/[slug]/faculty/[member]/page.js",
   "/departments/[slug]/faculty/page": "app/departments/[slug]/faculty/page.js",
   "/departments/[slug]/page": "app/departments/[slug]/page.js",
+  "/facilities/[id]/page": "app/facilities/[id]/page.js",
   "/facilities/page": "app/facilities/page.js",
   "/favicon.ico/route": "app/favicon.ico/route.js",
   "/news/[slug]/page": "app/news/[slug]/page.js",

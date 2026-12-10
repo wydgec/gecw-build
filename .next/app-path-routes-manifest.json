@@ -84,6 +84,7 @@
   "/departments/[slug]/faculty/[member]/page": "/departments/[slug]/faculty/[member]",
   "/departments/[slug]/faculty/page": "/departments/[slug]/faculty",
   "/departments/[slug]/page": "/departments/[slug]",
+  "/facilities/[id]/page": "/facilities/[id]",
   "/facilities/page": "/facilities",
   "/favicon.ico/route": "/favicon.ico",
   "/news/[slug]/page": "/news/[slug]",
