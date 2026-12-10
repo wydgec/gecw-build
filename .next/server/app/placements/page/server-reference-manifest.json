@@ -1,6 +1,6 @@
 {
   "node": {
-    "c06bca9516aaac5e41fe1ac006804afbe7126a82fe": {
+    "c00128a96e39a79a67686c88ab7c50adee8b4ea8fd": {
       "workers": {
         "app/placements/page": {
           "moduleId": 17267,
@@ -10,7 +10,7 @@
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/department-page-public.ts"
     },
-    "80b9d8570bcacf1e728358e011431d325226ff7a07": {
+    "80e6745b2e0c139acf723107900b523e0202bba4f2": {
       "workers": {
         "app/placements/page": {
           "moduleId": 17267,
@@ -20,7 +20,7 @@
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/departments-public.ts"
     },
-    "807cc506e586a8c0020340da5c5a65ff710dc8ba37": {
+    "8097d71322617318132be8e0828176ca55b4b47c19": {
       "workers": {
         "app/placements/page": {
           "moduleId": 17267,

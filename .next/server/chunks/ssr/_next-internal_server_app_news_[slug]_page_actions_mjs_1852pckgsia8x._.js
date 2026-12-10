@@ -1,3 +1,3 @@
-module.exports=[61504,a=>{"use strict";var b=a.i(56181),c=a.i(59796),d=a.i(24714),e=a.i(41882);a.S([e,"80587acd3fa8af7024003de14bbf6f74bb3c6856d4,k",0,b,"80c100cdf13342f1ac3c9bfab24cd27296b3745f97,k",0,d,"80d9370b84dd92eae0785c2e357db0fab0a7d9aad2,k",0,c,"c0c6e2a8b034e8ef28476e37e1c1ab89c0273a00da,k"],61504)}];
+module.exports=[61504,a=>{"use strict";var b=a.i(56181),c=a.i(59796),d=a.i(24714),e=a.i(41882);a.S([e,"800b8f433049d74c6cb20a087e8ef433c81d7c5fbd,k",0,d,"801b649649ea010254e44f74436e376fe813303bd7,k",0,b,"807cbae64adf6055744686904efb7792f79dc2a0ef,k",0,c,"c022ebee9afe597e4054e66b452d676a01f4b47e3f,k"],61504)}];
 
 //# sourceMappingURL=_next-internal_server_app_news_%5Bslug%5D_page_actions_mjs_1852pckgsia8x._.js.map
