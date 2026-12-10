@@ -1,8 +1,12 @@
 :HL["/_next/static/chunks/07os084ex_szi.css","style"]
-:HL["/_next/static/chunks/2vxxmircxap9c.css","style"]
+:HL["/_next/static/chunks/22xyc89_e5r_8.css","style"]
 :HL["/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/c852fd13f9448314-s.p.1_ygfr0iy-hvu.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["https://drive.google.com/thumbnail?id=13lGb3xINgTP5ZR5fRmI3EagTy04U3f1l&sz=w900","image"]
+:HL["https://drive.google.com/thumbnail?id=1IZ12fDfpQKnvO0L7mP8diPUuooXTQaCW&sz=w400","image"]
+:HL["https://drive.google.com/thumbnail?id=1Q2fyv408I7qVqBnib83EuDElWmNM1L6L&sz=w900","image"]
+:HL["https://drive.google.com/thumbnail?id=16B-xS88Enxv3poUk4mImHolfMjiwTJQz&sz=w400","image"]
 2:[["children",{"s":"__PAGE__","h":114850}]]
 1:[["children",{"s":"clubs","h":114786,"c":"$Q2"}]]
-0:{"b":"Y2IISObG-XgLXcQWoqwd1","t":{"t":{"s":"","h":114770,"c":"$Q1"}}}
+0:{"b":"jPQeaCU58pkPI6DkpCN1y","t":{"t":{"s":"","h":114770,"c":"$Q1"}}}

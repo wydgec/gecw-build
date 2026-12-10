@@ -5508,7 +5508,7 @@
       "routeType": "page",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2085,
+      "htmlSize": 2155,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6910,7 +6910,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 69250,
+      "htmlSize": 69028,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6947,7 +6947,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 45976,
+      "htmlSize": 50873,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -6984,7 +6984,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 46910,
+      "htmlSize": 53979,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -7021,7 +7021,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 61474,
+      "htmlSize": 61309,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -7058,7 +7058,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 46074,
+      "htmlSize": 50941,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -7095,7 +7095,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 45987,
+      "htmlSize": 50884,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -7132,7 +7132,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 48897,
+      "htmlSize": 58011,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -7169,7 +7169,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 60249,
+      "htmlSize": 60170,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -7206,7 +7206,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 47698,
+      "htmlSize": 47533,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -7243,7 +7243,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 55607,
+      "htmlSize": 55442,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -7280,7 +7280,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 46958,
+      "htmlSize": 48729,
       "experimentalPPR": true,
       "experimentalBypassFor": [
         {
@@ -7298,7 +7298,8 @@
           "value": ".*(?:[\\w-]-Google|Google-[\\w-]|Chrome-Lighthouse|Slurp|DuckDuckBot|baiduspider|yandex|sogou|bitlybot|tumblr|vkShare|quora link preview|redditbot|ia_archiver|Bingbot|BingPreview|applebot|facebookexternalhit|facebookcatalog|Twitterbot|LinkedInBot|Slackbot|Discordbot|WhatsApp|SkypeUriPreview|Yeti|googleweblight).*"
         }
       ],
-      "initialRevalidateSeconds": false,
+      "initialRevalidateSeconds": 60,
+      "initialExpireSeconds": 3600,
       "srcRoute": "/clubs",
       "dataRoute": "/clubs.rsc",
       "prefetchDataRoute": "/clubs.rsc",
@@ -18207,7 +18208,7 @@
       "routeType": "fallback",
       "response": "initial",
       "compute": "resuming",
-      "htmlSize": 2393,
+      "htmlSize": 2336,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -18788,8 +18789,8 @@
   },
   "notFoundRoutes": [],
   "preview": {
-    "previewModeId": "be33078c616a9497bee81aafc59c68df",
-    "previewModeSigningKey": "30b29c6d171a712e6c8b10a9469e931c1b5c312d01e3f337c425bb6132aaec21",
-    "previewModeEncryptionKey": "8b137757caf53bb21aeb09d5f372ab7486e51655d31b524c69dfc20040519ac9"
+    "previewModeId": "3e4c8e919fe7ed74e39eae18259a2249",
+    "previewModeSigningKey": "4d5b55fa0de9f0c38cc29992235b079c9b294091a905dbd4b40fe6850a2095f8",
+    "previewModeEncryptionKey": "ee9ba18201cd1c147c70a454c030d4dcb40b091ac869e60b1e9de4585922b22e"
   }
 }

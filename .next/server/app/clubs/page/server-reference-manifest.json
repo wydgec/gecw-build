@@ -1,4 +1,15 @@
 {
-  "node": {},
+  "node": {
+    "c0561c12530d1aed16e6be89f78e4a153e45533545": {
+      "workers": {
+        "app/clubs/page": {
+          "moduleId": 29687,
+          "async": false
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "lib/cells-public.ts"
+    }
+  },
   "edge": {}
 }
