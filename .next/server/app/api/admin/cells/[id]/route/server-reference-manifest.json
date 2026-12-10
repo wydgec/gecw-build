@@ -1,6 +1,6 @@
 {
   "node": {
-    "806f3aec8a34dd82b578b5efa2a1041ad24608926c": {
+    "808daa213404558d3927fc317879199d72d29dd499": {
       "workers": {
         "app/api/admin/cells/[id]/route": {
           "moduleId": 11928,
@@ -10,19 +10,19 @@
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/departments-public.ts"
     },
-    "80a547e44a8b06ab801777d54202470b8d96047edc": {
+    "8058dd740d0b1ad0e8c08efd387db43143ad5ee228": {
       "workers": {
         "app/api/admin/cells/[id]/route": {
           "moduleId": 11928,
           "async": false,
-          "durability": "da8f06fabc448cb414b529bc50962e67"
+          "durability": "5cfe831b6b59a4780ebe7c4f8557ea66"
         }
       },
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/news-events-public.ts",
       "durability": {
-        "da8f06fabc448cb414b529bc50962e67": {
-          "codeHash": "3e46d0e287e911bc7623d15284b1605c",
+        "5cfe831b6b59a4780ebe7c4f8557ea66": {
+          "codeHash": "fd08aa2b932c8c471afda16d95aa821b",
           "runtimeEnvVarsRead": [
             "NEWS_EVENTS_SHEET_ID",
             "NEXT_OTEL_FETCH_DISABLED",
@@ -41,19 +41,19 @@
         }
       }
     },
-    "80dd3d65d625c615aaa1a16e68fb195f2c595f6bf1": {
+    "8074e06e5818e7275bd83c8825edbf9a1a53d22525": {
       "workers": {
         "app/api/admin/cells/[id]/route": {
           "moduleId": 11928,
           "async": false,
-          "durability": "960f6dddb71e65107ae1941a578e1710"
+          "durability": "c25b3192c5c69b547beca64c19de2256"
         }
       },
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/notifications-public.ts",
       "durability": {
-        "960f6dddb71e65107ae1941a578e1710": {
-          "codeHash": "25e76aad9037b53b08003b1b3591776b",
+        "c25b3192c5c69b547beca64c19de2256": {
+          "codeHash": "02ebd90861a044ff1280c25035417da0",
           "runtimeEnvVarsRead": [
             "NEXT_OTEL_FETCH_DISABLED",
             "NEXT_OTEL_PERFORMANCE_PREFIX",
@@ -72,7 +72,7 @@
         }
       }
     },
-    "c0b7ded607b62141ca18810621efd9152408592d5b": {
+    "c0ec0774e345cb36ebc0c9d5255ed506dea5123bd3": {
       "workers": {
         "app/api/admin/cells/[id]/route": {
           "moduleId": 11928,

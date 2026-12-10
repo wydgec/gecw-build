@@ -2,7 +2,7 @@ var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/clubs/page.
 R.c("server/chunks/ssr/node_modules_0kzwpq3siqgb9._.js")
 R.c("server/chunks/ssr/[root-of-the-server]__1ft6t9ub2x4xr._.js")
 R.c("server/chunks/ssr/node_modules_next_dist_esm_build_templates_app-page_1k4hip0eot97x.js")
-R.c("server/chunks/ssr/components_0z4v3-ohrnb6i._.js")
+R.c("server/chunks/ssr/components_0qu4eh52oj1ez._.js")
 R.c("server/chunks/ssr/node_modules_next_dist_1tvl46c87-b1a._.js")
 R.c("server/chunks/ssr/[root-of-the-server]__0xyyulaamq5tm._.js")
 R.c("server/chunks/ssr/[root-of-the-server]__1hvw2bqc7urtj._.js")
