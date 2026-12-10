@@ -1,6 +1,6 @@
 {
   "node": {
-    "805eb9a0cc495851ab07d1c4ea1695c3747dbc5310": {
+    "8087fc8b4d0493f8ae1ca53d6318e631d4564d70aa": {
       "workers": {
         "app/admin/dashboard/departments/[code]/page": {
           "moduleId": 63927,
@@ -10,19 +10,19 @@
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/departments-public.ts"
     },
-    "8026ad0550f9ec1d8cef91ec19400ca6987035d77d": {
+    "80541ea765568e17881cb8b3990f5e5ea2d21b79d2": {
       "workers": {
         "app/admin/dashboard/departments/[code]/page": {
           "moduleId": 63927,
           "async": false,
-          "durability": "369c00845fc69568b5f5ad7322cfb8fe"
+          "durability": "d4f0c9419aaf6f29fcd0e786e3836ec7"
         }
       },
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/news-events-public.ts",
       "durability": {
-        "369c00845fc69568b5f5ad7322cfb8fe": {
-          "codeHash": "1b54a1e805359b23f472abce681ac762",
+        "d4f0c9419aaf6f29fcd0e786e3836ec7": {
+          "codeHash": "398a5747fa772ac0be0b29334a98a94d",
           "runtimeEnvVarsRead": [
             "NEWS_EVENTS_SHEET_ID",
             "NEXT_OTEL_FETCH_DISABLED",
@@ -41,19 +41,19 @@
         }
       }
     },
-    "8062a7ee84280d3b341ce94545ede01b9aea66a36e": {
+    "809884bb35d708bd5f66b3147bd55c4d820bb3e6be": {
       "workers": {
         "app/admin/dashboard/departments/[code]/page": {
           "moduleId": 63927,
           "async": false,
-          "durability": "e49afb4492ac1f92e7647cf596eb3c5b"
+          "durability": "6eed45e172ac029ef573a6cfc767a0ef"
         }
       },
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/notifications-public.ts",
       "durability": {
-        "e49afb4492ac1f92e7647cf596eb3c5b": {
-          "codeHash": "5635af77068736dd8283caec82e8bf2b",
+        "6eed45e172ac029ef573a6cfc767a0ef": {
+          "codeHash": "41f1657af9d672de4b755c54b4231b76",
           "runtimeEnvVarsRead": [
             "NEXT_OTEL_FETCH_DISABLED",
             "NEXT_OTEL_PERFORMANCE_PREFIX",

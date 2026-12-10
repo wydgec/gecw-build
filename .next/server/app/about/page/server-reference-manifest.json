@@ -1,6 +1,6 @@
 {
   "node": {
-    "805493be59195aa0747b31e8783ea1171f9b428cad": {
+    "801c2b4ef6b48dc6b3f18d68086015971da2687f9d": {
       "workers": {
         "app/about/page": {
           "moduleId": 26661,
@@ -10,7 +10,7 @@
       "exportedName": "$$RSC_SERVER_CACHE_1",
       "filename": "lib/about-docs-public.ts"
     },
-    "80996a9650814721aa8508bbefd9089f2209d2703b": {
+    "80ab0057b53b75a8e7b1a8513d4610bf6ef8a0d57f": {
       "workers": {
         "app/about/page": {
           "moduleId": 26661,
@@ -20,7 +20,7 @@
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/about-docs-public.ts"
     },
-    "801a00f9edeaa867f2643f85a936f4ef74a2d709c8": {
+    "8075acd0b6c4d3e6f51129bdef1c9c396a970caf1b": {
       "workers": {
         "app/about/page": {
           "moduleId": 26661,
@@ -30,7 +30,7 @@
       "exportedName": "$$RSC_SERVER_CACHE_0",
       "filename": "lib/mandatory-disclosure-public.ts"
     },
-    "807220ed11dbf74d907bf4f4e6076dc8229a14de99": {
+    "80dd5c74a6c2910812f4f77318f1447a49fe6d29f9": {
       "workers": {
         "app/about/page": {
           "moduleId": 26661,

@@ -1,6 +1,6 @@
 var R=require("../../../../../../chunks/ssr/[turbopack]_runtime.js")("server/app/admin/dashboard/[cell]/[section]/new/page.js")
 R.c("server/chunks/ssr/[root-of-the-server]__0asw-hy70-1f7._.js")
-R.c("server/chunks/ssr/node_modules_next_dist_esm_build_templates_app-page_1g2tq3n67uhu0.js")
+R.c("server/chunks/ssr/node_modules_next_dist_esm_build_templates_app-page_20znbzkij0lzk.js")
 R.c("server/chunks/ssr/node_modules_next_dist_1tvl46c87-b1a._.js")
 R.c("server/chunks/ssr/[root-of-the-server]__0xyyulaamq5tm._.js")
 R.c("server/chunks/ssr/lib_cells_ts_1cmp6v4z4t-z9._.js")
@@ -24,6 +24,7 @@ R.c("server/chunks/ssr/node_modules_next_dist_17xuqf59msl2j._.js")
 R.c("server/chunks/ssr/lib_0qslku9ncmq4d._.js")
 R.c("server/chunks/ssr/app_admin_dashboard_[cell]_loading_tsx_1eavx-6gfwuhk._.js")
 R.c("server/chunks/ssr/app_admin_dashboard_[cell]_[section]_loading_tsx_0-07kmk9seeeb._.js")
+R.c("server/chunks/ssr/app_admin_dashboard_[cell]_[section]_new_loading_tsx_0iq00t455qvw9._.js")
 R.c("server/chunks/ssr/1oeh_server_app_admin_dashboard_[cell]_[section]_new_page_actions_mjs_0g8a6w48mveeq._.js")
-R.m(10294)
-module.exports=R.m(10294).exports
+R.m(1103)
+module.exports=R.m(1103).exports
