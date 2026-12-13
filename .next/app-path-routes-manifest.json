@@ -78,8 +78,6 @@
   "/api/admin/vision-mission/route": "/api/admin/vision-mission",
   "/api/faculty/photo/route": "/api/faculty/photo",
   "/api/faculty/profile/route": "/api/faculty/profile",
-  "/api/student/achievements/route": "/api/student/achievements",
-  "/api/student/image/route": "/api/student/image",
   "/cells/[slug]/activities/[activity]/page": "/cells/[slug]/activities/[activity]",
   "/cells/[slug]/page": "/cells/[slug]",
   "/cells/page": "/cells",
