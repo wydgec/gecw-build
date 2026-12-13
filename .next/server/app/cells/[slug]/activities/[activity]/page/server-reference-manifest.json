@@ -1,6 +1,6 @@
 {
   "node": {
-    "c02c40a1c0902d5b3a479ed704bd82202f4b6c8e00": {
+    "c0dbdcbe1d7444a3b0ab8ab8ef591d3d559cb69655": {
       "workers": {
         "app/cells/[slug]/activities/[activity]/page": {
           "moduleId": 24877,

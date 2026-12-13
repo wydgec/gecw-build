@@ -1,0 +1,77 @@
+{
+  "node": {
+    "807971477540612d10f983db4d7f4c093d2ea9232a": {
+      "workers": {
+        "app/portal/page": {
+          "moduleId": 72455,
+          "async": false
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "lib/departments-public.ts"
+    },
+    "80687ee2dc897a1004ec1b20b4b014c41ff67b12ef": {
+      "workers": {
+        "app/portal/page": {
+          "moduleId": 72455,
+          "async": false,
+          "durability": "ba1b5c14344b2f5aafd264c3663b4339"
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "lib/news-events-public.ts",
+      "durability": {
+        "ba1b5c14344b2f5aafd264c3663b4339": {
+          "codeHash": "78ff11a322b272fae8079694aeee43a4",
+          "runtimeEnvVarsRead": [
+            "NEWS_EVENTS_SHEET_ID",
+            "NEXT_OTEL_FETCH_DISABLED",
+            "NEXT_OTEL_PERFORMANCE_PREFIX",
+            "NEXT_OTEL_VERBOSE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_MAX_SIZE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_TTL",
+            "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY"
+          ],
+          "runtimeEnvVarsExistence": [
+            "NEXT_PRIVATE_DEBUG_CACHE",
+            "NEXT_PRIVATE_DEBUG_RUNTIME_DATA",
+            "NEXT_PRIVATE_DEBUG_VALIDATION",
+            "__NEXT_DEV_SERVER"
+          ]
+        }
+      }
+    },
+    "80e580fe699f900efcea672864525866614ae624cc": {
+      "workers": {
+        "app/portal/page": {
+          "moduleId": 72455,
+          "async": false,
+          "durability": "75243f771c96038d28a4bbed101d440b"
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "lib/notifications-public.ts",
+      "durability": {
+        "75243f771c96038d28a4bbed101d440b": {
+          "codeHash": "104e01d4992ba1a4f9e58f094357350f",
+          "runtimeEnvVarsRead": [
+            "NEXT_OTEL_FETCH_DISABLED",
+            "NEXT_OTEL_PERFORMANCE_PREFIX",
+            "NEXT_OTEL_VERBOSE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_MAX_SIZE",
+            "NEXT_PRIVATE_RESPONSE_CACHE_TTL",
+            "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY",
+            "NOTIFICATIONS_SHEET_ID"
+          ],
+          "runtimeEnvVarsExistence": [
+            "NEXT_PRIVATE_DEBUG_CACHE",
+            "NEXT_PRIVATE_DEBUG_RUNTIME_DATA",
+            "NEXT_PRIVATE_DEBUG_VALIDATION",
+            "__NEXT_DEV_SERVER"
+          ]
+        }
+      }
+    }
+  },
+  "edge": {}
+}

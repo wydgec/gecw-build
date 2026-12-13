@@ -1828,6 +1828,44 @@
       ]
     },
     {
+      "sourcePage": "/cells/[slug]/activities/[activity]",
+      "page": "/cells/ieee/activities/[activity]",
+      "regex": "^/cells/ieee/activities/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPactivity": "nxtPactivity"
+      },
+      "namedRegex": "^/cells/ieee/activities/(?<nxtPactivity>[^/]+?)(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/cells/ieee/activities/[activity].segments/cells/$d$slug/activities/$d$activity$segment",
+          "source": "^/cells/ieee/activities/(?<nxtPactivity>[^/]+?)\\.segments/cells/\\$d\\$slug/activities/\\$d\\$activity(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPactivity": "nxtPactivity"
+          }
+        }
+      ]
+    },
+    {
+      "sourcePage": "/cells/[slug]/activities/[activity]",
+      "page": "/cells/literary-club/activities/[activity]",
+      "regex": "^/cells/literary\\-club/activities/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPactivity": "nxtPactivity"
+      },
+      "namedRegex": "^/cells/literary\\-club/activities/(?<nxtPactivity>[^/]+?)(?:/)?$",
+      "skipInternalRouting": true,
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/cells/literary-club/activities/[activity].segments/cells/$d$slug/activities/$d$activity$segment",
+          "source": "^/cells/literary\\-club/activities/(?<nxtPactivity>[^/]+?)\\.segments/cells/\\$d\\$slug/activities/\\$d\\$activity(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPactivity": "nxtPactivity"
+          }
+        }
+      ]
+    },
+    {
       "page": "/cells/[slug]/activities/[activity]",
       "regex": "^/cells/([^/]+?)/activities/([^/]+?)(?:/)?$",
       "routeKeys": {
@@ -2342,6 +2380,18 @@
       "namedRegex": "^/api/admin/vision\\-mission(?:/)?$"
     },
     {
+      "page": "/api/faculty/photo",
+      "regex": "^/api/faculty/photo(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/faculty/photo(?:/)?$"
+    },
+    {
+      "page": "/api/faculty/profile",
+      "regex": "^/api/faculty/profile(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/faculty/profile(?:/)?$"
+    },
+    {
       "page": "/cells",
       "regex": "^/cells(?:/)?$",
       "routeKeys": {},
@@ -2372,6 +2422,12 @@
       "namedRegex": "^/favicon\\.ico(?:/)?$"
     },
     {
+      "page": "/login",
+      "regex": "^/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login(?:/)?$"
+    },
+    {
       "page": "/news",
       "regex": "^/news(?:/)?$",
       "routeKeys": {},
@@ -2382,6 +2438,12 @@
       "regex": "^/placements(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/placements(?:/)?$"
+    },
+    {
+      "page": "/portal",
+      "regex": "^/portal(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/portal(?:/)?$"
     },
     {
       "page": "/tbi",
