@@ -1,0 +1,15 @@
+{
+  "node": {
+    "804a58646a595a5fc7b734bed4440351d351a3120e": {
+      "workers": {
+        "app/api/student/image/route": {
+          "moduleId": 4092,
+          "async": false
+        }
+      },
+      "exportedName": "$$RSC_SERVER_CACHE_0",
+      "filename": "lib/departments-public.ts"
+    }
+  },
+  "edge": {}
+}

@@ -2392,6 +2392,18 @@
       "namedRegex": "^/api/faculty/profile(?:/)?$"
     },
     {
+      "page": "/api/student/achievements",
+      "regex": "^/api/student/achievements(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/student/achievements(?:/)?$"
+    },
+    {
+      "page": "/api/student/image",
+      "regex": "^/api/student/image(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/student/image(?:/)?$"
+    },
+    {
       "page": "/cells",
       "regex": "^/cells(?:/)?$",
       "routeKeys": {},
